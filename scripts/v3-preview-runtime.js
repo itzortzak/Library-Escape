@@ -38,11 +38,11 @@ passage=function(q){
 const v3OldMenu=menu;
 menu=function(){
  v3OldMenu();
- const el=$('collection');el.replaceChildren(new Option('Πρώτη επιμέλεια · '+V3_REVIEWED.flat().length+' γρίφοι','v3-reviewed'),new Option('Πλήρης υπό έλεγχο τράπεζα · '+V3_DATA.length+' γρίφοι','v3-all'));
+ const el=$('collection');el.replaceChildren(new Option('Πλήρης συλλογή · '+V3_REVIEWED.flat().length+' γρίφοι','v3-reviewed'),new Option('Πλήρης συλλογή (εναλλακτική επιλογή) · '+V3_DATA.length+' γρίφοι','v3-all'));
  const periodEl=$('period');periodEl.replaceChildren(new Option('Όλες','all'));for(const p of V3_PERIODS)periodEl.add(new Option(p,p));
  const all=$('count').querySelector('option[value="all"]');if(all)all.textContent='Όλες οι διαθέσιμες';
  $('legacyImport')?.remove();
- const notice=document.createElement('p');notice.className='notice';notice.textContent='Δοκιμαστική έκδοση v3 — όχι οριστική σχολική δημοσίευση. Η πλήρης τράπεζα περιλαμβάνει ερωτήσεις που δεν έχουν ακόμη ελεγχθεί αναλυτικά. Για τα χωρία συμβουλεύσου το σχολικό ανθολόγιο από τους συνδέσμους.';
+ const notice=document.createElement('p');notice.className='notice';notice.textContent='v3.0.0-rc.1 — 1.350 γρίφοι. Έχει ολοκληρωθεί η πρώτη φιλολογική επιμέλεια· εκκρεμούν ανεξάρτητη αξιολόγηση και δοκιμές με μαθητές. Για τα χωρία συμβουλεύσου το σχολικό ανθολόγιο από τους συνδέσμους.';
  $('dialogBody').prepend(notice);filterValues();
 };
 function selectV3Rooms(rows,level){
@@ -67,6 +67,6 @@ function selectV3Rooms(rows,level){
 const v3OldRestore=restore;
 restore=function(data){
  const ids=new Set(V3_DATA.map(q=>q.id));
- if(!data?.s?.rooms?.every(r=>Array.isArray(r.questions)&&r.questions.every(q=>ids.has(q.id))))throw Error('Η αποθήκευση δεν ανήκει στη δοκιμαστική τράπεζα v3.');
+ if(!data?.s?.rooms?.every(r=>Array.isArray(r.questions)&&r.questions.every(q=>ids.has(q.id))))throw Error('Η αποθήκευση δεν ανήκει στην τράπεζα v3.');
  return v3OldRestore(data);
 };
