@@ -1,4 +1,4 @@
-"""Build a separate non-public v3 preview, retaining the existing game engine."""
+"""Build the v3 release candidate, retaining the validated v2 game engine."""
 from pathlib import Path
 import csv
 import hashlib
@@ -7,6 +7,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import shutil
 
 root = Path(__file__).resolve().parents[1]
 bankdir = root / "question-bank-v3"
@@ -66,9 +67,10 @@ out.mkdir(exist_ok=True)
 data = html.encode("utf-8")
 (out / "index.html").write_bytes(data)
 (out / ".nojekyll").touch()
-(out / "VERSION").write_text("3.0.0-preview.17\n", encoding="utf-8")
+for name in ["README.txt", "CHANGELOG.md", "VERSION", "VALIDATION.txt"]:
+    shutil.copyfile(root / name, out / name)
 (out / "SHA256SUMS").write_text(hashlib.sha256(data).hexdigest()+"  index.html\n", encoding="utf-8")
-(out / "PREVIEW.txt").write_text("Δοκιμαστική έκδοση. 1350 ερωτήσεις πρώτης επιμέλειας, 0 προς πρώτη επιμέλεια. Όχι οριστική δημοσίευση. Τα σχολικά χωρία παραπέμπονται με συνδέσμους, δεν αναπαράγονται αυτούσια.\n", encoding="utf-8")
+(out / "PREVIEW.txt").write_text("Υποψήφια έκδοση. 1350 ερωτήσεις πρώτης επιμέλειας. Απαιτείται ανεξάρτητη αξιολόγηση και δοκιμή με μαθητές. Τα σχολικά χωρία παραπέμπονται με συνδέσμους, δεν αναπαράγονται αυτούσια.\n", encoding="utf-8")
 with (out / "catalogue.csv").open("w", encoding="utf-8-sig", newline="") as f:
     w = csv.writer(f, delimiter=";")
     w.writerow(["ID","Έργο","Συγγραφέας","Αίθουσα","Δυσκολία","Πρώτη επιμέλεια","Ερώτηση","Σωστή απάντηση","Αιτιολόγηση","Πηγή","Χωρίο"])
@@ -77,4 +79,4 @@ with (out / "catalogue.csv").open("w", encoding="utf-8-sig", newline="") as f:
         return "'" + v if v.startswith(("=", "+", "-", "@")) else v
     for q in questions:
         w.writerow([cell(v) for v in [q["id"],q["work"],q["author"],q["room"]+1,q["level"],"Ναι" if q["reviewed"] else "Όχι",q["prompt"],q["correct"],q["why"],q["sourceUrl"],q["sourceLocator"]]])
-print("Built separate v3 preview with 1350 questions, default 1350 first-reviewed.")
+print("Built v3 release candidate with 1350 first-reviewed questions.")
