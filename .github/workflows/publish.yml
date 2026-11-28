@@ -2,6 +2,8 @@ name: Validate, release and deploy
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -18,20 +20,26 @@ jobs:
           node-version: '22'
       - name: Validate build and room navigation
         run: |
-          python3 scripts/build.py
+          python3 scripts/build-v3-preview.py
           node scripts/navigation-check.cjs
       - name: Check complete game and persistence
         run: |
           npm install --no-save --package-lock=false playwright@1.58.2
           npx playwright install --with-deps chromium
-          python3 -m http.server 8765 --directory dist > /tmp/library-server.log 2>&1 &
-          node scripts/browser-check.cjs
+          python3 -m http.server 8766 --directory dist-v3 > /tmp/library-server.log 2>&1 &
+          for attempt in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8766/VERSION >/dev/null; then break; fi
+            sleep 1
+          done
+          curl -fsS http://127.0.0.1:8766/VERSION | grep -Fx "$(cat VERSION)"
+          node scripts/v3-preview-check.cjs
       - uses: actions/upload-artifact@v4
         with:
           name: library-escape
-          path: dist/
+          path: dist-v3/
           include-hidden-files: true
   release:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-24.04
     permissions:
@@ -56,7 +64,8 @@ jobs:
             gh release create "$tag" "Literary_Escape_Room_$tag.html" "Library-Escape_$tag.zip" --target "$GITHUB_SHA" --title "Library Escape 3D $tag" --notes-file CHANGELOG.md --prerelease
           fi
   deploy:
-    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: [build, release]
     runs-on: ubuntu-24.04
     permissions:
       contents: read
