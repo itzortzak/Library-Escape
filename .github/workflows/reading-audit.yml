@@ -56,8 +56,11 @@ jobs:
           for x in r["checks"]:
               if x["status"] in ("not_found","unavailable"):
                   print(x["question"], x["status"], x["source"])
+          assert not r['status_counts'].get('not_found'), 'Unmatched excerpt requires review'
+          assert not r['status_counts'].get('unavailable'), 'Source unavailable; literal verification incomplete'
           PY
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: reading-audit
           path: reading-audit.json
