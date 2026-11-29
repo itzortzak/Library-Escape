@@ -113,7 +113,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "πώς λάμπουνε τα δόντια αυτού του σκύλου\nστον ήλιο· ως το χαλάζι, ωσάν το κρίνο,",
+          "locator": "στ. 33–34",
+          "work": "Άγραφον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG9_1.html",
+          "rights": "Σύντομο χωρίο από έργο δημόσιου τομέα κατά την ελληνική διάρκεια προστασίας· σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ανακτηθείσα σχολική HTML, 29 Νοεμβρίου 2026, γραμμές 73–74.",
+          "scope": "Επιλεγμένο τεκμήριο· για τα πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-sikelianos-agrafon-05",
@@ -169,7 +180,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "για μια στιγμή την άγια Σου γαλήνη,",
+          "locator": "καταληκτική δέηση",
+          "work": "Άγραφον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG9_1.html",
+          "rights": "Σύντομο χωρίο από έργο δημόσιου τομέα κατά την ελληνική διάρκεια προστασίας· σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ανακτηθείσα σχολική HTML, 29 Νοεμβρίου 2026, γραμμές 105.",
+          "scope": "Επιλεγμένο τεκμήριο· για τα πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-sikelianos-agrafon-07",
@@ -197,7 +219,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "σκληρή του Δίκαιου αστραπή κι ελπίδα!",
+          "locator": "τελευταίος στίχος",
+          "work": "Άγραφον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG9_1.html",
+          "rights": "Σύντομο χωρίο από έργο δημόσιου τομέα κατά την ελληνική διάρκεια προστασίας· σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ανακτηθείσα σχολική HTML, 29 Νοεμβρίου 2026, γραμμές 121.",
+          "scope": "Επιλεγμένο τεκμήριο· για τα πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-sikelianos-agrafon-08",
@@ -337,7 +370,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Βοηθάτε με κι εμένανε, αδερφοί, να μη βουλιάξω αντάμα...",
+          "locator": "έκκληση προς τους συντρόφους",
+          "work": "Πνευματικό εμβατήριο",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG9_2.html",
+          "rights": "Σύντομο χωρίο από έργο δημόσιου τομέα κατά την ελληνική διάρκεια προστασίας· σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ανακτηθείσα σχολική HTML, 29 Νοεμβρίου 2026, γραμμές 45.",
+          "scope": "Επιλεγμένο τεκμήριο· για τα πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-sikelianos-march-05",
@@ -533,7 +577,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "κι η ελιά γλυκιά στα στόματα, καθώς το φως στα μάτια.",
+          "locator": "πρώτη στροφή, παρομοίωση",
+          "work": "Δείπνος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG9_3.html",
+          "rights": "Σύντομο χωρίο από έργο δημόσιου τομέα κατά την ελληνική διάρκεια προστασίας· σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ανακτηθείσα σχολική HTML, 29 Νοεμβρίου 2026, γραμμές 34.",
+          "scope": "Επιλεγμένο τεκμήριο· για τα πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-sikelianos-dinner-04",
@@ -589,7 +644,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "τη σιωπηλή αγωνία...",
+          "locator": "κατακλείδα",
+          "work": "Δείπνος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG9_3.html",
+          "rights": "Σύντομο χωρίο από έργο δημόσιου τομέα κατά την ελληνική διάρκεια προστασίας· σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ανακτηθείσα σχολική HTML, 29 Νοεμβρίου 2026, γραμμές 58.",
+          "scope": "Επιλεγμένο τεκμήριο· για τα πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-sikelianos-dinner-06",
@@ -617,7 +683,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Το λάδι έφεγγε μέσα μας, βαθιά, την καλοσύνη,",
+          "locator": "δεύτερη στροφή",
+          "work": "Δείπνος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG9_3.html",
+          "rights": "Σύντομο χωρίο από έργο δημόσιου τομέα κατά την ελληνική διάρκεια προστασίας· σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ανακτηθείσα σχολική HTML, 29 Νοεμβρίου 2026, γραμμές 53.",
+          "scope": "Επιλεγμένο τεκμήριο· για τα πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-sikelianos-dinner-07",
@@ -757,7 +834,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "σαν προαιώνιο να 'ταν\nξόανο Μεγάλης Θεάς, της αιώνιας Μάνας,",
+          "locator": "στ. 48–49",
+          "work": "Ιερά Οδός",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG9_4.html",
+          "rights": "Σύντομο χωρίο από έργο δημόσιου τομέα κατά την ελληνική διάρκεια προστασίας· σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ανακτηθείσα σχολική HTML, 29 Νοεμβρίου 2026, γραμμές 93–94.",
+          "scope": "Επιλεγμένο τεκμήριο· για τα πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-sikelianos-iera-05",
@@ -785,7 +873,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "ήμουν έξω, ήμουν έξω από το χρόνο...",
+          "locator": "στ. 76",
+          "work": "Ιερά Οδός",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG9_4.html",
+          "rights": "Σύντομο χωρίο από έργο δημόσιου τομέα κατά την ελληνική διάρκεια προστασίας· σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ανακτηθείσα σχολική HTML, 29 Νοεμβρίου 2026, γραμμές 136.",
+          "scope": "Επιλεγμένο τεκμήριο· για τα πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-sikelianos-iera-06",
@@ -841,7 +940,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "μαρτυρικό τεράστιο σύμβολο όλου\nτου κόσμου, τωρινού και περασμένου,",
+          "locator": "στ. 81–82",
+          "work": "Ιερά Οδός",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG9_4.html",
+          "rights": "Σύντομο χωρίο από έργο δημόσιου τομέα κατά την ελληνική διάρκεια προστασίας· σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ανακτηθείσα σχολική HTML, 29 Νοεμβρίου 2026, γραμμές 143–144.",
+          "scope": "Επιλεγμένο τεκμήριο· για τα πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-sikelianos-iera-08",
@@ -1009,7 +1119,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "κι απ' τ' Άγιο Βήμα σάμπως κύμα απλώθη\nτο φως ώσμε την ξώπορτα,",
+          "locator": "σκηνή Ανάστασης",
+          "work": "Στ’ όσιου Λουκά το μοναστήρι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG9_5.html",
+          "rights": "Σύντομο χωρίο από έργο δημόσιου τομέα κατά την ελληνική διάρκεια προστασίας· σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ανακτηθείσα σχολική HTML, 29 Νοεμβρίου 2026, γραμμές 51–52.",
+          "scope": "Επιλεγμένο τεκμήριο· για τα πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-sikelianos-loukas-05",
@@ -1177,7 +1298,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "μάρτυράς μου να 'ναι ο στίχος,\nο απλός κι αληθινός ετούτος στίχος",
+          "locator": "επαναλαμβανόμενη επίκληση του στίχου",
+          "work": "Στ’ όσιου Λουκά το μοναστήρι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG9_5.html",
+          "rights": "Σύντομο χωρίο από έργο δημόσιου τομέα κατά την ελληνική διάρκεια προστασίας· σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ανακτηθείσα σχολική HTML, 29 Νοεμβρίου 2026, γραμμές 73–74.",
+          "scope": "Επιλεγμένο τεκμήριο· για τα πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-varnalis-passage-01",
