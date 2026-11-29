@@ -29,7 +29,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Αυτά, που αφηγάμαι",
+          "locator": "αφηγηματική παρέμβαση",
+          "work": "Χρονικό του Γαλαξιδιού",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC1_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026.",
+          "verifiedUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC1_2.html"
+        }
+      ]
     },
     {
       "id": "v3-galaxidi-02",
@@ -113,7 +124,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "στόμα ανθρώπινο και κοντύλι δεν ημπορεί να ζωγραφίσει",
+          "locator": "παράγραφος πριν από τη φυγή",
+          "work": "Χρονικό του Γαλαξιδιού",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC1_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026.",
+          "verifiedUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC1_2.html"
+        }
+      ]
     },
     {
       "id": "v3-galaxidi-05",
@@ -141,7 +163,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "τώρα, Θεέ μου, πεθαίνω ευχαριστημένος!",
+          "locator": "τελευταία λόγια του Θεοδωρή",
+          "work": "Χρονικό του Γαλαξιδιού",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC1_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026.",
+          "verifiedUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC1_2.html"
+        }
+      ]
     },
     {
       "id": "v3-galaxidi-06",
@@ -169,7 +202,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "εμείνασι κατατρεμένοι χρόνια δέκα τρία",
+          "locator": "αρχή τελευταίας παραγράφου",
+          "work": "Χρονικό του Γαλαξιδιού",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC1_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026.",
+          "verifiedUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC1_2.html"
+        }
+      ]
     },
     {
       "id": "v3-galaxidi-07",
@@ -253,7 +297,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "εξαναχτίσασι τα σπίτια",
+          "locator": "επιστροφή στο Γαλαξίδι",
+          "work": "Χρονικό του Γαλαξιδιού",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC1_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026.",
+          "verifiedUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC1_2.html"
+        }
+      ]
     },
     {
       "id": "v3-galaxidi-10",
@@ -1697,7 +1752,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Όλα αυτά τα είδον από το παράθυρόν μου",
+          "locator": "προτελευταία παράγραφος",
+          "work": "Η κηδεία του Βολταίρου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC4_4.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-korais-voltaire-02",
@@ -1753,7 +1818,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "αλλ' ελησμόνησα να σε ειπώ",
+          "locator": "παράγραφος για την άμαξα",
+          "work": "Η κηδεία του Βολταίρου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC4_4.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-korais-voltaire-04",
@@ -1865,7 +1940,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Αλλ' όταν είδον τα βιβλία του φερόμενα εις θρίαμβον",
+          "locator": "προτελευταία παράγραφος",
+          "work": "Η κηδεία του Βολταίρου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC4_4.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-korais-voltaire-08",
@@ -1893,7 +1978,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Αλλ' όταν είδον τα βιβλία του φερόμενα εις θρίαμβον",
+          "locator": "προτελευταία παράγραφος",
+          "work": "Η κηδεία του Βολταίρου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC4_4.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-korais-voltaire-09",
@@ -1949,7 +2044,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Αλλ' όταν είδον τα βιβλία του φερόμενα εις θρίαμβον",
+          "locator": "προτελευταία παράγραφος",
+          "work": "Η κηδεία του Βολταίρου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC4_4.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     }
   ]
 }
