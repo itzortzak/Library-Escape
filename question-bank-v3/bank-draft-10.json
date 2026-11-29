@@ -309,7 +309,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "ας μη κατακρίνωμεν ένας τον άλλον",
+          "locator": "παραίνεση μετά την επίκληση του Παύλου",
+          "work": "Περί φθόνου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC3_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-miniatis-02",
@@ -365,7 +375,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Έχει κάποια τηλεσκόπια και ξανοίγει πολλά μακράν.",
+          "locator": "παράγραφος για την όραση του φθονερού",
+          "work": "Περί φθόνου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC3_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-miniatis-04",
@@ -393,7 +413,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Ένα μόνον πράγμα δεν βλέπουσι, το καλόν",
+          "locator": "αρχικό παράδειγμα του σοφού",
+          "work": "Περί φθόνου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC3_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-miniatis-05",
@@ -421,7 +451,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "ας μη κατακρίνωμεν ένας τον άλλον",
+          "locator": "παραίνεση μετά την επίκληση του Παύλου",
+          "work": "Περί φθόνου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC3_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-miniatis-06",
@@ -477,7 +517,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "αλλά από τον φθόνον μας.",
+          "locator": "ιστορική παραίνεση",
+          "work": "Περί φθόνου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC3_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-miniatis-08",
@@ -533,7 +583,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "τέκνα μου Πάργιοι",
+          "locator": "Α΄ απόσπασμα",
+          "work": "Από τις Διδαχές",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC3_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-kosmas-02",
@@ -561,7 +621,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "φροντίσατε να συστήσητε ανυπερθέτως σχολείον ελληνικόν",
+          "locator": "Α΄ απόσπασμα",
+          "work": "Από τις Διδαχές",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC3_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-kosmas-03",
@@ -645,7 +715,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "την ιεράν ημών θρησκείαν και την γλώσσαν των πατέρων",
+          "locator": "Β΄ απόσπασμα",
+          "work": "Από τις Διδαχές",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC3_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-kosmas-06",
@@ -673,7 +753,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "το φως και η στερέωσις της πίστεως",
+          "locator": "Α΄ απόσπασμα",
+          "work": "Από τις Διδαχές",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC3_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-kosmas-07",
@@ -701,7 +791,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "την ιεράν ημών θρησκείαν και την γλώσσαν των πατέρων",
+          "locator": "Β΄ απόσπασμα",
+          "work": "Από τις Διδαχές",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC3_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-kosmas-08",
@@ -729,7 +829,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "φροντίσατε να συστήσητε ανυπερθέτως σχολείον ελληνικόν",
+          "locator": "Α΄ απόσπασμα",
+          "work": "Από τις Διδαχές",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC3_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-katartzis-01",
@@ -813,7 +923,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "η γεωγραφία και χρονολογία, τα δυο της μάτια",
+          "locator": "παράγραφος για την ιστορία",
+          "work": "Από τη χρεία να οδηγούμαστε εις τα αναγκαία",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC4_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-katartzis-04",
@@ -869,7 +989,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "να μάθουμε μια ζουντανή γλώσσα της Ευρώπης",
+          "locator": "παράγραφος για την ευρωπαϊκή παιδεία",
+          "work": "Από τη χρεία να οδηγούμαστε εις τα αναγκαία",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC4_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-katartzis-06",
@@ -925,7 +1055,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "να ξέρουμε καλά τη γλώσσα που συντυχαίνουμε",
+          "locator": "πρώτη πρόταση για τη γλώσσα",
+          "work": "Από τη χρεία να οδηγούμαστε εις τα αναγκαία",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC4_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-katartzis-08",
@@ -953,7 +1093,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "να ξέρουμε καλά τη γλώσσα που συντυχαίνουμε",
+          "locator": "πρώτη πρόταση για τη γλώσσα",
+          "work": "Από τη χρεία να οδηγούμαστε εις τα αναγκαία",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC4_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-rigas-01",
@@ -981,7 +1131,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Χριστιανοί και Τούρκοι, χωρίς κανένα ξεχωρισμόν θρησκείας",
+          "locator": "αρχική παράγραφος",
+          "work": "Η επαναστατική προκήρυξη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC4_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-rigas-02",
@@ -1121,7 +1281,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "ωσάν λαμπρόν καθρέπτην εμπροστά εις τα ομμάτια του τα θεμέλια της ελευθερίας",
+          "locator": "τελευταία παράγραφος",
+          "work": "Η επαναστατική προκήρυξη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC4_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-rigas-07",
@@ -1149,7 +1319,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Χριστιανοί και Τούρκοι, χωρίς κανένα ξεχωρισμόν θρησκείας",
+          "locator": "αρχική παράγραφος",
+          "work": "Η επαναστατική προκήρυξη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC4_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-rigas-08",
@@ -1177,7 +1357,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "ΔΙΚΑΙΩΝ ΤΟΥ ΑΝΘΡΩΠΟΥ",
+          "locator": "τελευταία παράγραφος",
+          "work": "Η επαναστατική προκήρυξη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC4_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-nomarchia-01",
@@ -1205,7 +1395,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Δεν πωλείται ίσως η δικαιοσύνη διά του χρυσού;",
+          "locator": "ρητορικό ερώτημα περί δικαιοσύνης",
+          "work": "Ελληνική Νομαρχία – Η εφεύρεσις των χρημάτων",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC4_3.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-nomarchia-02",
@@ -1261,7 +1461,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "ωσάν να ήτον αυτοί χοίροι, και αυτός χοιροβοσκός",
+          "locator": "παρομοίωση εξάρτησης",
+          "work": "Ελληνική Νομαρχία – Η εφεύρεσις των χρημάτων",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC4_3.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-nomarchia-04",
@@ -1345,7 +1555,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "σήμερον αγόρασα δέκα ανθρώπους",
+          "locator": "παράλληλη αναφορά σε Οθωμανό και Βρετανό",
+          "work": "Ελληνική Νομαρχία – Η εφεύρεσις των χρημάτων",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC4_3.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-nomarchia-07",
@@ -1401,7 +1621,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "σήμερον αγόρασα δέκα ανθρώπους",
+          "locator": "παράλληλη αναφορά σε Οθωμανό και Βρετανό",
+          "work": "Ελληνική Νομαρχία – Η εφεύρεσις των χρημάτων",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC4_3.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-nomarchia-09",
@@ -1429,7 +1659,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Δεν πωλείται ίσως η δικαιοσύνη διά του χρυσού;",
+          "locator": "ρητορικό ερώτημα περί δικαιοσύνης",
+          "work": "Ελληνική Νομαρχία – Η εφεύρεσις των χρημάτων",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC4_3.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-korais-voltaire-01",
