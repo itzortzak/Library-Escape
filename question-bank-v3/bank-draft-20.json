@@ -150,7 +150,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Ήθελε δεχτούν εκείνον",
+          "locator": "κατακλείδα, αρχή τελευταίας περιόδου (HTML 21)",
+          "work": "Τα μυστήρια της Κεφαλονιάς – Η προίκα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD5_2.html",
+          "rights": "Σύντομο απόσπασμα παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση επίσημης σχολικής HTML στις 29 Νοεμβρίου 2026· η θέση ανάκτησης καταγράφεται στο locator.",
+          "scope": "Επιλεγμένο τεκμήριο· η απάντηση μπορεί να απαιτεί τα πλήρη συμφραζόμενα."
+        }
+      ]
     },
     {
       "id": "v3-free-advanced-01",
@@ -506,7 +517,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "τους ζωντανούς τα μάτια σου ας θρηνήσουν:",
+          "locator": "στ. 13 (HTML 39)",
+          "work": "Λήθη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_1.html",
+          "rights": "Σύντομο απόσπασμα παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση επίσημης σχολικής HTML στις 29 Νοεμβρίου 2026· η θέση ανάκτησης καταγράφεται στο locator.",
+          "scope": "Επιλεγμένο τεκμήριο· η απάντηση μπορεί να απαιτεί τα πλήρη συμφραζόμενα."
+        }
+      ]
     },
     {
       "id": "v3-dusk-advanced-01",
