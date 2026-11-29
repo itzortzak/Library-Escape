@@ -553,7 +553,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Αν ήξευρα, κυράτσα μου, πότε θέλεις κινήσει",
+          "locator": "πρώτο απόσπασμα, αρχή",
+          "work": "Καταλόγια – Αν ήξευρα, κυράτσα μου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-katalogia-02",
@@ -665,7 +675,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Αν ήξευρα, κυράτσα μου, πότε θέλεις κινήσει",
+          "locator": "πρώτο απόσπασμα, αρχή",
+          "work": "Καταλόγια – Αν ήξευρα, κυράτσα μου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-katalogia-06",
