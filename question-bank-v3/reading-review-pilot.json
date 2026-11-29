@@ -799,6 +799,209 @@
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
       "note": "Η προσφώνηση του πλοίου και του ήλιου στηρίζει την προσωποποίηση· ο διάλογος και ο δεκαπεντασύλλαβος ελέγχονται στο πλήρες κείμενο."
+    },
+    {
+      "question": "v3-ptochos-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι πρωτοπρόσωποι δείκτες προσδιορίζουν τη βιωματική οπτική του λογίου· η στέρησή του αντιπαραβάλλεται με την περιγραφή των γευμάτων."
+    },
+    {
+      "question": "v3-ptochos-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι τρεις επιλεγμένοι δείκτες τεκμηριώνουν τη σειρά πρωινού γεύματος, εργασίας και κυρίως γεύματος."
+    },
+    {
+      "question": "v3-ptochos-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δύο προσφωνήσεις εισάγουν εντολές· οι συγκεκριμένες επιλογές φαγητού χρειάζονται τους επόμενους στίχους."
+    },
+    {
+      "question": "v3-ptochos-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο επιρρηματικός προσδιορισμός της καθημερινής επανάληψης αποκλείει την ερμηνεία της περιγραφής ως έκτακτου περιστατικού."
+    },
+    {
+      "question": "v3-ptochos-09",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ονομασία τροφής, η οικιακή προσφώνηση και η καταληκτική παρομοίωση υπηρετούν τη σάτιρα. Το τεχνικό λεξιλόγιο εξετάζεται στους στ. 21–24."
+    },
+    {
+      "question": "v3-livistros-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η επανεμφάνιση της εικόνας των δακρύων ως ποταμών συνδέει τους δύο διακριτούς θρήνους."
+    },
+    {
+      "question": "v3-livistros-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δύο δείκτες δηλώνουν τον έρωτα και τον πόθο· η απουσία των αγαπημένων τεκμηριώνεται από τα συμφραζόμενα και τη σχολική εισαγωγή."
+    },
+    {
+      "question": "v3-livistros-09",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι εισαγωγές των δύο μοιρολογιών επιτρέπουν τον εντοπισμό των ομιλητών· η έκταση και το συναίσθημά τους προκύπτουν από το πλήρες κείμενο."
+    },
+    {
+      "question": "v3-livistros-10",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Τα σύνθετα επίθετα και η μεταφορική συσχέτιση στεναγμών και βουνών είναι σαφή· η δεύτερη μεταφορική εικόνα των ποταμών διαβάζεται στους αντίστοιχους στίχους."
+    },
+    {
+      "question": "v3-erotokritos-recognition-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ανθοφορία και η ρητή αναφορά στη χαρά και στον γάμο λειτουργούν προοικονομικά, χωρίς να αφηγούνται ήδη την αναγνώριση."
+    },
+    {
+      "question": "v3-erotokritos-recognition-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η απαίτηση συμμόρφωσης προς τον πατέρα εντοπίζεται στον δείκτη· τα επιχειρήματα για τη φυλάκιση και την εξορία εξετάζονται στον πλήρη λόγο της Φροσύνης."
+    },
+    {
+      "question": "v3-erotokritos-recognition-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο σκοτεινός χώρος και η είσοδος των δύο πουλιών συνδέονται στην ίδια αφηγηματική σκηνή."
+    },
+    {
+      "question": "v3-erotokritos-recognition-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ερμηνεία του οιωνού και η αρχή της ερώτησης επισημαίνουν τη μεταβολή του τόνου· οι συνέπειες της επιμονής δηλώνονται στη συνέχεια."
+    },
+    {
+      "question": "v3-erotokritos-recognition-09",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αναμονή του Ρωτόκριτου και η αξίωση πατρικής υπακοής αναδεικνύουν τη σύγκρουση· η προτεινόμενη λύση εξειδικεύεται στις προξενιές."
+    },
+    {
+      "question": "v3-erotokritos-recognition-10",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι τρεις δείκτες αντιστοιχούν στην ανθοφορία, στην αλλαγή του κελαηδήματος και στο γαμήλιο προμήνυμα."
+    },
+    {
+      "question": "v3-dowry-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η εισαγωγή της υποθετικής φωνής των γονέων και η μεταβατική διατύπωση της ανασκευής εντοπίζουν την επιχειρηματολογική διάρθρωση· χρειάζεται ανάγνωση της ένστασης."
+    },
+    {
+      "question": "v3-dowry-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αναφορά στην εκτροφή ζώων και η ρητή διαφοροποίηση της ανθρώπινης ανατροφής τεκμηριώνουν τη λειτουργία της αναλογίας."
+    },
+    {
+      "question": "v3-dowry-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ρητορική ερώτηση αμφισβητεί το νόημα των θυσιών· η αγανάκτηση και η βλάβη της κόρης προκύπτουν από την προηγούμενη περιγραφή."
+    },
+    {
+      "question": "v3-dowry-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η επανάληψη της ίδιας υπηρετικής ιδιότητας συνδέει άμεσα την κατάσταση της κόρης στα δύο σπίτια."
+    },
+    {
+      "question": "v3-dowry-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αγάπη των γονέων και η καλλιέργεια της κρίσης της κόρης εμφανίζονται στην καταληκτική πρόταση."
+    },
+    {
+      "question": "v3-sensitive-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Το χωρίο αφορά μία σύζυγο και δύο διαφορετικές περιστάσεις ασθένειας. Η εκφώνηση διορθώθηκε ώστε να μην υπονοεί δύο συζύγους."
+    },
+    {
+      "question": "v3-sensitive-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι επιλεγμένοι δείκτες αφορούν τη μονομαχία, τον δανεισμό και το κίνητρο γάμου· η φιλανθρωπία εξετάζεται στην ενδιάμεση ενότητα."
+    },
+    {
+      "question": "v3-sensitive-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αντιπαράθεση των δύο διατροφικών επιπέδων στηρίζει την ειρωνική αποκάλυψη του προσχήματος του αφηγητή."
+    },
+    {
+      "question": "v3-sensitive-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η δικαιολόγηση της απομάκρυνσης και η απαρίθμηση των εξόδων τεκμηριώνουν την αντίφαση ανάμεσα στη δηλωμένη ευαισθησία και στη συμπεριφορά."
+    },
+    {
+      "question": "v3-sensitive-10",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι έξοδοι του άνδρα και η αγρύπνια της γυναίκας επιτρέπουν άμεση σύγκριση της συμπεριφοράς στις δύο ασθένειες."
+    },
+    {
+      "question": "v3-cyprus-farewell-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η παράδοξη παραμονή του εαυτού και η αφιερωμένη καρδιά εντοπίζονται στα χωρία· το επιχείρημα περί αποκλειστικής αγάπης ολοκληρώνεται στο τελευταίο τρίστιχο."
+    },
+    {
+      "question": "v3-cyprus-farewell-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο αόριστος τοπικός προσδιορισμός δείχνει ότι το επίκεντρο δεν είναι ο προορισμός αλλά η αφοσίωση."
+    },
+    {
+      "question": "v3-cyprus-farewell-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δύο εξιδανικευτικές προσφωνήσεις αποδίδονται στον ομιλητή. Η απουσία αυτοτελούς απάντησης διαπιστώνεται από τους δεκατέσσερις στίχους."
+    },
+    {
+      "question": "v3-cyprus-farewell-09",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι έξι καταληκτικές λέξεις των τριστίχων δείχνουν την αντιστοιχία ΓΑΔ ΓΑΔ· για την επαναφορά του Α και το ΑΒΒΑ των τετραστίχων απαιτούνται οι πρώτοι οκτώ στίχοι."
     }
   ]
 }
