@@ -414,6 +414,118 @@
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
       "note": "Ο τελευταίος στίχος στηρίζει την αποδοχή της απώλειας· η συμβολική γενίκευση απαιτεί συσχέτιση με την προηγούμενη αναφορά στα σχέδια ζωής."
+    },
+    {
+      "question": "v3-captive-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η κτητική αντωνυμία του πρώτου προσώπου και η μεταγενέστερη τριτοπρόσωπη εκφορά τεκμηριώνουν τη μεταβολή."
+    },
+    {
+      "question": "v3-captive-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ερώτηση για την καταγωγή και η χαρά του πατέρα σηματοδοτούν την αναγνώριση· το επεισόδιο της σύγκρουσης εξετάζεται στην πλήρη αφήγηση."
+    },
+    {
+      "question": "v3-captive-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο δείκτης εντοπίζει την επανάληψη της αρχικής αφήγησης μέσα στον διάλογο. Για να διαπιστωθεί η λειτουργία της χρειάζεται σύγκριση με την αρχή και την αντίδραση του πατέρα."
+    },
+    {
+      "question": "v3-sun-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ερώτηση της μητέρας και η απάντηση που προσδιορίζει τον τόπο αποδεικνύουν την ασυμμετρία πληροφόρησης."
+    },
+    {
+      "question": "v3-sun-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ρητή εισαγωγή του λόγου του Χάρου δείχνει τη μετάβαση στον ευθύ λόγο· η πλήρης αφήγηση του ήλιου και ο ενσωματωμένος διάλογος απαιτούν τα συμφραζόμενα."
+    },
+    {
+      "question": "v3-sun-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δύο χωρικοί δείκτες διακρίνουν το σαράι από το σπίτι· η ανεπιθύμητη παραμονή και η αδυναμία επιστροφής τεκμηριώνονται στο πλήρες κείμενο."
+    },
+    {
+      "question": "v3-sun-10",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η εικόνα του κεράσματος και η καταληκτική απαγόρευση στηρίζουν την αντίθεση καθημερινότητας και οριστικής απώλειας."
+    },
+    {
+      "question": "v3-parga-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι τρεις δείκτες εντοπίζουν την εισαγωγή του θρήνου, την καταγγελία και τη μετάβαση σε προτρεπτικό λόγο."
+    },
+    {
+      "question": "v3-parga-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η παρομοίωση των ανδρών, η ρητή αναφορά στις γυναίκες και η καταγγελία της προδοσίας τεκμηριώνουν τον συλλογικό χαρακτήρα του εγκωμίου."
+    },
+    {
+      "question": "v3-parga-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο δείκτης εντοπίζει την προτροπή για εκταφή· η ερμηνεία ως διαφύλαξη της μνήμης και της αξιοπρέπειας ελέγχεται μαζί με τον τελευταίο στίχο."
+    },
+    {
+      "question": "v3-parga-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι προτροπές προς μητέρες και ιερείς και η αναφορά στα οστά τεκμηριώνουν τους στόχους· η προσφώνηση των λεβεντών χρειάζεται τον ενδιάμεσο στίχο."
+    },
+    {
+      "question": "v3-armatoloi-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δύο δείκτες επιτρέπουν άμεση σύγκριση τρίτου και πρώτου πληθυντικού προσώπου."
+    },
+    {
+      "question": "v3-armatoloi-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η μετάβαση από την απόλαυση στην αγαθοεργία είναι σαφής· η ειδικότερη μορφή της πράξης εξηγείται στους επόμενους στίχους."
+    },
+    {
+      "question": "v3-armatoloi-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αναφορά στις θρησκευτικές οικοδομές ακολουθείται από πρόταση απελευθέρωσης των αιχμαλώτων ως άλλης μορφής αγαθοεργίας."
+    },
+    {
+      "question": "v3-armatoloi-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο πρώτος πληθυντικός και η αναφορά στους σκλαβωμένους στηρίζουν τη μετατόπιση από την απόλαυση στην προσφορά."
+    },
+    {
+      "question": "v3-armatoloi-09",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο προτρεπτικός λόγος δεν αφηγείται την έκβαση της επιχείρησης. Η ιστορική μαρτυρία και η ιδιότητά της ως χωριστού παρακειμένου επαληθεύονται στο εισαγωγικό σημείωμα."
     }
   ]
 }
