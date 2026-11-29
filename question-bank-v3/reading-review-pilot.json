@@ -526,6 +526,146 @@
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
       "note": "Ο προτρεπτικός λόγος δεν αφηγείται την έκβαση της επιχείρησης. Η ιστορική μαρτυρία και η ιδιότητά της ως χωριστού παρακειμένου επαληθεύονται στο εισαγωγικό σημείωμα."
+    },
+    {
+      "question": "v3-erotokritos-duel-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η εισαγωγή του ευθέος λόγου και η ευχή διακρίνουν αφηγητή και ήρωα· η τριτοπρόσωπη περιγραφή της δράσης εξετάζεται στους επόμενους στίχους."
+    },
+    {
+      "question": "v3-erotokritos-duel-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η τέχνη του Κρητικού και η αλλαγή τρόπου μάχης εντοπίζονται στους δείκτες. Η αντιπαράθεση με τη δύναμη του αντιπάλου και η αιτία της αλλαγής απαιτούν τους στ. 23–24 και 85–90."
+    },
+    {
+      "question": "v3-erotokritos-duel-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Το δάσος ανήκει στην παρομοίωση, ενώ ο λαός προσδιορίζει τον δημόσιο χώρο της δράσης."
+    },
+    {
+      "question": "v3-erotokritos-duel-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Τα ρήματα δηλώνουν την ταραχή· η αιτιώδης σύνδεση με τα τραύματα και την αδυναμία εκδίκησης απαιτεί τους στ. 57–74."
+    },
+    {
+      "question": "v3-erotokritos-duel-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι τρεις δείκτες εντοπίζουν τις εικόνες· η κοινή λειτουργία τους αναδεικνύεται από την ανάγνωση ολόκληρων των παρομοιώσεων."
+    },
+    {
+      "question": "v3-erotokritos-duel-09",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ευχή και η παρουσία του πλήθους στηρίζουν την ερμηνεία. Η διάκριση της γιόστρας από τη μονομαχία απαιτεί και το εισαγωγικό σημείωμα."
+    },
+    {
+      "question": "v3-alexander-dark-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αναφορά στον Αλέξανδρο ως υποκείμενο τριτοπρόσωπου ρήματος στηρίζει τη διάκριση αφηγητή και ήρωα."
+    },
+    {
+      "question": "v3-alexander-dark-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι επαναλαμβανόμενες μεταβάσεις εντοπίζονται με ακρίβεια, ενώ η επεισοδιακή σύνθεση προϋποθέτει τη συνεξέταση των διαφορετικών περιπετειών."
+    },
+    {
+      "question": "v3-alexander-dark-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δύο παρομοιώσεις προσδιορίζουν αντίστοιχα το μέγεθος και τη λάμψη του λίθου."
+    },
+    {
+      "question": "v3-alexander-dark-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αλλαγή κατεύθυνσης είναι ρητή. Ο συσχετισμός της με την προειδοποίηση επιβεβαιώνεται στην αμέσως προηγούμενη περίοδο."
+    },
+    {
+      "question": "v3-alexander-dark-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η λύπη του ήρωα και η άγνοια των συνοδών διακρίνονται στα δύο χωρία· η αιτία της λύπης βρίσκεται στο επεισόδιο της Ηλιούπολης."
+    },
+    {
+      "question": "v3-alexander-dark-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Το ρήμα αποδίδει την αναζωογόνηση. Η ταυτότητα των ψαριών και η ιδιότητα της λίμνης απαιτούν την προηγούμενη πρόταση."
+    },
+    {
+      "question": "v3-mavilis-dusk-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δεκατέσσερις καταληκτικές λέξεις, με τη σειρά των στίχων, επιτρέπουν πλήρη έλεγχο του σχήματος ΑΒΒΑ ΑΒΒΑ ΓΔΓ ΔΕΕ."
+    },
+    {
+      "question": "v3-valaoritis-foteinos-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο αρχικός στίχος στηρίζει την τριτοπρόσωπη παρουσίαση· η σχέση της προσωπογραφίας με το παρελθόν προκύπτει στους επόμενους στίχους."
+    },
+    {
+      "question": "v3-valaoritis-foteinos-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ρητή άρνηση της γνώσης περιορίζει την πληροφόρηση στο συγκεκριμένο περιστατικό· δεν αρκεί για συνολικό χαρακτηρισμό της εστίασης."
+    },
+    {
+      "question": "v3-valaoritis-foteinos-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο παρελθοντικός χρόνος του δείκτη αντιπαραβάλλεται με την αρχική προσωπογραφία. Ο γάμος εξετάζεται στη συνέχεια της αναδρομής."
+    },
+    {
+      "question": "v3-valaoritis-foteinos-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Τα τοπωνύμια συνδέονται με τα λημέρια στον επόμενο στίχο· η γεωγραφική τους θέση επιβεβαιώνεται στη σχολική υποσημείωση."
+    },
+    {
+      "question": "v3-valaoritis-foteinos-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι εικόνες του ήλιου και του καντηλιού εντοπίζονται στους δείκτες· η αναζωπύρωση της νεανικής ορμής δηλώνεται ρητά στη συνέχεια της παρομοίωσης."
+    },
+    {
+      "question": "v3-valaoritis-foteinos-09",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η μεταβολή της διάθεσης και η τελική αγροτική ιδιότητα είναι ρητές· η σύνδεση με τον γάμο και τις ιστορικές συνθήκες απαιτεί το ενδιάμεσο χωρίο."
+    },
+    {
+      "question": "v3-valaoritis-foteinos-10",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι αρχικοί και καταληκτικοί δείκτες οριοθετούν το απόσπασμα. Η διάκριση από την ευρύτερη υπόθεση απαιτεί συνεξέταση της σχολικής εισαγωγής."
     }
   ]
 }
