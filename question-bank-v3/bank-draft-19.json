@@ -310,7 +310,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Το πράγμα, λοιπόν, δεν άργησε να γνωρισθεί και το πάθος της κόρης να ιατρευθεί.",
+          "locator": "προαναγγελία της λύσης",
+          "work": "Έρωτος αποτελέσματα – Η Ελενίτσα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC4_7.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το σχολικό κείμενο, 29 Νοεμβρίου 2026, γραμμές 30.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-porfyras-deep-01",
@@ -488,7 +499,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Περνάει το κύμα το σκληρό\nχωρίς να μου μιλήση.",
+          "locator": "στ. 15–16",
+          "work": "Η αναχώρησίς της",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_2.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το σχολικό κείμενο, 29 Νοεμβρίου 2026, γραμμές 39–40.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-zalokostas-deep-02",
@@ -546,7 +568,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Περνάει το κύμα το σκληρό\nχωρίς να μου μιλήση.",
+          "locator": "στ. 15–16",
+          "work": "Η αναχώρησίς της",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_2.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το σχολικό κείμενο, 29 Νοεμβρίου 2026, γραμμές 39–40.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-palaiologos-deep-01",
@@ -575,7 +608,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Θα ειπήτε ότι αδικούσε το αυτοκρατορικόν ή δημόσιον ταμείον,",
+          "locator": "υποθετική αντίρρηση",
+          "work": "Ο Πολυπαθής",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE7.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το σχολικό κείμενο, 29 Νοεμβρίου 2026, γραμμές 30.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-palaiologos-deep-02",
@@ -604,7 +648,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "δια να έχη δούλον μιλλιονάριον.",
+          "locator": "δεύτερη παράγραφος",
+          "work": "Ο Πολυπαθής",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE7.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το σχολικό κείμενο, 29 Νοεμβρίου 2026, γραμμές 28.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-palaiologos-deep-03",
@@ -633,7 +688,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "δια να βοηθήση τους δυστυχείς τελώνας,",
+          "locator": "ειρωνική δικαιολόγηση του λαθρεμπορίου",
+          "work": "Ο Πολυπαθής",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE7.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το σχολικό κείμενο, 29 Νοεμβρίου 2026, γραμμές 29.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-palaiologos-deep-04",
@@ -662,7 +728,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "δια να έχη δούλον μιλλιονάριον.",
+          "locator": "δεύτερη παράγραφος",
+          "work": "Ο Πολυπαθής",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE7.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το σχολικό κείμενο, 29 Νοεμβρίου 2026, γραμμές 28.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-lear-deep-01",
@@ -836,7 +913,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "φαίνονταν πως του τρύπησεν,",
+          "locator": "σκηνή του εξαναγκασμού, ένδειξη εικασίας",
+          "work": "Ιερά Οδός",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG9_4.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το σχολικό κείμενο, 29 Νοεμβρίου 2026, γραμμές 122.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-iera-deep-03",
@@ -894,7 +982,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Δήμητρα εδώ, για τον καημό του γιου της\nπιο πέρα ήταν Αλκμήνη ή Παναγία.",
+          "locator": "στ. 53–54",
+          "work": "Ιερά Οδός",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG9_4.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το σχολικό κείμενο, 29 Νοεμβρίου 2026, γραμμές 100–101.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     }
   ]
 }
