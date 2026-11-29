@@ -1034,7 +1034,18 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "η γη έτρεμε αποκάτου από τα πόδια μας.",
+          "locator": "κεφ. 3, §10",
+          "work": "Η γυναίκα της Ζάκυθος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_2.html",
+          "rights": "Σύντομος δείκτης από παλαιό πρωτότυπο· η σχολική έκδοση και τυχόν εκδοτικά δικαιώματα χρειάζονται χωριστό έλεγχο.",
+          "verification": "Ανάγνωση κυρίου κειμένου στην επίσημη HTML, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένο χωρίο, όχι πλήρης αναπαραγωγή του ζητούμενου συμφραζομένου."
+        }
+      ]
     },
     {
       "id": "v3-solomos-woman-02",
@@ -1100,7 +1111,27 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Και δεν τους έλεγε κανένας το όχι,",
+          "locator": "κεφ. 3, §10",
+          "work": "Η γυναίκα της Ζάκυθος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_2.html",
+          "rights": "Σύντομος δείκτης από παλαιό πρωτότυπο· η σχολική έκδοση και τυχόν εκδοτικά δικαιώματα χρειάζονται χωριστό έλεγχο.",
+          "verification": "Ανάγνωση κυρίου κειμένου στην επίσημη HTML, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένο χωρίο, όχι πλήρης αναπαραγωγή του ζητούμενου συμφραζομένου."
+        },
+        {
+          "text": "Εσείς δεν έχετε άλλη δουλειά παρά να ψωμοζητάτε.",
+          "locator": "κεφ. 4, §23",
+          "work": "Η γυναίκα της Ζάκυθος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_2.html",
+          "rights": "Σύντομος δείκτης από παλαιό πρωτότυπο· η σχολική έκδοση και τυχόν εκδοτικά δικαιώματα χρειάζονται χωριστό έλεγχο.",
+          "verification": "Ανάγνωση κυρίου κειμένου στην επίσημη HTML, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένο χωρίο, όχι πλήρης αναπαραγωγή του ζητούμενου συμφραζομένου."
+        }
+      ]
     },
     {
       "id": "v3-solomos-woman-04",
@@ -1128,7 +1159,18 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "σαν την προσωπίδα την ύψινη",
+          "locator": "κεφ. 4, §25",
+          "work": "Η γυναίκα της Ζάκυθος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_2.html",
+          "rights": "Σύντομος δείκτης από παλαιό πρωτότυπο· η σχολική έκδοση και τυχόν εκδοτικά δικαιώματα χρειάζονται χωριστό έλεγχο.",
+          "verification": "Ανάγνωση κυρίου κειμένου στην επίσημη HTML, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένο χωρίο, όχι πλήρης αναπαραγωγή του ζητούμενου συμφραζομένου."
+        }
+      ]
     },
     {
       "id": "v3-solomos-woman-05",
@@ -1232,7 +1274,18 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "όταν επερισσέψανε οι χρείες, εχάσανε την ντροπή, ετρέχανε ολημερνίς.",
+          "locator": "κεφ. 3, §6",
+          "work": "Η γυναίκα της Ζάκυθος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_2.html",
+          "rights": "Σύντομος δείκτης από παλαιό πρωτότυπο· η σχολική έκδοση και τυχόν εκδοτικά δικαιώματα χρειάζονται χωριστό έλεγχο.",
+          "verification": "Ανάγνωση κυρίου κειμένου στην επίσημη HTML, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένο χωρίο, όχι πλήρης αναπαραγωγή του ζητούμενου συμφραζομένου."
+        }
+      ]
     },
     {
       "id": "v3-solomos-woman-08",
@@ -1260,7 +1313,18 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Ο διάβολος ίσως την είχε αδράξει,",
+          "locator": "κεφ. 4, §26",
+          "work": "Η γυναίκα της Ζάκυθος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_2.html",
+          "rights": "Σύντομος δείκτης από παλαιό πρωτότυπο· η σχολική έκδοση και τυχόν εκδοτικά δικαιώματα χρειάζονται χωριστό έλεγχο.",
+          "verification": "Ανάγνωση κυρίου κειμένου στην επίσημη HTML, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένο χωρίο, όχι πλήρης αναπαραγωγή του ζητούμενου συμφραζομένου."
+        }
+      ]
     },
     {
       "id": "v3-solomos-woman-09",
@@ -1288,7 +1352,18 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Οι γυναίκες επολεμούσετε (όμορφο πράμα",
+          "locator": "κεφ. 4, §15, ειρωνικός λόγος της ηρωίδας",
+          "work": "Η γυναίκα της Ζάκυθος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_2.html",
+          "rights": "Σύντομος δείκτης από παλαιό πρωτότυπο· η σχολική έκδοση και τυχόν εκδοτικά δικαιώματα χρειάζονται χωριστό έλεγχο.",
+          "verification": "Ανάγνωση κυρίου κειμένου στην επίσημη HTML, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένο χωρίο, όχι πλήρης αναπαραγωγή του ζητούμενου συμφραζομένου."
+        }
+      ]
     },
     {
       "id": "v3-solomos-woman-10",
