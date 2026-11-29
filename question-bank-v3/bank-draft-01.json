@@ -65,7 +65,18 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Από το μυριανάθεμα και τη βαριά κατάρα,\nη γης αναταράχτηκε κι ο Κωσταντής εβγήκε.",
+          "locator": "στ. 29–30",
+          "work": "Του νεκρού αδελφού",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_1.html",
+          "rights": "Σύντομο χωρίο δημοτικού τραγουδιού ή έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το εμφανιζόμενο κείμενο της επίσημης σχολικής HTML στις 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένο τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-dead-brother-03",
@@ -312,7 +323,18 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Οι οχτώ αδερφοί δε θέλουνε κι ο Κωσταντίνος θέλει.",
+          "locator": "στ. 8",
+          "work": "Του νεκρού αδελφού",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_1.html",
+          "rights": "Σύντομο χωρίο δημοτικού τραγουδιού ή έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το εμφανιζόμενο κείμενο της επίσημης σχολικής HTML στις 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένο τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-dead-brother-10",
@@ -339,7 +361,27 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "κι εθύμιασέ μας ο παπάς με περισσό λιβάνι",
+          "locator": "στ. 54",
+          "work": "Του νεκρού αδελφού",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_1.html",
+          "rights": "Σύντομο χωρίο δημοτικού τραγουδιού ή έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το εμφανιζόμενο κείμενο της επίσημης σχολικής HTML στις 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένο τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        },
+        {
+          "text": "Έχω καιρό π' αρρώστησα και πέσαν τα μαλλιά μου",
+          "locator": "στ. 62",
+          "work": "Του νεκρού αδελφού",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_1.html",
+          "rights": "Σύντομο χωρίο δημοτικού τραγουδιού ή έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το εμφανιζόμενο κείμενο της επίσημης σχολικής HTML στις 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένο τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-adrianople-01",
