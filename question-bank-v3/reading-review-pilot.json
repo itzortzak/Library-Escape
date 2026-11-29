@@ -1198,6 +1198,356 @@
       "context_review": "selected_indicators",
       "rights_review": "public_domain_original_edition_pending",
       "note": "Η συμμετοχή Ακαδημαϊκών, λογίων και πλήθους τεκμηριώνει τη δημόσια αναγνώριση της πνευματικής προσφοράς."
+    },
+    {
+      "question": "v3-adelfiki-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η τοπική αναφορά και η μετοχή του πληθυντικού εντοπίζουν την κοινή ανάγνωση· για την παραλαβή χρειάζεται η πλήρης περίοδος."
+    },
+    {
+      "question": "v3-adelfiki-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δείκτες οριοθετούν την ανασκευή, την καταγγελία της υποταγής και την τελική προτροπή· η ακριβής διάρθρωση απαιτεί τις παραγράφους."
+    },
+    {
+      "question": "v3-adelfiki-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ρητή αναφορά στο δίκαιο, την ισότητα και τα βιβλικά σύμβολα συνδέει τις επωνυμίες με την υπηρεσία των πιστών."
+    },
+    {
+      "question": "v3-adelfiki-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο δείκτης ανήκει στο παράθεμα από τους Πέρσες του Αισχύλου μέσα στο κείμενο του Κοραή· η λειτουργία του προκύπτει από την εισαγωγή του."
+    },
+    {
+      "question": "v3-vilaras-letter-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η προσφώνηση και η αναπαραγωγή του αντιλόγου ανήκουν σε διαφορετικά σημεία της επιστολής."
+    },
+    {
+      "question": "v3-vilaras-letter-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ερώτηση για την κατανόηση του Δημοσθένη εντοπίζει το αρχαίο παράδειγμα· απαιτείται και η αναφορά στον Ξενοφώντα."
+    },
+    {
+      "question": "v3-vilaras-letter-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η θυγατέρα και τα σπάργανα εντάσσονται στη μεταφορά της αυτόνομης ανάπτυξης της νεότερης γλώσσας."
+    },
+    {
+      "question": "v3-vilaras-letter-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο αξιολογικός χαρακτηρισμός υποστηρίζει την εμπιστοσύνη στον πλούτο· η προτροπή για μελέτη ακολουθεί στην ίδια παράγραφο."
+    },
+    {
+      "question": "v3-vilaras-letter-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η εκφώνηση διακρίνει τη δυσνόητη γλώσσα των λογίων από την αρχαία ελληνική ως πηγή λεξιλογίου."
+    },
+    {
+      "question": "v3-elenitsa-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αναφορά στις φαντασίες της ηρωίδας υποστηρίζει την πρόσβαση του αφηγητή στον εσωτερικό της κόσμο· δεν αρκεί για συνολικό χαρακτηρισμό της εστίασης."
+    },
+    {
+      "question": "v3-elenitsa-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η άγνοια της μητέρας αντιπαραβάλλεται με την προηγούμενη γνωστοποίηση του έρωτα στον αναγνώστη."
+    },
+    {
+      "question": "v3-elenitsa-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο ευθύς λόγος δηλώνει αυθόρμητη συγκατάθεση της κόρης."
+    },
+    {
+      "question": "v3-elenitsa-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η μεταφορά της ίασης αποκτά συγκεκριμένη σημασία από τη μετέπειτα πρόταση γάμου."
+    },
+    {
+      "question": "v3-elenitsa-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο ρητός δείκτης της απόκρυψης συνδέεται με την προηγούμενη αναφορά στην προσπάθεια φυσιολογικής συμπεριφοράς."
+    },
+    {
+      "question": "v3-elenitsa-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η κατακλείδα ορίζει το τέλος της ακολουθίας· οι χρονικοί προσδιορισμοί των προηγούμενων σκηνών απαιτούν πλήρη ανάγνωση."
+    },
+    {
+      "question": "v3-elenitsa-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η φράση δηλώνει τη θετική μεταβολή· η προηγούμενη λύπη και το πρόσωπο της ηρωίδας προσδιορίζονται στα συμφραζόμενα."
+    },
+    {
+      "question": "v3-elenitsa-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η προσωπική συγκατάθεση και ο οικογενειακός προγραμματισμός συνδέονται, χωρίς γενίκευση για όλες τις οικογένειες της εποχής."
+    },
+    {
+      "question": "v3-elenitsa-09",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η πρώτη φράση αφορά τα υλικά αγαθά· η κατακλείδα αναφέρεται στον σχεδιαζόμενο αρραβώνα."
+    },
+    {
+      "question": "v3-fagopoti-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δείκτες εντοπίζουν την εποχή, το γεύμα και την ανάπαυση· η προετοιμασία και η κοινή ευωχία απαιτούν τις ενδιάμεσες στροφές."
+    },
+    {
+      "question": "v3-fagopoti-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η συλλογική υποτακτική και το επίρρημα στηρίζουν την ερμηνεία της κοινής απόλαυσης."
+    },
+    {
+      "question": "v3-fagopoti-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η εποχή και ο τόπος της συνάντησης κατονομάζονται στα επιλεγμένα χωρία."
+    },
+    {
+      "question": "v3-fagopoti-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δείκτες συνδέουν τη φιλική συντροφιά με την πηγή και την υπαίθρια ευωχία."
+    },
+    {
+      "question": "v3-fagopoti-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι έξι διαδοχικές καταλήξεις επιτρέπουν τον έλεγχο του ΑΑΒΓΓΒ· η μουσικότητα είναι ερμηνεία της επαναλαμβανόμενης μορφής."
+    },
+    {
+      "question": "v3-skouzes-prison-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η επιφωνηματική διατύπωση αποδίδει το παιδικό βίωμα· η αναδρομική ανάλυση του δανεισμού βρίσκεται στην προηγούμενη παράγραφο."
+    },
+    {
+      "question": "v3-skouzes-prison-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η εγγύηση του χρέους και η έξοδος από το σχολείο είναι διακριτά επεισόδια· η πώληση των ελαιόδεντρων συνδέει την ακολουθία."
+    },
+    {
+      "question": "v3-skouzes-prison-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ερώτηση για τον δανεισμό εντάσσεται στη σειρά ερωτήσεων που αποτυπώνουν την αδυναμία εύρεσης χρημάτων."
+    },
+    {
+      "question": "v3-skouzes-prison-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αναφορά στην τροφή τεκμηριώνει τη φροντίδα· η προσπάθεια εξασφάλισης χρημάτων τεκμηριώνεται στο πλήρες χωρίο."
+    },
+    {
+      "question": "v3-skouzes-prison-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δύο χρονικοί προσδιορισμοί απαντούν στα δύο σκέλη της ερώτησης."
+    },
+    {
+      "question": "v3-skouzes-prison-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η απάντηση του παιδιού δηλώνει την επιθυμία αποφυλάκισης· προηγείται η πρόταση πώλησης των ελαιόδεντρων."
+    },
+    {
+      "question": "v3-skouzes-prison-09",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η συγκεκριμένη τροφή και ο διάλογος ενισχύουν τον βιωματικό χαρακτήρα· η πώληση εξετάζεται στο πλήρες κείμενο."
+    },
+    {
+      "question": "v3-skouzes-refugees-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δύο ρηματικοί τύποι δείχνουν τη μεταβολή του γραμματικού προσώπου· το υποκείμενο και η ενέργεια προσδιορίζονται στα συμφραζόμενα."
+    },
+    {
+      "question": "v3-skouzes-refugees-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η υποδοχή και η κακομεταχείριση ανήκουν σε δύο διακριτά στάδια της φυγής."
+    },
+    {
+      "question": "v3-skouzes-refugees-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο δείκτης εντοπίζει τη μαθητεία· οι σκοποί της προστασίας και της συντήρησης αναφέρονται στην ίδια περίοδο."
+    },
+    {
+      "question": "v3-skouzes-refugees-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αφήγηση αναφέρει 1790, ενώ το εισαγωγικό σημείωμα 1791. Η αναδιατύπωση ορίζει την αφηγηματική μαρτυρία ως ζητούμενο, όχι την ιστορική επαλήθευση."
+    },
+    {
+      "question": "v3-skouzes-refugees-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η υποδοχή και η κακομεταχείριση επιτρέπουν την αντιπαραβολή· η επαγγελματική συνεργασία του πατέρα βρίσκεται στην ενδιάμεση παράγραφο."
+    },
+    {
+      "question": "v3-skouzes-refugees-09",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Τα φτωχικά υπάρχοντα τεκμηριώνουν την ένδεια· η διαφορετική φορολογική κατάσταση αναφέρεται μετά την υποδοχή."
+    },
+    {
+      "question": "v3-kasomoulis-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ρητή διάψευση δείχνει τη διάκριση του τότε πιστευτού από την εκ των υστέρων αποτίμηση."
+    },
+    {
+      "question": "v3-kasomoulis-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αφηγηματική σήμανση του ανεκδότου και η οικογενειακή χειρονομία συνδέουν το ατομικό με το συλλογικό βίωμα."
+    },
+    {
+      "question": "v3-kasomoulis-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ζωική παρομοίωση συνοδεύεται από ρητή αναφορά στη σιωπή· το οικογενειακό πλαίσιο βρίσκεται στην ίδια πρόταση."
+    },
+    {
+      "question": "v3-kasomoulis-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Τα δάκρυα και η ευχή στηρίζουν την ερμηνεία του αποχωρισμού· η αλληλεγγύη αποτιμάται από τη συνολική σκηνή."
+    },
+    {
+      "question": "v3-kasomoulis-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αλλαγή ενδυμασίας εντοπίζεται στον δείκτη· η ερμηνεία περιορίζεται στην έκτακτη περίσταση."
+    },
+    {
+      "question": "v3-kolokotronis-memoir-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ρητή πρωτοπρόσωπη αναφορά στη συμμετοχή στηρίζει την ομοδιηγητική θέση του αφηγητή."
+    },
+    {
+      "question": "v3-kolokotronis-memoir-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η διαδοχή των ρημάτων συνδέεται με την παρατακτικότητα· για το συνολικό ύφος απαιτείται ευρύτερη ανάγνωση."
+    },
+    {
+      "question": "v3-kolokotronis-memoir-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αναφορά στην προσήλωση στα λάφυρα χρειάζεται την αμέσως επόμενη διατύπωση για τη μειωμένη προθυμία."
+    },
+    {
+      "question": "v3-makrygiannis-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο πρώτος πληθυντικός και η αποστροφή σε δεύτερο πρόσωπο υποστηρίζουν τη διάκριση της εκφοράς."
+    },
+    {
+      "question": "v3-makrygiannis-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ταυτότητα των αρχικών ευεργετών διευκρινίζεται στο σχολικό γλωσσάρι. Το χωρίο δεν αποτελεί γενικευτικό έπαινο των Ευρωπαίων."
+    },
+    {
+      "question": "v3-makrygiannis-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η προσφορά των αρχαίων αντιπαραβάλλεται προς την επικριτική αποτίμηση των νεότερων Ευρωπαίων."
+    },
+    {
+      "question": "v3-makrygiannis-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η διατύπωση διευκρινίζει ποιες ιστορικές ομάδες συγκρίνονται και αποφεύγει αόριστη αναφορά στις δύο ομάδες."
+    },
+    {
+      "question": "v3-makrygiannis-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η απαρίθμηση των αρνητικών χαρακτηρισμών στηρίζει τη συναισθηματική φόρτιση της πολιτικής κριτικής."
+    },
+    {
+      "question": "v3-makrygiannis-09",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δύο δείκτες συνδέουν την οικουμενική παιδεία με τη μεταφορική αποτίμηση της εξάρτησης."
     }
   ]
 }
