@@ -28,7 +28,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Ελένη προξενολογούν, Ελένη κάνουν νύφη.\nΜήνες τση τάζουν τα προικιά και χρόνους τ' αντιπροίκια.",
+          "locator": "αρχικοί δύο στίχοι",
+          "work": "Της νύφης που κακοπάθησε",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-bride-02",
@@ -136,7 +145,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Κι εκείνη δεν τον άκουσε, μονάχη της κινάει",
+          "locator": "αναχώρηση της Ελένης",
+          "work": "Της νύφης που κακοπάθησε",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-bride-06",
@@ -163,7 +181,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Μία Κυριακή και μία Λαμπρή, μία πίσημον ημέρα",
+          "locator": "εορτάσιμη ημέρα",
+          "work": "Της νύφης που κακοπάθησε",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-bride-07",
@@ -244,7 +271,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Ελένη προξενολογούν, Ελένη κάνουν νύφη.\nΜήνες τση τάζουν τα προικιά και χρόνους τ' αντιπροίκια.",
+          "locator": "αρχικοί δύο στίχοι",
+          "work": "Της νύφης που κακοπάθησε",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-bride-10",
@@ -298,7 +334,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Γιατί είναι μαύρα τα βουνά και στέκουν βουρκωμένα;\nΜην άνεμος τα πολεμά, μήνα βροχή τα δέρνει;",
+          "locator": "αρχικοί στίχοι",
+          "work": "Γιατί είναι μαύρα τα βουνά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-charon-02",
@@ -325,7 +370,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "γνωρίζονται τ' αντρόγενα και χωρισμό δεν έχουν.",
+          "locator": "καταληκτικός στίχος",
+          "work": "Γιατί είναι μαύρα τα βουνά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-charon-03",
@@ -352,7 +406,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Γιατί είναι μαύρα τα βουνά και στέκουν βουρκωμένα;\nΜην άνεμος τα πολεμά, μήνα βροχή τα δέρνει;",
+          "locator": "αρχικοί στίχοι",
+          "work": "Γιατί είναι μαύρα τα βουνά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-charon-04",
@@ -379,7 +442,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Γιατί είναι μαύρα τα βουνά και στέκουν βουρκωμένα;\nΜην άνεμος τα πολεμά, μήνα βροχή τα δέρνει;",
+          "locator": "αρχικοί στίχοι",
+          "work": "Γιατί είναι μαύρα τα βουνά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-charon-05",
@@ -406,7 +478,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "γνωρίζονται τ' αντρόγενα και χωρισμό δεν έχουν.",
+          "locator": "καταληκτικός στίχος",
+          "work": "Γιατί είναι μαύρα τα βουνά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-charon-06",
@@ -433,7 +514,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Χάρε μου, διάβ' από χωριό, κάτσε σε κρύα βρύση,",
+          "locator": "παράκληση των νεκρών",
+          "work": "Γιατί είναι μαύρα τα βουνά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-charon-07",
@@ -514,7 +604,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "γνωρίζονται τ' αντρόγενα και χωρισμό δεν έχουν.",
+          "locator": "καταληκτικός στίχος",
+          "work": "Γιατί είναι μαύρα τα βουνά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-charon-10",
