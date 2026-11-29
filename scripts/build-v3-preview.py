@@ -76,6 +76,28 @@ def replace_once(old, new):
         raise RuntimeError(f"Expected unique patch anchor: {old[:100]!r}, got {html.count(old)}")
     html = html.replace(old, new, 1)
 
+
+# Enlarged gallery: preserve the legacy archive, gate and principal axis; add a
+# separate eastern stair plaza and a rear gallery. Patch only the v3 build.
+replace_once("const W=27,H=23;", "const W=35,H=29;")
+replace_once("for(let z of [7,8,12,13,17,18])for(let x of [2,6,15,23])", "for(let z of [7,8,12,13,17,18,23,24])for(let x of [2,6,15,20,30,32])")
+replace_once("if([0,5,9].includes(r)){for(let z=11;z<=16;z++)for(let x=16;x<=18;x++)map[z][x]=0;for(let z=12;z<=16;z++)for(let x=17;x<=18;x++)map[z][x]=3;if(!floor){map[16][17]=0;map[16][18]=0;}else{map[11][17]=0;map[11][18]=0;}}", "if([0,5,9].includes(r)){for(let z=12;z<=16;z++)for(let x=25;x<=26;x++)map[z][x]=3;if(!floor){map[16][25]=0;map[16][26]=0;}}")
+replace_once("for(let z of [9,16,20,21])", "for(let z of [9,16,20,21,25,26,27])")
+replace_once("if([0,5,9].includes(r))for(let z of [10,11,17,18])for(let x=16;x<=19;x++)map[z][x]=0;", "for(let z=1;z<H-1;z++)for(let x=22;x<=24;x++)if(map[z][x]===2)map[z][x]=0; if([0,5,9].includes(r))for(let z=8;z<=21;z++)for(let x=22;x<=29;x++)if(map[z][x]===2)map[z][x]=0;")
+replace_once("l.floor&&x>=17&&x<=18&&z>=12&&z<=16", "l.floor&&x>=25&&x<=26&&z>=12&&z<=16")
+replace_once("!l.floor&&x>=16&&x<=18&&z>=11&&z<=16", "!l.floor&&x>=24&&x<=26&&z>=11&&z<=16")
+replace_once("let x=17.5,z=16.5;if(!l.floor)", "let x=25.5,z=16.5;if(!l.floor)")
+replace_once("stairs=[17.5,16.5]", "stairs=[25.5,16.5]")
+replace_once("s?.floor?[17.5,11.5]:stairs", "s?.floor?[25.5,11.5]:stairs")
+replace_once("cam={x:17.5,z:s.floor?10.4:17.5", "cam={x:25.5,z:s.floor?10.4:17.5")
+# Extend lighting along the larger galleries and mark the stair plaza independently.
+replace_once("for(let z of [2.5,6.5,11.5]){m.cyl(11.5", "for(let z of [2.5,6.5,11.5,17.5,23.5]){m.cyl(11.5")
+replace_once("// Ascending flight at ground level; descending flight and open stairwell upstairs.", """// Distinctively lit stair plaza, with no shelves in its approach zone.
+if([0,5,9].includes(l.r)){for(let z of [9.5,19.5]){m.cyl(25.5,3.0,z,.07,.45,'#b79d65');m.cyl(25.5,2.85,z,.58,.12,'#b79d65');for(let i=0;i<6;i++){let a=i*Math.PI/3;m.cyl(25.5+.44*Math.cos(a),2.91,z+.44*Math.sin(a),.055,.16,'#fff0ae',8,1)}}for(let z of [9.5,10.5,17.5,18.5,19.5])m.box(25.5,.007,z,3.2,.018,.96,'#6f526e');}
+// Ascending flight at ground level; descending flight and open stairwell upstairs.""")
+# Increase the raycasting distance to suit the expanded floor.
+replace_once("if(dep>25)continue;", "if(dep>38)continue;")
+
 # Keep preview save data isolated from the production game.
 replace_once("STORE='literary-room-v105-progress'", "STORE='literary-room-v3-preview-progress'")
 replace_once("BANKSTORE='literary-room-v10-bank'", "BANKSTORE='literary-room-v3-preview-legacy-disabled'")
