@@ -145,15 +145,21 @@ def main():
             if a.check_source:
                 if url not in cache and (not a.max_sources or attempts < a.max_sources):
                     attempts += 1
-                    try:
-                        cache[url] = (fetch(url, a.timeout), None)
-                    except Exception as exc:
-                        cache[url] = (None, type(exc).__name__)
+                    # Retry transient transport failures, without treating an
+                    # unreachable source as a textual match or changing its URL.
+                    for retry in range(3):
+                        try:
+                            cache[url] = (fetch(url, a.timeout), None)
+                            break
+                        except Exception as exc:
+                            cache[url] = (None, type(exc).__name__)
+                            if retry < 2:
+                                time.sleep(1.5 * (retry + 1))
                     time.sleep(0.4)
                 if url in cache:
                     source, error = cache[url]
                     status = "unavailable" if error else ("literal_match" if normalize(e["text"]) in source else "not_found")
-            results.append({"question":q["id"],"excerpt_index":i,"work":e["work"],"source":url,"locator":e["locator"],"status":status})
+            results.append({"question":q["id"],"excerpt_index":i,"work":e["work"],"source":url,"locator":e["locator"],"status":status,"source_error":cache.get(url,(None,None))[1] if status == "unavailable" else None})
     # Record a distinct review queue: source match is not a relevance or rights decision.
     review_queue = []
     pilot_path = BANK / "reading-review-pilot.json"
