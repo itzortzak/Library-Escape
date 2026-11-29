@@ -72,6 +72,45 @@ def fetch(url, timeout):
             raise ValueError("Empty or incomplete source")
         return text
 
+def pedagogical_screen(questions):
+    """Descriptive statistics and triage flags, not a difficulty calibration."""
+    levels = {"1": 0, "2": 0, "3": 0}
+    room_levels = {str(room): dict(levels) for room in range(10)}
+    coverage_levels = dict(levels)
+    longest = []
+    strong_length_gap = []
+    pending_by_work = {}
+    for q in questions:
+        level = str(q["level"])
+        room = str(q["room"])
+        levels[level] += 1
+        room_levels[room][level] += 1
+        if q.get("excerpts"):
+            coverage_levels[level] += 1
+        if q.get("category") != "theory" and not q.get("excerpts"):
+            key = (q["author"], q["work"])
+            pending_by_work[key] = pending_by_work.get(key, 0) + 1
+        lengths = [len(normalize(option)) for option in q["options"]]
+        answer = len(normalize(q["correct"]))
+        distractors = [len(normalize(option)) for option in q["options"] if option != q["correct"]]
+        if distractors and answer > max(distractors):
+            longest.append(q["id"])
+        # A deliberately conservative flag: longest correct answer by at
+        # least 25 characters AND 50 percent. Not evidence of invalidity.
+        if distractors and answer - max(distractors) >= 25 and answer >= 1.5 * max(distractors):
+            strong_length_gap.append({"question": q["id"], "room": q["room"],
+                                      "level": q["level"], "answer_chars": answer,
+                                      "distractor_chars": sorted(distractors)})
+    return {"levels": levels, "room_levels": room_levels,
+            "excerpt_questions_by_level": coverage_levels,
+            "strict_longest_count": len(longest), "strict_longest_ids": longest,
+            "strong_length_gap_count": len(strong_length_gap),
+            "strong_length_gap": strong_length_gap,
+            "pending_by_work": [{"author": a, "work": w, "missing": n}
+                                for (a, w), n in sorted(pending_by_work.items(),
+                                                       key=lambda item: (-item[1], item[0]))],
+            "limitations": "Assigned levels are editorial labels. Answer-length differences are triage flags, not defects. Empirical difficulty, discrimination and distractor functioning require student response data."}
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--check-source", action="store_true", help="Opt in to network retrieval of official school pages")
@@ -140,6 +179,7 @@ def main():
                              "rights_review":pilot_by_id.get(q["id"], {}).get("rights_review","pending"),
                              "review_note":pilot_by_id.get(q["id"], {}).get("note","")})
     report = {"total_questions":len(questions),
+              "pedagogical_screen":pedagogical_screen(questions),
               "review_queue":review_queue,
               "reviewed_indicators_questions":len(pilot_by_id),
               "literary_questions":sum(q.get("category")!="theory" for q in questions),
