@@ -153,7 +153,7 @@
       "category": "anthology_deepening",
       "excerpts": [
         {
-          "text": "Ήθελε δεχτούν εκείνον",
+          "text": "Ήθελε δεχτούν εκείνον, οπού ήθελε κρίνουνε κατάλληλον να κάμει την ευδαιμονίαν τους, και ήθελε απορρίψουνε τον κερδοσκόπο",
           "locator": "κατακλείδα, αρχή τελευταίας περιόδου (HTML 21)",
           "work": "Τα μυστήρια της Κεφαλονιάς – Η προίκα",
           "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD5_2.html",
@@ -519,6 +519,15 @@
       "legacyAction": "enrichment",
       "category": "anthology_deepening",
       "excerpts": [
+        {
+          "text": "μην τους κλαις, ο καημός σου όσος και να 'ναι.",
+          "locator": "στ. 4 (HTML 28)",
+          "work": "Λήθη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_1.html",
+          "rights": "Σύντομο απόσπασμα παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση επίσημης σχολικής HTML στις 29 Νοεμβρίου 2026· η θέση ανάκτησης καταγράφεται στο locator.",
+          "scope": "Επιλεγμένο τεκμήριο· η απάντηση μπορεί να απαιτεί τα πλήρη συμφραζόμενα."
+        },
         {
           "text": "τους ζωντανούς τα μάτια σου ας θρηνήσουν:",
           "locator": "στ. 13 (HTML 39)",
