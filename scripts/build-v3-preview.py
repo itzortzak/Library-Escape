@@ -18,6 +18,36 @@ by_id = {e["id"]: e for e in catalogue}
 by_title = {e.get("legacyBankTitle", e["work"]): e for e in catalogue}
 # Prior first editorial passes (not independent approval); later batches require explicit additions.
 reviewed_files = {f"bank-draft-{i:02d}.json" for i in range(1, 25)} | {"theory-draft-01.json", "theory-draft-02.json", "comparative-draft-01.json", "comparative-draft-02.json", "comparative-draft-03.json", "comparative-draft-04.json", "comparative-draft-05.json"}
+# Additional filters follow the printed anthology's contents; retain the historical period.
+def entry_filters(e):
+    group, number = map(int, e["id"].split("-"))
+    labels = [e["period"]]
+    if group == 1:
+        if number <= 16:
+            labels.append("Δημοτικό τραγούδι")
+            labels.append(next(label for limit, label in [
+                (2, "Παραλογές"), (5, "Ακριτικά τραγούδια"),
+                (8, "Του Χάροντα – Του Κάτω Κόσμου"),
+                (13, "Ιστορικά τραγούδια"), (16, "Κλέφτικα τραγούδια")
+            ] if number <= limit))
+        else:
+            labels.append("Η λόγια δημιουργία")
+            labels.append({17:"Έπος του Διγενή Ακρίτα", 18:"Πτωχοπροδρομικά",
+                           19:"Ιπποτικά μυθιστορήματα", 20:"Χρονικά", 21:"Θρήνοι"}[number])
+    elif group == 2:
+        labels.append("Καταλόγια" if number == 1 else "Κυπριακά" if number == 2 else "Κρητική λογοτεχνία")
+    elif group == 3:
+        labels.append(next(label for limit, label in [
+            (2,"Λαϊκές αφηγήσεις"), (4,"Εκκλησιαστική ρητορική"),
+            (11,"Νεοελληνικός Διαφωτισμός"), (14,"Οι πρόδρομοι"),
+            (19,"Απομνημονεύματα")
+        ] if number <= limit))
+    elif group == 5:
+        labels.append("Ποίηση του Ρομαντισμού" if number <= 5 else "Η πεζογραφία – Το μυθιστόρημα")
+    elif group == 7:
+        labels.append("Ποίηση της Νέας Αθηναϊκής Σχολής" if number <= 29 else "Δημοτικισμός")
+    return labels
+
 questions = []
 for p in sorted(bankdir.glob("*-draft-*.json")):
     if not re.fullmatch(r"(bank|comparative|theory)-draft-\d+\.json", p.name):
@@ -26,12 +56,15 @@ for p in sorted(bankdir.glob("*-draft-*.json")):
         q = dict(q)
         if q.get("category") == "theory":
             periods = ["Θεωρία λογοτεχνίας"]
+            authors = [q["author"]]
         elif q.get("category") == "comparative":
-            periods = list(dict.fromkeys(by_id[e]["period"] for e in q["comparisonEntryIds"]))
+            periods = list(dict.fromkeys(label for eid in q["comparisonEntryIds"] for label in entry_filters(by_id[eid])))
+            authors = list(dict.fromkeys(by_id[eid]["author"] for eid in q["comparisonEntryIds"]))
         else:
             e = by_id[q["entryId"]] if q.get("entryId") else by_title[q["work"]]
-            periods = [e["period"]]
-        q.update(periods=periods, reviewed=p.name in reviewed_files)
+            periods = entry_filters(e)
+            authors = [e["author"]]
+        q.update(periods=periods, authors=authors, reviewed=p.name in reviewed_files)
         questions.append(q)
 assert len(questions) == 1350
 assert len({q["id"] for q in questions}) == 1350

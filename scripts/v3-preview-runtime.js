@@ -1,7 +1,27 @@
 // Preview-only runtime. The existing 3D renderer and puzzle mechanics are retained.
 const V3_ROOMS=Array.from({length:10},(_,r)=>V3_DATA.filter(q=>q.room===r));
 const V3_REVIEWED=V3_ROOMS.map(room=>room.filter(q=>q.reviewed));
-const V3_PERIODS=[...new Set(V3_DATA.flatMap(q=>q.periods))].sort((a,b)=>a.localeCompare(b,'el'));
+const V3_SECTION_GROUPS=[
+ ["Πρώτη περίοδος (10ος αι.–1453)","Δημοτικό τραγούδι","Παραλογές","Ακριτικά τραγούδια","Του Χάροντα – Του Κάτω Κόσμου","Ιστορικά τραγούδια","Κλέφτικα τραγούδια","Η λόγια δημιουργία","Έπος του Διγενή Ακρίτα","Πτωχοπροδρομικά","Ιπποτικά μυθιστορήματα","Χρονικά","Θρήνοι"],
+ ["Δεύτερη περίοδος (1453–1669)","Καταλόγια","Κυπριακά","Κρητική λογοτεχνία"],
+ ["Τρίτη περίοδος (1669–1830)","Λαϊκές αφηγήσεις","Εκκλησιαστική ρητορική","Νεοελληνικός Διαφωτισμός","Οι πρόδρομοι","Απομνημονεύματα"],
+ ["Επτανησιακή Σχολή"],
+ ["Φαναριώτες και Ρομαντική Σχολή των Αθηνών","Ποίηση του Ρομαντισμού","Η πεζογραφία – Το μυθιστόρημα"],
+ ["Ξένη λογοτεχνία"],
+ ["Νέα Αθηναϊκή Σχολή","Ποίηση της Νέας Αθηναϊκής Σχολής","Δημοτικισμός"],
+ ["Θεωρία λογοτεχνίας"]
+];
+const V3_PERIODS=[...new Set(V3_DATA.flatMap(q=>q.periods))];
+const v3NameParts=name=>{
+ const base=name.replace(/\s*\([^)]*\)\s*$/,'').trim(), suffix=name.slice(base.length);
+ const unchanged=['Δημοτικό τραγούδι','Πρωτότυπο διδακτικό παράδειγμα','Κοσμάς Αιτωλός','Ευθύμιος'];
+ if(unchanged.includes(base)||!base.includes(' '))return {key:base,label:name};
+ const words=base.split(/\s+/),last=words.pop();
+ return {key:last+' '+words.join(' '),label:last+', '+words.join(' ')+suffix};
+};
+const v3AuthorCompare=(a,b)=>v3NameParts(a).key.localeCompare(v3NameParts(b).key,'el')||a.localeCompare(b,'el');
+const v3Authors=q=>q.authors||[q.author];
+const v3AuthorMatches=(q,a)=>a==='all'||v3Authors(q).includes(a);
 const V3_SEEN='literary-room-v3-preview-seen';
 let v3Seen=new Set();
 try{const old=JSON.parse(getStore(V3_SEEN)||'[]');if(Array.isArray(old))v3Seen=new Set(old.filter(id=>typeof id==='string'));}catch{}
@@ -9,17 +29,17 @@ bankFor=function(collection){return collection==='v3-all'?V3_ROOMS:V3_REVIEWED};
 const v3PeriodMatches=(q,p)=>p==='all'||q.periods.includes(p);
 available=function(){
  const bank=bankFor($('collection').value),p=$('period').value,a=$('author').value,w=$('work').value,d=$('level').value,n=$('count').value;
- return [...document.querySelectorAll('[data-room]:checked')].map(x=>+x.value).map(r=>({r,questions:bank[r].filter(q=>v3PeriodMatches(q,p)&&(a==='all'||q.author===a)&&(w==='all'||q.work===w)&&(d==='all'||q.level===+d))})).filter(x=>x.questions.length).map(x=>({...x,count:n==='all'?x.questions.length:Math.min(+n,x.questions.length)}));
+ return [...document.querySelectorAll('[data-room]:checked')].map(x=>+x.value).map(r=>({r,questions:bank[r].filter(q=>v3PeriodMatches(q,p)&&v3AuthorMatches(q,a)&&(w==='all'||q.work===w)&&(d==='all'||q.level===+d))})).filter(x=>x.questions.length).map(x=>({...x,count:n==='all'?x.questions.length:Math.min(+n,x.questions.length)}));
 };
 filterValues=function(){
  const b=bankFor($('collection').value).flat().filter(q=>v3PeriodMatches(q,$('period').value)),prevA=$('author').value,prevW=$('work').value;
  const fill=(id,values,prev,label)=>{
   const el=$(id);el.replaceChildren(new Option(label,'all'));
-  for(const v of [...new Set(values)].filter(Boolean).sort((a,b)=>a.localeCompare(b,'el')))el.add(new Option(v,v));
+  for(const v of [...new Set(values)].filter(Boolean).sort(id==='author'?v3AuthorCompare:(a,b)=>a.localeCompare(b,'el')))el.add(new Option(id==='author'?v3NameParts(v).label:v,v));
   if([...el.options].some(x=>x.value===prev))el.value=prev;
  };
- fill('author',b.map(q=>q.author),prevA,'Όλοι οι συγγραφείς');
- fill('work',b.filter(q=>$('author').value==='all'||q.author===$('author').value).map(q=>q.work),prevW,'Όλα τα έργα');
+ fill('author',b.flatMap(v3Authors),prevA,'Όλοι οι συγγραφείς');
+ fill('work',b.filter(q=>v3AuthorMatches(q,$('author').value)).map(q=>q.work),prevW,'Όλα τα έργα');
  updateMenu();
 };
 const v3SafeSource=url=>{try{const u=new URL(url);return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&((u.hostname==='ebooks.edu.gr'&&u.pathname.startsWith('/ebooks/'))||(u.hostname==='dev.old.ebooks.edu.gr'&&u.pathname.startsWith('/modules/ebook/show.php/DSGL-A111/')));}catch{return false}};
@@ -33,17 +53,25 @@ passage=function(q){
   return '<li>'+(safe?'<a target="_blank" rel="noopener noreferrer" href="'+esc(r.url)+'">'+title+'</a>':title)+'</li>';
  }).join('');
  const body=q.category==='theory'?'<blockquote class="quote">«'+esc(q.text)+'»</blockquote>':'<p class="quote">'+esc(q.text)+'</p>';
- return body+'<p class="source">Πηγή: '+esc(q.source)+'</p><ul class="source">'+links+'</ul><p class="note">'+(q.category==='theory'?'Πρωτότυπο διδακτικό παράδειγμα θεωρίας.':q.reviewed?'Πρώτη επιμέλεια· απαιτείται τελική αξιολόγηση.':'Προσχέδιο προς φιλολογική επαλήθευση.')+'</p>';
+ return body+'<p class="source">Πηγή: '+esc(q.source)+'</p><ul class="source">'+links+'</ul>';
 };
 const v3OldMenu=menu;
 menu=function(){
  v3OldMenu();
- const el=$('collection');el.replaceChildren(new Option('Πλήρης συλλογή · '+V3_REVIEWED.flat().length+' γρίφοι','v3-reviewed'),new Option('Πλήρης συλλογή (εναλλακτική επιλογή) · '+V3_DATA.length+' γρίφοι','v3-all'));
- const periodEl=$('period');periodEl.replaceChildren(new Option('Όλες','all'));for(const p of V3_PERIODS)periodEl.add(new Option(p,p));
+ const el=$('collection');el.replaceChildren(new Option('Πλήρης συλλογή','v3-reviewed'));el.style.display='none';for(const label of document.querySelectorAll('label[for="collection"]'))label.style.display='none';if(el.parentElement?.tagName==='LABEL')el.parentElement.style.display='none';
+ const periodEl=$('period');periodEl.replaceChildren(new Option('Όλες οι ενότητες','all'));for(const label of document.querySelectorAll('label[for="period"]'))label.textContent='Λογοτεχνική περίοδος / ενότητα';for(const group of V3_SECTION_GROUPS){const [period,...sections]=group;if(!V3_PERIODS.includes(period))continue;periodEl.add(new Option(period,period));for(const section of sections)if(V3_PERIODS.includes(section))periodEl.add(new Option('　'+section,section));}for(const p of V3_PERIODS)if(![...periodEl.options].some(o=>o.value===p))periodEl.add(new Option(p,p));
  const all=$('count').querySelector('option[value="all"]');if(all)all.textContent='Όλες οι διαθέσιμες';
  $('legacyImport')?.remove();
- const notice=document.createElement('p');notice.className='notice';notice.textContent='v3.0.0-rc.1 — 1.350 γρίφοι. Έχει ολοκληρωθεί η πρώτη φιλολογική επιμέλεια· εκκρεμούν ανεξάρτητη αξιολόγηση και δοκιμές με μαθητές. Για τα χωρία συμβουλεύσου το σχολικό ανθολόγιο από τους συνδέσμους.';
- $('dialogBody').prepend(notice);filterValues();
+ // Retain file-import functionality internally, but do not expose technical controls in the student menu.
+ for(const node of $('dialogBody').querySelectorAll('label,button,a,span,p,summary')){
+  const t=node.textContent.trim();
+  if(/^(Εισαγωγή|Εξαγωγή) προόδου(?:\s+JSON)?$/i.test(t)||/^(Εισαγωγή|Εξαγωγή)\s+JSON$/i.test(t)||/πρώτη φιλολογική επιμέλεια|εκκρεμούν ανεξάρτητη αξιολόγηση/i.test(t)){
+   const control=node.closest('button,label,a,summary')||node;
+   control.style.display='none';
+   if(control.tagName==='LABEL'&&control.htmlFor){const target=document.getElementById(control.htmlFor);if(target?.type==='file')target.style.display='none';}
+  }
+ }
+ filterValues();
 };
 function selectV3Rooms(rows,level){
  const workCounts=new Map();
