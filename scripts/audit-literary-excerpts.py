@@ -117,6 +117,14 @@ def main():
             results.append({"question":q["id"],"excerpt_index":i,"work":e["work"],"source":url,"locator":e["locator"],"status":status})
     # Record a distinct review queue: source match is not a relevance or rights decision.
     review_queue = []
+    pilot_path = BANK / "reading-review-pilot.json"
+    pilot = json.loads(pilot_path.read_text(encoding="utf-8"))["reviews"] if pilot_path.exists() else []
+    pilot_by_id = {x["question"]: x for x in pilot}
+    if len(pilot_by_id) != len(pilot):
+        raise ValueError("Duplicate item-level review")
+    question_ids = {q["id"] for q in questions if q.get("category") != "theory" and q.get("excerpts")}
+    if not set(pilot_by_id).issubset(question_ids):
+        raise ValueError("Review references a missing literary question or excerpt")
     by_question = {}
     for item in results:
         by_question.setdefault(item["question"], []).append(item)
@@ -127,9 +135,13 @@ def main():
         state = "no_excerpt" if not checks else ("source_issue" if any(x["status"] in {"not_found","unavailable"} for x in checks) else ("source_pending" if any(x["status"] == "not_checked" for x in checks) else "literal_match"))
         review_queue.append({"question":q["id"],"work":q["work"],"author":q["author"],"category":q.get("category","anthology"),"source_state":state,
                              "source_locator":q["sourceLocator"],"source_url":q["sourceUrl"],
-                             "philological_review":"pending","context_review":"pending","rights_review":"pending"})
+                             "philological_review":pilot_by_id.get(q["id"], {}).get("philological_review","pending"),
+                             "context_review":pilot_by_id.get(q["id"], {}).get("context_review","pending"),
+                             "rights_review":pilot_by_id.get(q["id"], {}).get("rights_review","pending"),
+                             "review_note":pilot_by_id.get(q["id"], {}).get("note","")})
     report = {"total_questions":len(questions),
               "review_queue":review_queue,
+              "reviewed_indicators_questions":len(pilot_by_id),
               "literary_questions":sum(q.get("category")!="theory" for q in questions),
               "questions_with_excerpts":sum(bool(q.get("excerpts")) for q in questions),
               "comparative_with_excerpts":sum(q.get("category")=="comparative" and bool(q.get("excerpts")) for q in questions),
