@@ -115,7 +115,21 @@ def main():
                     source, error = cache[url]
                     status = "unavailable" if error else ("literal_match" if normalize(e["text"]) in source else "not_found")
             results.append({"question":q["id"],"excerpt_index":i,"work":e["work"],"source":url,"locator":e["locator"],"status":status})
+    # Record a distinct review queue: source match is not a relevance or rights decision.
+    review_queue = []
+    by_question = {}
+    for item in results:
+        by_question.setdefault(item["question"], []).append(item)
+    for q in questions:
+        if q.get("category") == "theory":
+            continue
+        checks = by_question.get(q["id"], [])
+        state = "no_excerpt" if not checks else ("source_issue" if any(x["status"] in {"not_found","unavailable"} for x in checks) else ("source_pending" if any(x["status"] == "not_checked" for x in checks) else "literal_match"))
+        review_queue.append({"question":q["id"],"work":q["work"],"author":q["author"],"category":q.get("category","anthology"),"source_state":state,
+                             "source_locator":q["sourceLocator"],"source_url":q["sourceUrl"],
+                             "philological_review":"pending","context_review":"pending","rights_review":"pending"})
     report = {"total_questions":len(questions),
+              "review_queue":review_queue,
               "literary_questions":sum(q.get("category")!="theory" for q in questions),
               "questions_with_excerpts":sum(bool(q.get("excerpts")) for q in questions),
               "comparative_with_excerpts":sum(q.get("category")=="comparative" and bool(q.get("excerpts")) for q in questions),
