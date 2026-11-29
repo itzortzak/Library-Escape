@@ -28,7 +28,7 @@ const assert=require('node:assert/strict');
     if(q.excerpts?.length){
      count++;if(q.category==='comparative'&&cards.every(c=>c.querySelector('.v3-excerpt')))paired++;
      if(quotes.length!==q.excerpts.length||q.excerpts.some(e=>!quotes.some(x=>x.textContent===e.text)))failures.push(q.id);
-     if(quotes.some(x=>x.style.whiteSpace!=='pre-wrap'))failures.push(q.id);
+     if(quotes.some(x=>x.style.whiteSpace!=='pre-wrap')||cards.filter(c=>c.querySelector('.v3-excerpt')).some(c=>!c.querySelector('.v3-context-note')))failures.push(q.id);
      const old={...q};delete old.excerpts;delete old.readingRefs;
      if(passage(old)!==passage(q))failures.push(q.id+' saved-game reading');
     }else{fallback++;if(quotes.length||!div.textContent.includes('δεν έχει ενσωματωθεί αυτούσιο'))failures.push(q.id);}
@@ -36,7 +36,7 @@ const assert=require('node:assert/strict');
    return {count,paired,fallback,failures};
   });
   assert.deepEqual(reading.failures,[]);
-  assert(reading.count===471&&reading.paired===24&&reading.fallback>0,JSON.stringify(reading));
+  assert(reading.count===506&&reading.paired===26&&reading.fallback===744,JSON.stringify(reading));
   console.log('PASS: reading cards, exact excerpt rendering, comparative pairs and saved-game references:',reading);
   assert.equal(await page.evaluate(()=>v3SafeSource('https://dev.old.ebooks.edu.gr/modules/ebook/show.php/DSGL-A111/262/1917,6376/')),true);
   assert.equal(await page.evaluate(()=>v3SafeSource('https://ebooks.edu.gr.example.org/ebooks/')),false);
