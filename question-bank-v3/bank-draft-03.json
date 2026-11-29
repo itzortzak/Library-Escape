@@ -436,7 +436,34 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "αν δεν τους κουβανείς μες στην ψυχή σου,",
+          "locator": "α΄ ενότητα, όρος για τη συνάντηση των τεράτων",
+          "work": "Ιθάκη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG3_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο.",
+          "verification": "Κυριολεκτική αντιστοιχία προηγούμενης εγγραφής στο run 46279999537· επιλογή για νέο ερώτημα."
+        },
+        {
+          "text": "σε πόλεις Αιγυπτιακές πολλές να πας,",
+          "locator": "δεύτερη στροφή, αναφορά στην Αίγυπτο",
+          "work": "Ιθάκη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG3_2.html",
+          "rights": "Σύντομο χωρίο έργου του Κ. Π. Καβάφη, σχολική μεταγραφή.",
+          "verification": "Κυριολεκτική αντιστοιχία προηγούμενης εγγραφής στο run 46279999537· επιλογή για νέο ερώτημα.",
+          "scope": "Επιλεγμένο τεκμήριο· απαιτείται ανάγνωση των πλήρων συμφραζομένων."
+        },
+        {
+          "text": "ήδη θα το κατάλαβες οι Ιθάκες τι σημαίνουν.",
+          "locator": "τελευταίος στίχος",
+          "work": "Ιθάκη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG3_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο.",
+          "verification": "Κυριολεκτική αντιστοιχία προηγούμενης εγγραφής στο run 46279999537· επιλογή για νέο ερώτημα."
+        }
+      ]
     },
     {
       "id": "v3-ithaca-03",
@@ -891,7 +918,36 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Ως τ' όνομά του κι η περιβολή, κοσμίως ελληνική.",
+          "locator": "αρχική παρουσίαση",
+          "work": "Ηγεμών εκ Δυτικής Λιβύης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_6.html",
+          "rights": "Σύντομο χωρίο του Καβάφη (1863–1933), σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση του κύριου ποιητικού κειμένου στην επίσημη HTML, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένοι δείκτες· απαιτείται ανάγνωση των συμφραζομένων."
+        },
+        {
+          "text": "Αγόραζε βιβλία ελληνικά,",
+          "locator": "πρώτη ενότητα",
+          "work": "Ηγεμών εκ Δυτικής Λιβύης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_6.html",
+          "rights": "Σύντομο χωρίο του Καβάφη (1863–1933), σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση του κύριου ποιητικού κειμένου στην επίσημη HTML, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένοι δείκτες· απαιτείται ανάγνωση των συμφραζομένων."
+        },
+        {
+          "text": "Προπάντων δε άνθρωπος λιγομίλητος.",
+          "locator": "πρώτη ενότητα",
+          "work": "Ηγεμών εκ Δυτικής Λιβύης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_6.html",
+          "rights": "Σύντομο χωρίο του Καβάφη (1863–1933), σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση του κύριου ποιητικού κειμένου στην επίσημη HTML, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένοι δείκτες· απαιτείται ανάγνωση των συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-hegemon-06",
@@ -1178,7 +1234,45 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Αυτόν τον είπαν Βασιλέα των Βασιλέων.",
+          "locator": "ανακήρυξη Καισαρίωνα",
+          "work": "Αλεξανδρινοί βασιλείς",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_5.html",
+          "rights": "Σύντομο χωρίο του Καβάφη (1863–1933), σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση του κύριου ποιητικού κειμένου στην επίσημη HTML, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένοι δείκτες· απαιτείται ανάγνωση των συμφραζομένων."
+        },
+        {
+          "text": "ντυμένος σε μετάξι τριανταφυλλί,",
+          "locator": "περιγραφή του Καισαρίωνα",
+          "work": "Αλεξανδρινοί βασιλείς",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_5.html",
+          "rights": "Σύντομο χωρίο του Καβάφη (1863–1933), σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση του κύριου ποιητικού κειμένου στην επίσημη HTML, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένοι δείκτες· απαιτείται ανάγνωση των συμφραζομένων."
+        },
+        {
+          "text": "κι ενθουσιάζονταν, κι επευφημούσαν",
+          "locator": "καταληκτική ενότητα",
+          "work": "Αλεξανδρινοί βασιλείς",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_5.html",
+          "rights": "Σύντομο χωρίο του Καβάφη (1863–1933), σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση του κύριου ποιητικού κειμένου στην επίσημη HTML, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένοι δείκτες· απαιτείται ανάγνωση των συμφραζομένων."
+        },
+        {
+          "text": "τι κούφια λόγια ήσανε αυτές οι βασιλείες.",
+          "locator": "τελευταίος στίχος",
+          "work": "Αλεξανδρινοί βασιλείς",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_5.html",
+          "rights": "Σύντομο χωρίο του Καβάφη (1863–1933), σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση του κύριου ποιητικού κειμένου στην επίσημη HTML, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένοι δείκτες· απαιτείται ανάγνωση των συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-alex-kings-04",
@@ -1661,7 +1755,27 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "το «ἀλκὴν δ' εὐδόκιμον», το «Mαραθώνιον ἄλσος»),",
+          "locator": "απαγγελία του επιγράμματος",
+          "work": "Νέοι της Σιδώνος 400 μ.Χ.",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexG3_7.html",
+          "rights": "Σύντομο χωρίο του Καβάφη (1863–1933), σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση του κύριου ποιητικού κειμένου στην επίσημη HTML, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένοι δείκτες· απαιτείται ανάγνωση των συμφραζομένων."
+        },
+        {
+          "text": "«Α δεν μ' αρέσει το τετράστιχον αυτό.",
+          "locator": "αντίδραση του Σιδωνίου",
+          "work": "Νέοι της Σιδώνος 400 μ.Χ.",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexG3_7.html",
+          "rights": "Σύντομο χωρίο του Καβάφη (1863–1933), σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση του κύριου ποιητικού κειμένου στην επίσημη HTML, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένοι δείκτες· απαιτείται ανάγνωση των συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-sidon-07",
