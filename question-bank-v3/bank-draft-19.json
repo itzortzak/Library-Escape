@@ -30,7 +30,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Του πλούτου αχορταγιά, τση δόξας πείνα,\nτου χρυσαφιού ακριβιά καταραμένη,",
+          "locator": "αρχική τερτσίνα, στ. 5–6",
+          "work": "Ερωφίλη – Πράξη Γ΄, σκηνή Ε΄",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexB5_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026, γραμμές 10–11.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-erofili-deep-02",
@@ -59,7 +70,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Του πλούτου αχορταγιά, τση δόξας πείνα,\nτου χρυσαφιού ακριβιά καταραμένη,",
+          "locator": "αρχική τερτσίνα, στ. 5–6",
+          "work": "Ερωφίλη – Πράξη Γ΄, σκηνή Ε΄",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexB5_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026, γραμμές 10–11.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-erofili-deep-03",
@@ -88,7 +110,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Τη λύπηση μισάτε, και κρατείτε\nμακρά τη δικιοσύνη ξορισμένη,",
+          "locator": "στ. 17–18",
+          "work": "Ερωφίλη – Πράξη Γ΄, σκηνή Ε΄",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexB5_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026, γραμμές 22–23.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-erofili-deep-04",
@@ -117,7 +150,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "με τς αδερφούς τ' αδέρφια πολεμούσι,\nκι οι φίλοι τσι φιλιές των απαρνούνται,\nκαι τα παιδιά τον κύρην τους μισούσι...",
+          "locator": "τελευταία τερτσίνα",
+          "work": "Ερωφίλη – Πράξη Γ΄, σκηνή Ε΄",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexB5_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026, γραμμές 28–30.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-elenitsa-deep-01",
@@ -146,7 +190,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Ας αφήσομε λοιπόν τώρα τον υιό με τον πατέρα και ας έλθομε εις την κόρη με τη μητέρα.",
+          "locator": "πρώτη πρόταση του αποσπάσματος",
+          "work": "Έρωτος αποτελέσματα – Η Ελενίτσα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC4_7.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026, γραμμές 25.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-elenitsa-deep-02",
@@ -175,7 +230,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Σε λείπει κανένα φόρεμα ή σε λείπει κανένα ζευγάρι σκουλαρίκια ή κανένα νέο σαρίκι;",
+          "locator": "ερώτηση της μητέρας",
+          "work": "Έρωτος αποτελέσματα – Η Ελενίτσα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC4_7.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026, γραμμές 28.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-elenitsa-deep-03",
@@ -204,7 +270,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "καθώς και εις κάθε φρόνιμο κορίτζι",
+          "locator": "αφηγηματικό σχόλιο",
+          "work": "Έρωτος αποτελέσματα – Η Ελενίτσα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC4_7.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026, γραμμές 28.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-elenitsa-deep-04",
@@ -262,7 +339,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Ναι πρώτη, αλλ' όμως δεύτερη από το πρόσωπό σου!",
+          "locator": "απόσπασμα 2",
+          "work": "Ο Πόρφυρας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_3.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026, γραμμές 14.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-porfyras-deep-02",
@@ -291,7 +379,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "«Φιλώ τα χέρια μ' και γλυκά το στήθος μ' αγκαλιάζω.",
+          "locator": "απόσπασμα 6, πρώτος στίχος",
+          "work": "Ο Πόρφυρας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_3.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026, γραμμές 33.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-porfyras-deep-03",
@@ -349,7 +448,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Ανοιχτά πάντα κι άγρυπνα τα μάτια της ψυχής μου.",
+          "locator": "απόσπασμα 6, δεύτερος στίχος",
+          "work": "Ο Πόρφυρας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_3.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026, γραμμές 34.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-zalokostas-deep-01",
