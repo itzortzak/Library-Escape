@@ -113,7 +113,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Αστρίτσια μ' χαμηλώσετεν, φεγγάρι μ' κάθα έλα,\nγια δείξετέ με τη στρατήν ντο πάει ση Ρωμανίαν».",
+          "locator": "παράκληση προς τα ουράνια σώματα",
+          "work": "Ο αιχμάλωτον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA2_3.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-captive-05",
@@ -179,7 +189,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "κύρην κι υιόν επέντεσεν απάν' σο σταυροδρόμιν.",
+          "locator": "συνάντηση στο σταυροδρόμι",
+          "work": "Ο αιχμάλωτον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA2_3.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-captive-07",
@@ -207,7 +227,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Ασή χαράν ατ' το πολλά κατήβανε τα δάκρα τ',",
+          "locator": "αναγνώριση από τον Ανδρόνικο",
+          "work": "Ο αιχμάλωτον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA2_3.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-captive-08",
@@ -349,7 +379,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Ήλιε μου και τρισήλιε μου και κοσμογυριστή μου,",
+          "locator": "αρχική προσφώνηση της μητέρας",
+          "work": "Ήλιε μου και τρισήλιε μου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA3_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-sun-02",
@@ -433,7 +473,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "κι ετρέχαν τα ματάκια της σα μαρμαρένια βρύση,",
+          "locator": "περιγραφή της κόρης στον Άδη",
+          "work": "Ήλιε μου και τρισήλιε μου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA3_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-sun-05",
@@ -461,7 +511,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "μόν' με πονεί οχ το σπίτι μου κι οχ τον Απάνω Κόσμο.",
+          "locator": "τελευταία δήλωση της κόρης",
+          "work": "Ήλιε μου και τρισήλιε μου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA3_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-sun-06",
@@ -517,7 +577,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "μόν' με πονεί οχ το σπίτι μου κι οχ τον Απάνω Κόσμο.",
+          "locator": "τελευταία δήλωση της κόρης",
+          "work": "Ήλιε μου και τρισήλιε μου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA3_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-sun-08",
@@ -545,7 +615,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Ήλιε μου και τρισήλιε μου και κοσμογυριστή μου,",
+          "locator": "αρχική προσφώνηση της μητέρας",
+          "work": "Ήλιε μου και τρισήλιε μου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA3_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-sun-09",
@@ -573,7 +653,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Ήλιε μου και τρισήλιε μου και κοσμογυριστή μου,",
+          "locator": "αρχική προσφώνηση της μητέρας",
+          "work": "Ήλιε μου και τρισήλιε μου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA3_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-sun-10",
@@ -629,7 +719,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Για πάρτε με, λεβέντες μου, για τον Απάνου Κόσμο.",
+          "locator": "πρώτη παράκληση της κόρης",
+          "work": "Η λυγερή στον Άδη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexA3_3.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-underworld-girl-02",
@@ -751,7 +851,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Για πάρτε με, λεβέντες μου, για τον Απάνου Κόσμο.",
+          "locator": "πρώτη παράκληση της κόρης",
+          "work": "Η λυγερή στον Άδη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexA3_3.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-underworld-girl-06",
@@ -779,7 +889,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Ο ένας να βγει την άνοιξη, κι άλλος το καλοκαίρι,\nκι ο τρίτος το χινόπωρο, οπού είναι τα σταφύλια.",
+          "locator": "επιλογή εποχής από τους αντρειωμένους",
+          "work": "Η λυγερή στον Άδη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexA3_3.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-underworld-girl-07",
@@ -939,7 +1059,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "το 'να κοιτάει την ξενιτιά, τ' άλλο τον Αϊ-Γιαννάκη,\nτο τρίτο το κατάμαυρο μοιριολογάει και λέει:",
+          "locator": "εισαγωγή των τριών πουλιών",
+          "work": "Της Πάργας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA4_5.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-parga-02",
@@ -1061,7 +1191,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "το 'να κοιτάει την ξενιτιά, τ' άλλο τον Αϊ-Γιαννάκη,\nτο τρίτο το κατάμαυρο μοιριολογάει και λέει:",
+          "locator": "εισαγωγή των τριών πουλιών",
+          "work": "Της Πάργας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA4_5.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-parga-06",
@@ -1089,7 +1229,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Δεν έρχεται για πόλεμο, με προδοσιά σε παίρνει.",
+          "locator": "λόγος του τρίτου πουλιού",
+          "work": "Της Πάργας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA4_5.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-parga-07",
@@ -1173,7 +1323,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Δεν έρχεται για πόλεμο, με προδοσιά σε παίρνει.",
+          "locator": "λόγος του τρίτου πουλιού",
+          "work": "Της Πάργας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA4_5.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-armatoloi-01",
@@ -1313,7 +1473,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "ολονυχτίς κουρσεύανε και τες αυγές κοιμώνται,\nκοιμώνται στα δασά κλαριά και στους παχιούς τους ίσκιους.",
+          "locator": "αρχή του τραγουδιού",
+          "work": "Της νύχτας οι αρματολοί",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexA5_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-armatoloi-06",
@@ -1341,7 +1511,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "να βγει της χήρας το παιδί, π' άλλο παιδί δεν έχει,",
+          "locator": "κατακλείδα",
+          "work": "Της νύχτας οι αρματολοί",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexA5_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-armatoloi-07",
@@ -1407,7 +1587,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "να βγει της χήρας το παιδί, π' άλλο παιδί δεν έχει,",
+          "locator": "κατακλείδα",
+          "work": "Της νύχτας οι αρματολοί",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexA5_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-armatoloi-09",
