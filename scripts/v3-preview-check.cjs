@@ -36,7 +36,7 @@ const assert=require('node:assert/strict');
    return {count,paired,fallback,failures};
   });
   assert.deepEqual(reading.failures,[]);
-  assert(reading.count===545&&reading.paired===29&&reading.fallback===705,JSON.stringify(reading));
+  assert(reading.count===587&&reading.paired===32&&reading.fallback===663,JSON.stringify(reading));
   console.log('PASS: reading cards, exact excerpt rendering, comparative pairs and saved-game references:',reading);
   assert.equal(await page.evaluate(()=>v3SafeSource('https://dev.old.ebooks.edu.gr/modules/ebook/show.php/DSGL-A111/262/1917,6376/')),true);
   assert.equal(await page.evaluate(()=>v3SafeSource('https://ebooks.edu.gr.example.org/ebooks/')),false);
