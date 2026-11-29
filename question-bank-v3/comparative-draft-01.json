@@ -591,7 +591,27 @@
       "note": "Συγκριτική ανάγνωση δύο σχολικών κειμένων· εκκρεμεί τελική επιμέλεια.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "κι όλοι κοιτάζανε χλωμοί",
+          "locator": "δ΄ στροφή (γραμμή 69)",
+          "work": "Ήρθες",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG5.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το σχολικό κείμενο, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένο τεκμήριο· για τα πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        },
+        {
+          "text": "Εγώ δεν ξέρω.",
+          "locator": "γ΄ στροφή, αρχή (γραμμή 14)",
+          "work": "Το θέατρο",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG8.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το σχολικό κείμενο, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένο τεκμήριο· για τα πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-compare-chatz-porfyras-02",
@@ -687,7 +707,27 @@
       "note": "Συγκριτική ανάγνωση δύο σχολικών κειμένων· εκκρεμεί τελική επιμέλεια.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "της ζήσης, που αχνοσβιέται και τελειώνει\nσαν το θαμπό γιουλί που ολοένα λιώνει.",
+          "locator": "στ. 13–14 (γραμμές 38–39)",
+          "work": "Μούχρωμα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_2.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το σχολικό κείμενο, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένο τεκμήριο· για τα πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        },
+        {
+          "text": "έβγαινε, Θε μου, κι έριχνε τη μαύρη της αυλαία.",
+          "locator": "στ. 12 (γραμμή 17)",
+          "work": "Το θέατρο",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG8.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το σχολικό κείμενο, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένο τεκμήριο· για τα πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-compare-dusk-theatre-02",
