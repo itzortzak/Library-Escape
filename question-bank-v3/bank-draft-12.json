@@ -29,7 +29,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Ω φιλτάτη πατρίς,\nω θαυμασία νήσος,\nΖάκυνθε· συ μου έδωκας\nτην πνοήν, και του Απόλλωνος\nτα χρυσά δώρα!",
+          "locator": "στροφή α΄",
+          "work": "Ο φιλόπατρις",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD1_1.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση της HTML σχολικής έκδοσης στις 29 Νοεμβρίου 2026· γραμμές ανάκτησης 31–35.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε τον σύνδεσμο."
+        }
+      ]
     },
     {
       "id": "v3-kalvos-patris-02",
@@ -113,7 +124,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Ποτέ δεν σε ελησμόνησα,",
+          "locator": "στροφή γ΄, πρώτος στίχος",
+          "work": "Ο φιλόπατρις",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD1_1.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση της HTML σχολικής έκδοσης στις 29 Νοεμβρίου 2026· γραμμές ανάκτησης 70.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε τον σύνδεσμο."
+        }
+      ]
     },
     {
       "id": "v3-kalvos-patris-05",
@@ -141,7 +163,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Ποτέ δεν σε ελησμόνησα,",
+          "locator": "στροφή γ΄, πρώτος στίχος",
+          "work": "Ο φιλόπατρις",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD1_1.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση της HTML σχολικής έκδοσης στις 29 Νοεμβρίου 2026· γραμμές ανάκτησης 70.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε τον σύνδεσμο."
+        }
+      ]
     },
     {
       "id": "v3-kalvos-patris-06",
@@ -169,7 +202,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "εις ξένην γην τον τάφον·",
+          "locator": "στροφή κγ΄",
+          "work": "Ο φιλόπατρις",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD1_1.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση της HTML σχολικής έκδοσης στις 29 Νοεμβρίου 2026· γραμμές ανάκτησης 242.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε τον σύνδεσμο."
+        }
+      ]
     },
     {
       "id": "v3-kalvos-patris-07",
@@ -197,7 +241,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Ω φιλτάτη πατρίς,\nω θαυμασία νήσος,\nΖάκυνθε· συ μου έδωκας\nτην πνοήν, και του Απόλλωνος\nτα χρυσά δώρα!",
+          "locator": "στροφή α΄",
+          "work": "Ο φιλόπατρις",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD1_1.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση της HTML σχολικής έκδοσης στις 29 Νοεμβρίου 2026· γραμμές ανάκτησης 31–35.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε τον σύνδεσμο."
+        }
+      ]
     },
     {
       "id": "v3-kalvos-patris-08",
@@ -533,7 +588,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "όμως πού είναι οι άνθρωποι,\nπού τα παιδία;",
+          "locator": "στροφή ζ΄",
+          "work": "Τα ηφαίστεια",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD1_3.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση της HTML σχολικής έκδοσης στις 29 Νοεμβρίου 2026· γραμμές ανάκτησης 121–122.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε τον σύνδεσμο."
+        }
+      ]
     },
     {
       "id": "v3-kalvos-volcano-04",
@@ -561,7 +627,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Δημιουργέ του κόσμου,\nπατέρα των αθλίων\nθνητών,",
+          "locator": "στροφή ι΄",
+          "work": "Τα ηφαίστεια",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD1_3.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση της HTML σχολικής έκδοσης στις 29 Νοεμβρίου 2026· γραμμές ανάκτησης 164–166.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε τον σύνδεσμο."
+        }
+      ]
     },
     {
       "id": "v3-kalvos-volcano-05",
@@ -617,7 +694,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Κανάρη! — και τα σπήλαια\nτης γης εβόουν: Κανάρη.—\nΚαι των αιώνων τα όργανα\nίσως θέλει αντηχήσουν\nπάντα: Κανάρη!",
+          "locator": "στροφή λθ΄",
+          "work": "Τα ηφαίστεια",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD1_3.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση της HTML σχολικής έκδοσης στις 29 Νοεμβρίου 2026· γραμμές ανάκτησης 316–320.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε τον σύνδεσμο."
+        }
+      ]
     },
     {
       "id": "v3-kalvos-volcano-07",
@@ -645,7 +733,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Κανάρη! — και τα σπήλαια\nτης γης εβόουν: Κανάρη.—\nΚαι των αιώνων τα όργανα\nίσως θέλει αντηχήσουν\nπάντα: Κανάρη!",
+          "locator": "στροφή λθ΄",
+          "work": "Τα ηφαίστεια",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD1_3.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση της HTML σχολικής έκδοσης στις 29 Νοεμβρίου 2026· γραμμές ανάκτησης 316–320.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε τον σύνδεσμο."
+        }
+      ]
     },
     {
       "id": "v3-kalvos-volcano-08",
@@ -1009,7 +1108,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Της φύσης από τς όμορφες και δυνατές αγκάλες,\nΟπού τον εγλυκόσφιγγε και του γλυκομιλούσε,-",
+          "locator": "απόσπασμα 7",
+          "work": "Ο Πόρφυρας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_3.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση της HTML σχολικής έκδοσης στις 29 Νοεμβρίου 2026· γραμμές ανάκτησης 49–50.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε τον σύνδεσμο."
+        }
+      ]
     },
     {
       "id": "v3-solomos-shark-05",
@@ -1037,7 +1147,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Άστραψε φως κι εγνώρισεν ο νιος τον εαυτό του·",
+          "locator": "απόσπασμα 8",
+          "work": "Ο Πόρφυρας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_3.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση της HTML σχολικής έκδοσης στις 29 Νοεμβρίου 2026· γραμμές ανάκτησης 55.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε τον σύνδεσμο."
+        }
+      ]
     },
     {
       "id": "v3-solomos-shark-06",
@@ -1149,7 +1270,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Άστραψε φως κι εγνώρισεν ο νιος τον εαυτό του·",
+          "locator": "απόσπασμα 8",
+          "work": "Ο Πόρφυρας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_3.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση της HTML σχολικής έκδοσης στις 29 Νοεμβρίου 2026· γραμμές ανάκτησης 55.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε τον σύνδεσμο."
+        }
+      ]
     },
     {
       "id": "v3-polylas-art-01",
@@ -1233,7 +1365,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "ήσυχη ορμή προς κόσμον άλλον με φτερώνει.",
+          "locator": "στ. 8",
+          "work": "Ερασιτέχνης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD3.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση της HTML σχολικής έκδοσης στις 29 Νοεμβρίου 2026· γραμμές ανάκτησης 34.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε τον σύνδεσμο."
+        }
+      ]
     },
     {
       "id": "v3-polylas-art-04",
@@ -1261,7 +1404,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Όταν στα βάθη της νυκτός με περιζώνει",
+          "locator": "στ. 1",
+          "work": "Ερασιτέχνης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD3.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση της HTML σχολικής έκδοσης στις 29 Νοεμβρίου 2026· γραμμές ανάκτησης 26.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε τον σύνδεσμο."
+        }
+      ]
     },
     {
       "id": "v3-polylas-art-05",
@@ -1317,7 +1471,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Και όσα πνεύματα εδώ στα πλάσματά τους είδα,\nακαθρέφτιστα εκεί θεωρεί τα η φαντασία,",
+          "locator": "στ. 9–10",
+          "work": "Ερασιτέχνης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD3.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση της HTML σχολικής έκδοσης στις 29 Νοεμβρίου 2026· γραμμές ανάκτησης 35–36.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε τον σύνδεσμο."
+        }
+      ]
     },
     {
       "id": "v3-polylas-art-07",
@@ -1429,7 +1594,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Πλην όλα τα βαθιά της πίκρας ίχνη\nσβηώνται μέσα του ξάφνου,",
+          "locator": "στ. 9–10",
+          "work": "Πατρική ευτυχία",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexD4.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση της HTML σχολικής έκδοσης στις 29 Νοεμβρίου 2026· γραμμές ανάκτησης 14–15.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε τον σύνδεσμο."
+        }
+      ]
     },
     {
       "id": "v3-markoras-father-04",
@@ -1457,7 +1633,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Και την Εύα θωράει, που, καθισμένη\nσε στρώμα χλόης, πρώτη φορά του δείχνει\nαφτέρωτο αγγελούδι οπού βυζαίνει.",
+          "locator": "στ. 12–14",
+          "work": "Πατρική ευτυχία",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexD4.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση της HTML σχολικής έκδοσης στις 29 Νοεμβρίου 2026· γραμμές ανάκτησης 16–18.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε τον σύνδεσμο."
+        }
+      ]
     },
     {
       "id": "v3-markoras-father-05",
@@ -1513,7 +1700,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Και την Εύα θωράει, που, καθισμένη\nσε στρώμα χλόης, πρώτη φορά του δείχνει\nαφτέρωτο αγγελούδι οπού βυζαίνει.",
+          "locator": "στ. 12–14",
+          "work": "Πατρική ευτυχία",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexD4.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση της HTML σχολικής έκδοσης στις 29 Νοεμβρίου 2026· γραμμές ανάκτησης 16–18.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε τον σύνδεσμο."
+        }
+      ]
     },
     {
       "id": "v3-markoras-father-07",
@@ -1541,7 +1739,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Και την Εύα θωράει, που, καθισμένη\nσε στρώμα χλόης, πρώτη φορά του δείχνει\nαφτέρωτο αγγελούδι οπού βυζαίνει.",
+          "locator": "στ. 12–14",
+          "work": "Πατρική ευτυχία",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexD4.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση της HTML σχολικής έκδοσης στις 29 Νοεμβρίου 2026· γραμμές ανάκτησης 16–18.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε τον σύνδεσμο."
+        }
+      ]
     },
     {
       "id": "v3-markoras-father-08",
