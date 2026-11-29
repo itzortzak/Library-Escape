@@ -29,7 +29,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Εις εκείνην χρεωστούμεν την σωτηρίαν, την ύπαρξίν μας.",
+          "locator": "αναδρομική αποτίμηση της βοήθειας",
+          "work": "Λουκής Λάρας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE9_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-vik-ras-02",
@@ -57,7 +67,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Φύγετε, κρυφθείτε!",
+          "locator": "προτροπή της Ανδριάνας κατά την επιστροφή της",
+          "work": "Λουκής Λάρας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE9_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-vik-ras-03",
@@ -113,7 +133,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "το σκότος ήτο ψηλαφητόν",
+          "locator": "περιγραφή του στάβλου",
+          "work": "Λουκής Λάρας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE9_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-vik-ras-05",
@@ -141,7 +171,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Ελάτε, εδώ να σας κρύψω, Χριστιανοί.",
+          "locator": "πρόσκληση της ανώνυμης ηλικιωμένης",
+          "work": "Λουκής Λάρας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE9_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-vik-ras-06",
@@ -169,7 +209,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Τέσσαρα ημερόνυκτα εμείναμεν",
+          "locator": "διάρκεια του εγκλεισμού",
+          "work": "Λουκής Λάρας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE9_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-vik-ras-07",
@@ -225,7 +275,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Εις εκείνην χρεωστούμεν την σωτηρίαν, την ύπαρξίν μας.",
+          "locator": "αναδρομική αποτίμηση της βοήθειας",
+          "work": "Λουκής Λάρας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE9_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-vik-ras-09",
@@ -253,7 +313,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Φύγετε, κρυφθείτε!",
+          "locator": "προτροπή της Ανδριάνας κατά την επιστροφή της",
+          "work": "Λουκής Λάρας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE9_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-vik-ras-10",
@@ -477,7 +547,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Αλλά το χρέος τούτο είναι ιδικόν μου, και θα το εκτελέσω εγώ.",
+          "locator": "διάλογος με τον Γεροθανάση",
+          "work": "Ο παπα-Νάρκισσος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE9_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-vik-narcissus-08",
@@ -533,7 +613,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Έφερα το ράσον.",
+          "locator": "λόγος της Αρετούλας",
+          "work": "Ο παπα-Νάρκισσος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE9_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-vik-narcissus-10",
@@ -561,7 +651,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "με το βλέμμα ήρεμον",
+          "locator": "τελική έξοδος από την καλύβη",
+          "work": "Ο παπα-Νάρκισσος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE9_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-dante-odysseus-01",
