@@ -1548,6 +1548,209 @@
       "context_review": "selected_indicators",
       "rights_review": "public_domain_original_edition_pending",
       "note": "Οι δύο δείκτες συνδέουν την οικουμενική παιδεία με τη μεταφορική αποτίμηση της εξάρτησης."
+    },
+    {
+      "question": "v3-kalvos-patris-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δύο δείκτες δηλώνουν τον έπαινο της Ιταλίας και την προτίμηση της Ζακύνθου· οι ενδιάμεσες στροφές περιλαμβάνουν και την Αγγλία και τη Γαλλία."
+    },
+    {
+      "question": "v3-kalvos-patris-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι τρεις μυθολογικές μορφές συνδέονται με το φυσικό περιβάλλον των Ιονίων νήσων στις αντίστοιχες στροφές."
+    },
+    {
+      "question": "v3-kalvos-patris-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δείκτες εντοπίζουν λόγιους γλωσσικούς τύπους. Η πεντάστιχη διάταξη, η ανομοιοκαταληξία και η συνύπαρξη δημωδών τύπων ελέγχονται στο πλήρες ποίημα."
+    },
+    {
+      "question": "v3-kalvos-agar-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η προσωπική άρνηση και η επιφώνηση στηρίζουν τη διάκριση των τρόπων εκφοράς· οι ερωτήσεις της στροφής η΄ χρειάζονται χωριστή ανάγνωση."
+    },
+    {
+      "question": "v3-kalvos-agar-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι τρεις ενδείξεις οριοθετούν τον πρόλογο, το κύριο θέμα και την κατακλείδα, σύμφωνα με τη διαίρεση του σχολικού ανθολογίου."
+    },
+    {
+      "question": "v3-kalvos-agar-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Το δρεπάνι μεταφορικά δηλώνει την αφαίρεση των καρπών της εργασίας. Οι επόμενοι στίχοι προσδιορίζουν τον μόχθο και τους δικαιούχους."
+    },
+    {
+      "question": "v3-kalvos-agar-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η επιφωνηματική διατύπωση συνιστά άρνηση, όπως επιβεβαιώνεται από την αμέσως επόμενη ευχή και τη στροφή κβ΄."
+    },
+    {
+      "question": "v3-kalvos-agar-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αναφορά στον ιδρώτα εντάσσεται στη γεωργική μεταφορά· η αφαίρεση των καρπών ελέγχεται με την πλήρη στροφή."
+    },
+    {
+      "question": "v3-kalvos-agar-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι φωτεινές εικόνες στην αρχή και στην κατακλείδα λειτουργούν αντιθετικά. Η αναφορά στα διαδήματα και τη δυστυχία συμπληρώνει τη δεύτερη εικόνα."
+    },
+    {
+      "question": "v3-kalvos-agar-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Τα δύο ουσιαστικοποιημένα επίθετα ορίζουν ρητά το κριτήριο ηθικής ανωτερότητας."
+    },
+    {
+      "question": "v3-kalvos-agar-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η προσποιητή εξύμνηση και η αναφορά στη δυστυχία αποκτούν ειρωνική λειτουργία μέσα στη συνέχεια των ερωτήσεων της στροφής ι΄."
+    },
+    {
+      "question": "v3-kalvos-volcano-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι πρωτοπρόσωποι ρηματικοί τύποι δηλώνουν την οπτική συμμετοχή του ομιλητή."
+    },
+    {
+      "question": "v3-kalvos-volcano-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ερήμωση, η δέηση και η καταληκτική επίκληση εντοπίζονται στους δείκτες. Η προσδοκία και η ανατροπή τεκμηριώνονται στις στροφές που μεσολαβούν."
+    },
+    {
+      "question": "v3-kalvos-volcano-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η πρώτη ένδειξη ανήκει στη θρηνητική περιγραφή· οι επόμενες στην εικόνα της νίκης. Η αλλαγή λειτουργίας του θαλάσσιου χώρου απαιτεί τις αντίστοιχες στροφές."
+    },
+    {
+      "question": "v3-kalvos-volcano-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ερωτηματική αναφορά στους απόντες και η καταληκτική επίκληση επιτρέπουν τη σύγκριση των δύο τόνων."
+    },
+    {
+      "question": "v3-solomos-shark-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο πρώτος ενικός του νέου διαφοροποιείται από την τριτοπρόσωπη παρουσίασή του στο απόσπασμα 7. Η απόδοση του λόγου επιβεβαιώνεται και στο σχολικό σχόλιο."
+    },
+    {
+      "question": "v3-solomos-shark-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αξιολογική περιγραφή του όμορφου κόσμου αντιπαραβάλλεται στην αιφνίδια ποιητική παρουσίαση της απειλής."
+    },
+    {
+      "question": "v3-solomos-shark-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι τρεις δείκτες διακρίνουν την ευφορία, την απειλή και την αυτογνωσία. Η ερμηνεία δεν προϋποθέτει ολοκληρωμένη αφηγηματική πλοκή."
+    },
+    {
+      "question": "v3-solomos-shark-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δείκτες κατονομάζουν ουρανό και βράχο· η σύνδεσή τους με τη θάλασσα και το κελάηδημα βρίσκεται στο πλήρες απόσπασμα 5."
+    },
+    {
+      "question": "v3-solomos-shark-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αναφορά στη μητέρα και στη γενέθλια γη τεκμηριώνει τη νοσταλγία."
+    },
+    {
+      "question": "v3-solomos-shark-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η Κόλαση και η εσωτερικότητα εντοπίζονται στους δείκτες· η έννοια του παραδείσου ως ψυχικού πλούτου αποσαφηνίζεται στο πλήρες πρώτο απόσπασμα."
+    },
+    {
+      "question": "v3-polylas-art-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αντωνυμία και ο κτητικός τύπος επιβεβαιώνουν την πρωτοπρόσωπη εκφορά."
+    },
+    {
+      "question": "v3-polylas-art-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η φυσική ειρήνη, η ανανέωση και η ποιητική δημιουργία αντιστοιχούν στα διαδοχικά μέρη. Η τελευταία εικόνα διατυπώνεται ως ελπίδα."
+    },
+    {
+      "question": "v3-polylas-art-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ταραχή αντιπαραβάλλεται ρητά προς την ευφροσύνη."
+    },
+    {
+      "question": "v3-polylas-art-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η μεταφορά της πτήσης, η αρμονία και η προσωπική ελπίδα αισθητοποιούν την πνευματική εμπειρία."
+    },
+    {
+      "question": "v3-markoras-father-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η τριτοπρόσωπη παρουσίαση διαφοροποιείται από την ερώτηση του ήρωα σε ευθύ λόγο."
+    },
+    {
+      "question": "v3-markoras-father-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Το αστέρι και η ανάμνηση των αγγέλων συνδέονται στην πρώτη και δεύτερη στροφή. Η αναφορική αντωνυμία αποσαφηνίζεται στη σχολική σημείωση."
+    },
+    {
+      "question": "v3-markoras-father-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η σωματική κόπωση και η νοσταλγία της θείας λάμψης εμφανίζονται στα τετράστιχα."
+    },
+    {
+      "question": "v3-markoras-father-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ερώτηση, η άρση της πίκρας και η αγγελική μεταφορά του βρέφους δείχνουν τη νοηματική στροφή του σονέτου."
     }
   ]
 }
