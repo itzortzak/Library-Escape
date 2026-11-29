@@ -735,7 +735,18 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Ο Απρίλης με τον Έρωτα χορεύουν και γελούνε,",
+          "locator": "Β΄ Σχεδίασμα, απόσπ. 2, αρχή (HTML 94)",
+          "work": "Ελεύθεροι Πολιορκημένοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_1.html",
+          "rights": "Σύντομο απόσπασμα παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση επίσημης σχολικής HTML στις 29 Νοεμβρίου 2026· η θέση ανάκτησης καταγράφεται στο locator.",
+          "scope": "Επιλεγμένο τεκμήριο· η απάντηση μπορεί να απαιτεί τα πλήρη συμφραζόμενα."
+        }
+      ]
     },
     {
       "id": "v3-solomos-free-04",
@@ -801,7 +812,18 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Όποιος πεθάνει σήμερα χίλιες φορές πεθαίνει.",
+          "locator": "Β΄ Σχεδίασμα, απόσπ. 2 (HTML 105)",
+          "work": "Ελεύθεροι Πολιορκημένοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_1.html",
+          "rights": "Σύντομο απόσπασμα παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση επίσημης σχολικής HTML στις 29 Νοεμβρίου 2026· η θέση ανάκτησης καταγράφεται στο locator.",
+          "scope": "Επιλεγμένο τεκμήριο· η απάντηση μπορεί να απαιτεί τα πλήρη συμφραζόμενα."
+        }
+      ]
     },
     {
       "id": "v3-solomos-free-06",
@@ -867,7 +889,18 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Κι όσ' άνθια βγαίνουν και καρποί τόσ' άρματα σε κλειούνε.",
+          "locator": "Β΄ Σχεδίασμα, απόσπ. 2 (HTML 95)",
+          "work": "Ελεύθεροι Πολιορκημένοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_1.html",
+          "rights": "Σύντομο απόσπασμα παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση επίσημης σχολικής HTML στις 29 Νοεμβρίου 2026· η θέση ανάκτησης καταγράφεται στο locator.",
+          "scope": "Επιλεγμένο τεκμήριο· η απάντηση μπορεί να απαιτεί τα πλήρη συμφραζόμενα."
+        }
+      ]
     },
     {
       "id": "v3-solomos-free-08",
