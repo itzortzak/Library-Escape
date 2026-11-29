@@ -85,7 +85,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Καβάλα τρώνε το ψωμί, καβάλα πολεμάνε,",
+          "locator": "στ. 6",
+          "work": "Των Κολοκοτρωναίων",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexA5_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-kolokotr-04",
@@ -169,7 +179,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "θολό ποτάμι πέρναγα",
+          "locator": "περιγραφή του ονείρου",
+          "work": "Των Κολοκοτρωναίων",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexA5_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-kolokotr-07",
@@ -197,7 +217,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "θολό ποτάμι πέρναγα",
+          "locator": "περιγραφή του ονείρου",
+          "work": "Των Κολοκοτρωναίων",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexA5_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-kolokotr-08",
@@ -281,7 +311,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "να την ξυπνήσω σκιάζομαι, να της το πω φοβούμαι,",
+          "locator": "στ. 3",
+          "work": "Των Κοντογιανναίων",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexA5_3.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-kontog-02",
@@ -309,7 +349,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "να την ξυπνήσω σκιάζομαι, να της το πω φοβούμαι,",
+          "locator": "στ. 3",
+          "work": "Των Κοντογιανναίων",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexA5_3.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-kontog-03",
@@ -337,7 +387,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "να την ξυπνήσω σκιάζομαι, να της το πω φοβούμαι,",
+          "locator": "στ. 3",
+          "work": "Των Κοντογιανναίων",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexA5_3.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-kontog-04",
@@ -505,7 +565,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "να την ξυπνήσω σκιάζομαι, να της το πω φοβούμαι,",
+          "locator": "στ. 3",
+          "work": "Των Κοντογιανναίων",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexA5_3.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-digenis-death-01",
@@ -589,7 +659,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "οι κάμποι τούτον κλαίουσιν και τα βουνά θρηνούσιν,\nκαι οι απελάτες χαίρονται τον θάνατον Ακρίτου,",
+          "locator": "στ. 8–9",
+          "work": "Το έπος του Διγενή Ακρίτα – Ο θάνατος τον πολεμά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA6_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-digenis-death-04",
@@ -645,7 +725,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "εις το παλάτι μέσα",
+          "locator": "β΄ ενότητα, αρχή",
+          "work": "Το έπος του Διγενή Ακρίτα – Ο θάνατος τον πολεμά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA6_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-digenis-death-06",
@@ -701,7 +791,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "διατί ο τροχός εσχόλασεν και το σκοινί εσώθη",
+          "locator": "στ. 5",
+          "work": "Το έπος του Διγενή Ακρίτα – Ο θάνατος τον πολεμά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA6_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-digenis-death-08",
@@ -729,7 +829,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "οι κάμποι τούτον κλαίουσιν και τα βουνά θρηνούσιν,\nκαι οι απελάτες χαίρονται τον θάνατον Ακρίτου,",
+          "locator": "στ. 8–9",
+          "work": "Το έπος του Διγενή Ακρίτα – Ο θάνατος τον πολεμά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA6_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-digenis-death-09",
@@ -785,7 +895,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Καράβιν, πόθεν έρκεσαι και πόθεν κατεβαίνεις;",
+          "locator": "ερώτηση του κατέργου",
+          "work": "Το ανακάλημα της Κωνσταντινόπολης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexA9.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-anak-02",
@@ -813,7 +933,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Καράβιν, πόθεν έρκεσαι και πόθεν κατεβαίνεις;",
+          "locator": "ερώτηση του κατέργου",
+          "work": "Το ανακάλημα της Κωνσταντινόπολης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexA9.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-anak-03",
@@ -869,7 +999,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Θρήνος κλαυθμός και οδυρμός και στεναγμός και λύπη,",
+          "locator": "αρχή του αποσπάσματος",
+          "work": "Το ανακάλημα της Κωνσταντινόπολης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexA9.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-anak-05",
@@ -897,7 +1037,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "στα μέρη της Τενέδου",
+          "locator": "τόπος συνάντησης",
+          "work": "Το ανακάλημα της Κωνσταντινόπολης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexA9.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-anak-06",
@@ -925,7 +1075,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "δεν πρέπει πιο να φέγγεις.",
+          "locator": "αποστροφή προς τον ήλιο",
+          "work": "Το ανακάλημα της Κωνσταντινόπολης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexA9.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-anak-07",
@@ -953,7 +1113,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "δεν πρέπει πιο να φέγγεις.",
+          "locator": "αποστροφή προς τον ήλιο",
+          "work": "Το ανακάλημα της Κωνσταντινόπολης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexA9.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου ή δημοτικού τραγουδιού, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-anak-08",
