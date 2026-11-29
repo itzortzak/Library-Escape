@@ -38,6 +38,13 @@ jobs:
           assert r['literary_questions']==1250
           assert r['questions_with_excerpts']+len(r['unfilled_question_ids'])==1250
           print({k:r[k] for k in ('total_questions','questions_with_excerpts','comparative_with_excerpts','excerpt_records','status_counts')})
+          p=r['pedagogical_screen']
+          assert sum(p['levels'].values())==1350
+          assert sum(sum(x.values()) for x in p['room_levels'].values())==1350
+          assert sum(p['excerpt_questions_by_level'].values())==r['questions_with_excerpts']
+          assert sum(x['missing'] for x in p['pending_by_work'])==len(r['unfilled_question_ids'])
+          assert p['strong_length_gap_count']<=p['strict_longest_count']
+          print("Pedagogical screen:", {k:p[k] for k in ('levels','excerpt_questions_by_level','strict_longest_count','strong_length_gap_count')})
           PY
       - name: Optional preliminary literal comparison
         if: github.event_name == 'workflow_dispatch' && inputs.check_sources
