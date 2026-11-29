@@ -29,7 +29,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "- Τι περιμένουμε στην αγορά συναθροισμένοι;\nΕίναι οι βάρβαροι να φθάσουν σήμερα.",
+          "locator": "αρχικός διάλογος",
+          "work": "Περιμένοντας τους βαρβάρους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-barbarians-02",
@@ -85,7 +94,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "- Τι περιμένουμε στην αγορά συναθροισμένοι;\nΕίναι οι βάρβαροι να φθάσουν σήμερα.",
+          "locator": "αρχικός διάλογος",
+          "work": "Περιμένοντας τους βαρβάρους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-barbarians-04",
@@ -141,7 +159,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Οι βάρβαροι σαν έλθουν θα νομοθετήσουν.",
+          "locator": "διάλογος για τη Σύγκλητο",
+          "work": "Περιμένοντας τους βαρβάρους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-barbarians-06",
@@ -225,7 +252,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Και τώρα τι θα γενούμε χωρίς βαρβάρους.\nΟι άνθρωποι αυτοί ήσαν μια κάποια λύσις.",
+          "locator": "κατακλείδα",
+          "work": "Περιμένοντας τους βαρβάρους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-barbarians-09",
@@ -253,7 +289,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Οι βάρβαροι σαν έλθουν θα νομοθετήσουν.",
+          "locator": "διάλογος για τη Σύγκλητο",
+          "work": "Περιμένοντας τους βαρβάρους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-barbarians-10",
@@ -281,7 +326,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Και τώρα τι θα γενούμε χωρίς βαρβάρους.\nΟι άνθρωποι αυτοί ήσαν μια κάποια λύσις.",
+          "locator": "κατακλείδα",
+          "work": "Περιμένοντας τους βαρβάρους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-ithaca-01",
@@ -309,7 +363,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Σα βγεις στον πηγαιμό για την Ιθάκη,\nνα εύχεσαι να 'ναι μακρύς ο δρόμος,",
+          "locator": "αρχικοί στίχοι",
+          "work": "Ιθάκη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG3_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-ithaca-02",
@@ -365,7 +428,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Σα βγεις στον πηγαιμό για την Ιθάκη,\nνα εύχεσαι να 'ναι μακρύς ο δρόμος,",
+          "locator": "αρχικοί στίχοι",
+          "work": "Ιθάκη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG3_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-ithaca-04",
@@ -477,7 +549,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "αν δεν τους κουβανείς μες στην ψυχή σου,",
+          "locator": "α΄ ενότητα, όρος για τη συνάντηση των τεράτων",
+          "work": "Ιθάκη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG3_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-ithaca-08",
@@ -533,7 +614,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "ήδη θα το κατάλαβες οι Ιθάκες τι σημαίνουν.",
+          "locator": "τελευταίος στίχος",
+          "work": "Ιθάκη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG3_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-hegemon-01",
