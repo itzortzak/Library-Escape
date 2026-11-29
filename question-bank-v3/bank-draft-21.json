@@ -30,7 +30,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Η μύτη των καταντά με τον καιρόν στωική.",
+          "locator": "παράγραφος για την εξοικείωση με τη δυσοσμία",
+          "work": "Αθηναϊκοί περίπατοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE10_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή· δεν πιστοποιείται αυτοτελής νομικός έλεγχος.",
+          "verification": "Αντιπαραβολή με το εμφανιζόμενο κείμενο της σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 36.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-enrich21-5-10-2",
@@ -59,7 +70,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Το κατόρθωμα του Βωδελαίρ δύναται βεβαίως να θεωρηθεί ως εξαιρετικόν",
+          "locator": "μετάβαση από το λογοτεχνικό παράδειγμα στα επαγγέλματα",
+          "work": "Αθηναϊκοί περίπατοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE10_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή· δεν πιστοποιείται αυτοτελής νομικός έλεγχος.",
+          "verification": "Αντιπαραβολή με το εμφανιζόμενο κείμενο της σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 36.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-enrich21-5-10-3",
@@ -88,7 +110,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "διαφέρει πολύ κατά τα επαγγέλματα και τας συνοικίας.",
+          "locator": "παράγραφος για τους ιατροστατιστικούς πίνακες",
+          "work": "Αθηναϊκοί περίπατοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE10_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή· δεν πιστοποιείται αυτοτελής νομικός έλεγχος.",
+          "verification": "Αντιπαραβολή με το εμφανιζόμενο κείμενο της σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 38.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-enrich21-5-10-4",
@@ -117,7 +150,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Η διαφορά θα ήτο, πιστεύω, μεγάλη",
+          "locator": "πρόταση σύγκρισης των κοιμητηρίων, υποθετική διατύπωση",
+          "work": "Αθηναϊκοί περίπατοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE10_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή· δεν πιστοποιείται αυτοτελής νομικός έλεγχος.",
+          "verification": "Αντιπαραβολή με το εμφανιζόμενο κείμενο της σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 41.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-enrich21-6-05-1",
@@ -262,7 +306,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "θα τριζοβολούν ξερά τα πλατανόφυλλα,",
+          "locator": "στ. 3",
+          "work": "Τα πρωτοβρόχια",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή· δεν πιστοποιείται αυτοτελής νομικός έλεγχος.",
+          "verification": "Αντιπαραβολή με το εμφανιζόμενο κείμενο της σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 27.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-enrich21-7-07-2",
@@ -291,7 +346,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "θα θολώσει,\nθα τριζοβολούν ξερά τα πλατανόφυλλα,\nθα κρυώσει",
+          "locator": "στ. 2–4, επιλεγμένη συνεχής ακολουθία",
+          "work": "Τα πρωτοβρόχια",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή· δεν πιστοποιείται αυτοτελής νομικός έλεγχος.",
+          "verification": "Αντιπαραβολή με το εμφανιζόμενο κείμενο της σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 26–28.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-enrich21-7-07-3",
@@ -320,7 +386,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "και την άνοιξη άλλων τόπων δεν ποθούμε!",
+          "locator": "στ. 16",
+          "work": "Τα πρωτοβρόχια",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή· δεν πιστοποιείται αυτοτελής νομικός έλεγχος.",
+          "verification": "Αντιπαραβολή με το εμφανιζόμενο κείμενο της σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 42.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-enrich21-7-07-4",
@@ -349,7 +426,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "της ζωής μας το στερνό ταξίδι εκάναμε\nκαι την άνοιξη άλλων τόπων δεν ποθούμε!",
+          "locator": "στ. 15–16",
+          "work": "Τα πρωτοβρόχια",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή· δεν πιστοποιείται αυτοτελής νομικός έλεγχος.",
+          "verification": "Αντιπαραβολή με το εμφανιζόμενο κείμενο της σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 41–42.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-enrich21-7-15-1",
@@ -378,7 +466,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "πήρε φτερά, πήρε κορμί και νύχια\nκαι μου ματώνει την καρδιά",
+          "locator": "χωρίο ανάπτυξης του πόθου",
+          "work": "Στο Σταυραΐτό",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG4.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή· δεν πιστοποιείται αυτοτελής νομικός έλεγχος.",
+          "verification": "Αντιπαραβολή με το εμφανιζόμενο κείμενο της σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 44–46.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-enrich21-7-15-2",
@@ -407,7 +506,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Θέλω, μα δεν έχω φτερά,",
+          "locator": "καταληκτική αντίθεση",
+          "work": "Στο Σταυραΐτό",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG4.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή· δεν πιστοποιείται αυτοτελής νομικός έλεγχος.",
+          "verification": "Αντιπαραβολή με το εμφανιζόμενο κείμενο της σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 92.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-enrich21-7-15-3",
@@ -436,7 +546,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "το καλοκαίρι τα κλαδιά και τον χειμών' τα χιόνια.",
+          "locator": "εποχική εναλλαγή",
+          "work": "Στο Σταυραΐτό",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG4.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή· δεν πιστοποιείται αυτοτελής νομικός έλεγχος.",
+          "verification": "Αντιπαραβολή με το εμφανιζόμενο κείμενο της σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 73.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-enrich21-7-15-4",
@@ -465,7 +586,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "τυρί αλαφιού και γάλα απ' άγριο γίδι.",
+          "locator": "επιθυμητή τροφή στο βουνό",
+          "work": "Στο Σταυραΐτό",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG4.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή· δεν πιστοποιείται αυτοτελής νομικός έλεγχος.",
+          "verification": "Αντιπαραβολή με το εμφανιζόμενο κείμενο της σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 81.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-enrich21-7-23-1",
@@ -494,7 +626,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Σα γαληνός αστερισμός στο σπίτι ο λυχνοστάτης.",
+          "locator": "πρώτη στροφή, στ. 4",
+          "work": "Δείπνος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG9_3.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή· δεν πιστοποιείται αυτοτελής νομικός έλεγχος.",
+          "verification": "Αντιπαραβολή με το εμφανιζόμενο κείμενο της σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 29.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-enrich21-7-23-2",
@@ -523,7 +666,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Και η ανυφάντρα εδείπναγε, και η νια μοιρολογήτρα,",
+          "locator": "πρώτη στροφή",
+          "work": "Δείπνος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG9_3.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή· δεν πιστοποιείται αυτοτελής νομικός έλεγχος.",
+          "verification": "Αντιπαραβολή με το εμφανιζόμενο κείμενο της σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 35.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-enrich21-7-23-3",
@@ -552,7 +706,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "με τ' άστρα πόπιναν το φως στης ηρεμίας το λάδι.",
+          "locator": "δεύτερη στροφή",
+          "work": "Δείπνος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG9_3.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή· δεν πιστοποιείται αυτοτελής νομικός έλεγχος.",
+          "verification": "Αντιπαραβολή με το εμφανιζόμενο κείμενο της σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 50.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-enrich21-7-23-4",
@@ -581,7 +746,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "κατέβαινε κι ο πόνος μας μαζί με το φεγγάρι,",
+          "locator": "προτελευταίος στίχος",
+          "work": "Δείπνος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG9_3.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή· δεν πιστοποιείται αυτοτελής νομικός έλεγχος.",
+          "verification": "Αντιπαραβολή με το εμφανιζόμενο κείμενο της σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 57.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-enrich21-7-28-1",
