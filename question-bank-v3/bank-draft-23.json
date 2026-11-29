@@ -317,7 +317,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "φως άξο, απού ποτέ δεν κάμνει δύση,",
+          "locator": "στ. 6",
+          "work": "Ροδολίνος – Χορικό της Γ΄ πράξης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB4.html",
+          "rights": "Σύντομο χωρίο από έργο του 1647, σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το πλήρες ευρετηριασμένο κείμενο της επίσημης σχολικής HTML (αναζήτηση 29 Νοεμβρίου 2026). Η απευθείας ανάκτηση της σελίδας απέτυχε.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-enrich23-2-04-2",
@@ -404,7 +415,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "κι αυτήνης το Μελλούμενο δουλεύγει.",
+          "locator": "στ. 4",
+          "work": "Ροδολίνος – Χορικό της Γ΄ πράξης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB4.html",
+          "rights": "Σύντομο χωρίο από έργο του 1647, σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το πλήρες ευρετηριασμένο κείμενο της επίσημης σχολικής HTML (αναζήτηση 29 Νοεμβρίου 2026). Η απευθείας ανάκτηση της σελίδας απέτυχε.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-enrich23-3-03-1",
