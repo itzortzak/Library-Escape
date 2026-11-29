@@ -28,7 +28,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Ελένη προξενολογούν, Ελένη κάνουν νύφη.\nΜήνες τση τάζουν τα προικιά και χρόνους τ' αντιπροίκια.",
+          "locator": "αρχικοί δύο στίχοι",
+          "work": "Της νύφης που κακοπάθησε",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-bride-02",
@@ -55,7 +64,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Κυρά, μια ξένη έλαχε στη βρύσην αποκάτου",
+          "locator": "απάντηση υπηρετριών στη μητέρα",
+          "work": "Της νύφης που κακοπάθησε",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_2.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-bride-03",
@@ -82,7 +100,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "βλαντί μου, όντες σ' ανάσταινα, με προξενολογούσαν,",
+          "locator": "μοιρολόγι της Ελένης",
+          "work": "Της νύφης που κακοπάθησε",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_2.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-bride-04",
@@ -109,7 +136,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "κι έφαε ο νιος τα πλούτη του κι η κόρη το προικιό της.",
+          "locator": "περιγραφή οικονομικής μεταβολής",
+          "work": "Της νύφης που κακοπάθησε",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_2.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-bride-05",
@@ -136,7 +172,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Κι εκείνη δεν τον άκουσε, μονάχη της κινάει",
+          "locator": "αναχώρηση της Ελένης",
+          "work": "Της νύφης που κακοπάθησε",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-bride-06",
@@ -163,7 +208,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Μία Κυριακή και μία Λαμπρή, μία πίσημον ημέρα",
+          "locator": "εορτάσιμη ημέρα",
+          "work": "Της νύφης που κακοπάθησε",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-bride-07",
@@ -190,7 +244,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "που ντρέπομαι τ' αδέρφια σου, φοβούμαι τους δικούς σου;",
+          "locator": "λόγια του συζύγου",
+          "work": "Της νύφης που κακοπάθησε",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_2.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-bride-08",
@@ -217,7 +280,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "βλαντί μου, όντες σ' ανάσταινα, με προξενολογούσαν,",
+          "locator": "μοιρολόγι της Ελένης",
+          "work": "Της νύφης που κακοπάθησε",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_2.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-bride-09",
@@ -244,7 +316,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Ελένη προξενολογούν, Ελένη κάνουν νύφη.\nΜήνες τση τάζουν τα προικιά και χρόνους τ' αντιπροίκια.",
+          "locator": "αρχικοί δύο στίχοι",
+          "work": "Της νύφης που κακοπάθησε",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-bride-10",
@@ -271,7 +352,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "κι έφαε ο νιος τα πλούτη του κι η κόρη το προικιό της.",
+          "locator": "περιγραφή οικονομικής μεταβολής",
+          "work": "Της νύφης που κακοπάθησε",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_2.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-charon-01",
@@ -298,7 +388,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Γιατί είναι μαύρα τα βουνά και στέκουν βουρκωμένα;\nΜην άνεμος τα πολεμά, μήνα βροχή τα δέρνει;",
+          "locator": "αρχικοί στίχοι",
+          "work": "Γιατί είναι μαύρα τα βουνά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-charon-02",
@@ -325,7 +424,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "γνωρίζονται τ' αντρόγενα και χωρισμό δεν έχουν.",
+          "locator": "καταληκτικός στίχος",
+          "work": "Γιατί είναι μαύρα τα βουνά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-charon-03",
@@ -352,7 +460,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Γιατί είναι μαύρα τα βουνά και στέκουν βουρκωμένα;\nΜην άνεμος τα πολεμά, μήνα βροχή τα δέρνει;",
+          "locator": "αρχικοί στίχοι",
+          "work": "Γιατί είναι μαύρα τα βουνά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-charon-04",
@@ -379,7 +496,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Γιατί είναι μαύρα τα βουνά και στέκουν βουρκωμένα;\nΜην άνεμος τα πολεμά, μήνα βροχή τα δέρνει;",
+          "locator": "αρχικοί στίχοι",
+          "work": "Γιατί είναι μαύρα τα βουνά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-charon-05",
@@ -406,7 +532,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "γνωρίζονται τ' αντρόγενα και χωρισμό δεν έχουν.",
+          "locator": "καταληκτικός στίχος",
+          "work": "Γιατί είναι μαύρα τα βουνά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-charon-06",
@@ -433,7 +568,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Χάρε μου, διάβ' από χωριό, κάτσε σε κρύα βρύση,",
+          "locator": "παράκληση των νεκρών",
+          "work": "Γιατί είναι μαύρα τα βουνά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-charon-07",
@@ -460,7 +604,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "να πιουν οι γέροντες νερό, κι οι νιοι να λιθαρίσουν,\nκαι τα μικρά παιδόπουλα λουλούδια να μαζώξουν.",
+          "locator": "παράκληση των νεκρών",
+          "work": "Γιατί είναι μαύρα τα βουνά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA3_1.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-charon-08",
@@ -487,7 +640,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "να πιουν οι γέροντες νερό, κι οι νιοι να λιθαρίσουν,\nκαι τα μικρά παιδόπουλα λουλούδια να μαζώξουν.",
+          "locator": "παράκληση των νεκρών",
+          "work": "Γιατί είναι μαύρα τα βουνά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA3_1.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-charon-09",
@@ -514,7 +676,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "γνωρίζονται τ' αντρόγενα και χωρισμό δεν έχουν.",
+          "locator": "καταληκτικός στίχος",
+          "work": "Γιατί είναι μαύρα τα βουνά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-charon-10",
@@ -541,7 +712,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Παρακαλούν οι γέροντες, κι οι νέοι γονατίζουν,\nκαι τα μικρά παιδόπουλα τα χέρια σταυρωμένα:",
+          "locator": "παρακλήσεις των τριών ηλικιών",
+          "work": "Γιατί είναι μαύρα τα βουνά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA3_1.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-romania-01",
@@ -568,7 +748,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Σίτ' αναγνώθ', σίτε κλαίγει, σίτε κρούει την καρδίαν.",
+          "locator": "ανάγνωση του γράμματος",
+          "work": "Πάρθεν η Ρωμανία",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexA4_2.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-romania-02",
@@ -595,7 +784,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Σίτ' αναγνώθ', σίτε κλαίγει, σίτε κρούει την καρδίαν.",
+          "locator": "ανάγνωση του γράμματος",
+          "work": "Πάρθεν η Ρωμανία",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexA4_2.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-romania-03",
@@ -649,7 +847,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Μοιρολογούν τα εκκλησιάς, κλαίγνε τα μοναστήρια",
+          "locator": "θρήνος μετά την αναγγελία",
+          "work": "Πάρθεν η Ρωμανία",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexA4_2.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-romania-05",
@@ -676,7 +883,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Σίτ' αναγνώθ', σίτε κλαίγει, σίτε κρούει την καρδίαν.",
+          "locator": "ανάγνωση του γράμματος",
+          "work": "Πάρθεν η Ρωμανία",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexA4_2.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-romania-06",
@@ -730,7 +946,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Η Ρωμανία κι αν πέρασεν, ανθεί και φέρει κι άλλο.",
+          "locator": "τελευταίος στίχος",
+          "work": "Πάρθεν η Ρωμανία",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexA4_2.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-romania-08",
@@ -784,7 +1009,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Μοιρολογούν τα εκκλησιάς, κλαίγνε τα μοναστήρια",
+          "locator": "θρήνος μετά την αναγγελία",
+          "work": "Πάρθεν η Ρωμανία",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexA4_2.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-romania-10",
@@ -811,7 +1045,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Η Ρωμανία κι αν πέρασεν, ανθεί και φέρει κι άλλο.",
+          "locator": "τελευταίος στίχος",
+          "work": "Πάρθεν η Ρωμανία",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexA4_2.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-despo-01",
@@ -838,7 +1081,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Μήνα σε γάμο ρίχνονται, μήνα σε χαροκόπι;",
+          "locator": "αρχικά άστοχα ερωτήματα",
+          "work": "Της Δέσπως",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexA4_4.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-despo-02",
@@ -865,7 +1117,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "η Δέσπω αφέντες Λιάπηδες δεν έκανε, δεν κάνει",
+          "locator": "απόκριση της Δέσπως",
+          "work": "Της Δέσπως",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexA4_4.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-despo-03",
@@ -892,7 +1153,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Μήνα σε γάμο ρίχνονται, μήνα σε χαροκόπι;",
+          "locator": "αρχικά άστοχα ερωτήματα",
+          "work": "Της Δέσπως",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexA4_4.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-despo-04",
@@ -919,7 +1189,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Μήνα σε γάμο ρίχνονται, μήνα σε χαροκόπι;",
+          "locator": "αρχικά άστοχα ερωτήματα",
+          "work": "Της Δέσπως",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexA4_4.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-despo-05",
@@ -946,7 +1225,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "η Δέσπω αφέντες Λιάπηδες δεν έκανε, δεν κάνει",
+          "locator": "απόκριση της Δέσπως",
+          "work": "Της Δέσπως",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexA4_4.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-despo-06",
@@ -973,7 +1261,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Γιώργαινα, ρίξε τ' άρματα, δεν είν' εδώ το Σούλι.",
+          "locator": "προσφώνηση των αντιπάλων",
+          "work": "Της Δέσπως",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexA4_4.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-despo-07",
@@ -1000,7 +1297,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Σκλάβες Τούρκων μη ζήσομε, παιδιά μ', μαζί μου ελάτε",
+          "locator": "τελευταία προσφώνηση",
+          "work": "Της Δέσπως",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexA4_4.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-despo-08",
@@ -1027,7 +1333,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "η Δέσπω αφέντες Λιάπηδες δεν έκανε, δεν κάνει",
+          "locator": "απόκριση της Δέσπως",
+          "work": "Της Δέσπως",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexA4_4.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-despo-09",
@@ -1054,7 +1369,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "η Δέσπω αφέντες Λιάπηδες δεν έκανε, δεν κάνει",
+          "locator": "απόκριση της Δέσπως",
+          "work": "Της Δέσπως",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexA4_4.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-digenis-01",
@@ -1081,7 +1405,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "εκεί σπέρνει ο Διγενής με τ' ώριον του ζευγάρι.",
+          "locator": "αρχική σκηνή",
+          "work": "Η αρπαγή της γυναίκας του Διγενή",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA2_1.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-digenis-02",
@@ -1108,7 +1441,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Εσύ σπέρνεις, βρε Διγενή, μα την καλή σου κλέψαν",
+          "locator": "αναγγελία του πουλιού",
+          "work": "Η αρπαγή της γυναίκας του Διγενή",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA2_1.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-digenis-03",
@@ -1162,7 +1504,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Ένας μαύρος, παλιόμαυρος, χίλιω χρονώ κοντιάρης",
+          "locator": "περιγραφή του αλόγου",
+          "work": "Η αρπαγή της γυναίκας του Διγενή",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA2_1.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-digenis-05",
@@ -1189,7 +1540,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "γιατί με κρυφοτάιζε αφ' τ' ακριβό κριθάρι,",
+          "locator": "λόγια του αλόγου",
+          "work": "Η αρπαγή της γυναίκας του Διγενή",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA2_1.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-digenis-06",
@@ -1243,7 +1603,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Πάψε, παπά, τα γράμματα και, διάκο, τα βαγγέλια",
+          "locator": "αναγνώριση του χλιμιντρίσματος",
+          "work": "Η αρπαγή της γυναίκας του Διγενή",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA2_1.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-digenis-08",
@@ -1270,7 +1639,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "γιατί με κρυφοτάιζε αφ' τ' ακριβό κριθάρι,",
+          "locator": "λόγια του αλόγου",
+          "work": "Η αρπαγή της γυναίκας του Διγενή",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA2_1.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-digenis-09",
@@ -1297,7 +1675,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "γιατί με κρυφοτάιζε αφ' τ' ακριβό κριθάρι,",
+          "locator": "λόγια του αλόγου",
+          "work": "Η αρπαγή της γυναίκας του Διγενή",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA2_1.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-digenis-10",
@@ -1351,7 +1738,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Χήρας υγιός εγεύεντο σε μαρμαρένια τάβλα·\nχρουσά 'ταν τα πιρούνια ντου κι ολάργυρα τα πιάτα",
+          "locator": "αρχικοί στίχοι",
+          "work": "Ο γιος της χήρας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA2_2.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-widow-son-02",
@@ -1378,7 +1774,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Εβγήκα, γιε μου, κι είδα τσοι, μα μετρημό δεν έχουν",
+          "locator": "δεύτερη αναγγελία της μητέρας",
+          "work": "Ο γιος της χήρας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA2_2.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-widow-son-03",
@@ -1405,7 +1810,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Εβγήκα, γιε μου, κι είδα τσοι, μα μετρημό δεν έχουν",
+          "locator": "δεύτερη αναγγελία της μητέρας",
+          "work": "Ο γιος της χήρας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA2_2.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-widow-son-04",
@@ -1432,7 +1846,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Μαύρε μου, γοργογόνατε κι ανεμοκυκλοπόδη,",
+          "locator": "προσφώνηση του αλόγου",
+          "work": "Ο γιος της χήρας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA2_2.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-widow-son-05",
@@ -1486,7 +1909,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Χήρας υγιός εγεύεντο σε μαρμαρένια τάβλα·\nχρουσά 'ταν τα πιρούνια ντου κι ολάργυρα τα πιάτα",
+          "locator": "αρχικοί στίχοι",
+          "work": "Ο γιος της χήρας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA2_2.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-widow-son-07",
@@ -1540,7 +1972,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "πολλές φορές μ' εγλίτωσες από βαριές φουρτίνες·\nκι α με γλιτώσεις κι απ' αυτή, θα σε μαλαματώσω.",
+          "locator": "υπόσχεση προς το άλογο",
+          "work": "Ο γιος της χήρας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA2_2.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-widow-son-09",
@@ -1567,7 +2008,16 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Η απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Εβγήκα, γιε μου, κι είδα τσοι, μα μετρημό δεν έχουν",
+          "locator": "δεύτερη αναγγελία της μητέρας",
+          "work": "Ο γιος της χήρας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA2_2.html",
+          "rights": "Δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-widow-son-10",

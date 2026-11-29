@@ -29,7 +29,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "- Τι περιμένουμε στην αγορά συναθροισμένοι;\nΕίναι οι βάρβαροι να φθάσουν σήμερα.",
+          "locator": "αρχικός διάλογος",
+          "work": "Περιμένοντας τους βαρβάρους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-barbarians-02",
@@ -57,7 +66,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "και είπανε πως βάρβαροι πια δεν υπάρχουν.",
+          "locator": "είδηση από τα σύνορα",
+          "work": "Περιμένοντας τους βαρβάρους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_1.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-barbarians-03",
@@ -85,7 +103,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "- Τι περιμένουμε στην αγορά συναθροισμένοι;\nΕίναι οι βάρβαροι να φθάσουν σήμερα.",
+          "locator": "αρχικός διάλογος",
+          "work": "Περιμένοντας τους βαρβάρους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-barbarians-04",
@@ -113,7 +140,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "γιατί βραχιόλια φόρεσαν με τόσους αμεθύστους,",
+          "locator": "περιγραφή αξιωματούχων",
+          "work": "Περιμένοντας τους βαρβάρους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_1.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-barbarians-05",
@@ -141,7 +177,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Οι βάρβαροι σαν έλθουν θα νομοθετήσουν.",
+          "locator": "διάλογος για τη Σύγκλητο",
+          "work": "Περιμένοντας τους βαρβάρους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-barbarians-06",
@@ -169,7 +214,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Γιατί αδειάζουν γρήγορα οι δρόμοι κι οι πλατέες,",
+          "locator": "τελευταία ερώτηση του διαλόγου",
+          "work": "Περιμένοντας τους βαρβάρους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_1.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-barbarians-07",
@@ -197,7 +251,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Γιατί αδειάζουν γρήγορα οι δρόμοι κι οι πλατέες,",
+          "locator": "τελευταία ερώτηση του διαλόγου",
+          "work": "Περιμένοντας τους βαρβάρους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_1.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-barbarians-08",
@@ -225,7 +288,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Και τώρα τι θα γενούμε χωρίς βαρβάρους.\nΟι άνθρωποι αυτοί ήσαν μια κάποια λύσις.",
+          "locator": "κατακλείδα",
+          "work": "Περιμένοντας τους βαρβάρους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-barbarians-09",
@@ -253,7 +325,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Οι βάρβαροι σαν έλθουν θα νομοθετήσουν.",
+          "locator": "διάλογος για τη Σύγκλητο",
+          "work": "Περιμένοντας τους βαρβάρους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-barbarians-10",
@@ -281,7 +362,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Και τώρα τι θα γενούμε χωρίς βαρβάρους.\nΟι άνθρωποι αυτοί ήσαν μια κάποια λύσις.",
+          "locator": "κατακλείδα",
+          "work": "Περιμένοντας τους βαρβάρους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-ithaca-01",
@@ -309,7 +399,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Σα βγεις στον πηγαιμό για την Ιθάκη,\nνα εύχεσαι να 'ναι μακρύς ο δρόμος,",
+          "locator": "αρχικοί στίχοι",
+          "work": "Ιθάκη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG3_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-ithaca-02",
@@ -365,7 +464,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Σα βγεις στον πηγαιμό για την Ιθάκη,\nνα εύχεσαι να 'ναι μακρύς ο δρόμος,",
+          "locator": "αρχικοί στίχοι",
+          "work": "Ιθάκη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG3_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-ithaca-04",
@@ -393,7 +501,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "να μάθεις και να μάθεις απ' τους σπουδασμένους.",
+          "locator": "συμβουλή για τη γνώση",
+          "work": "Ιθάκη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG3_2.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-ithaca-05",
@@ -421,7 +538,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Καλύτερα χρόνια πολλά να διαρκέσει· και γέρος πια ν' αράξεις στο νησί,",
+          "locator": "προτροπή για διάρκεια του ταξιδιού",
+          "work": "Ιθάκη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG3_2.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-ithaca-06",
@@ -449,7 +575,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "που με τι ευχαρίστηση, με τι χαρά\nθα μπαίνεις σε λιμένας πρωτοϊδωμένους·",
+          "locator": "εικόνα των νέων λιμανιών",
+          "work": "Ιθάκη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG3_2.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-ithaca-07",
@@ -477,7 +612,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "αν δεν τους κουβανείς μες στην ψυχή σου,",
+          "locator": "α΄ ενότητα, όρος για τη συνάντηση των τεράτων",
+          "work": "Ιθάκη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG3_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-ithaca-08",
@@ -533,7 +677,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "ήδη θα το κατάλαβες οι Ιθάκες τι σημαίνουν.",
+          "locator": "τελευταίος στίχος",
+          "work": "Ιθάκη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG3_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-hegemon-01",
@@ -561,7 +714,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Άρεσε γενικώς στην Αλεξάνδρεια,\nτες δέκα μέρες που διέμεινεν αυτού,",
+          "locator": "αρχή του ποιήματος",
+          "work": "Ηγεμών εκ Δυτικής Λιβύης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_6.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-hegemon-02",
@@ -589,7 +751,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Μήτε βαθύς στες σκέψεις ήταν, μήτε τίποτε.",
+          "locator": "αρχή δεύτερης ενότητας",
+          "work": "Ηγεμών εκ Δυτικής Λιβύης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_6.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-hegemon-03",
@@ -617,7 +788,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Μήτε βαθύς στες σκέψεις ήταν, μήτε τίποτε.",
+          "locator": "αρχή δεύτερης ενότητας",
+          "work": "Ηγεμών εκ Δυτικής Λιβύης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_6.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-hegemon-04",
@@ -645,7 +825,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Μήτε βαθύς στες σκέψεις ήταν, μήτε τίποτε.",
+          "locator": "αρχή δεύτερης ενότητας",
+          "work": "Ηγεμών εκ Δυτικής Λιβύης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_6.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-hegemon-05",
@@ -701,7 +890,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Άρεσε γενικώς στην Αλεξάνδρεια,\nτες δέκα μέρες που διέμεινεν αυτού,",
+          "locator": "αρχή του ποιήματος",
+          "work": "Ηγεμών εκ Δυτικής Λιβύης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_6.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-hegemon-07",
@@ -729,7 +927,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "μιλώντας με βαρβαρισμούς δεινούς τα ελληνικά,\nκι οι Αλεξανδρινοί τον πάρουν στο ψιλό,",
+          "locator": "χωρίο φόβου του χλευασμού",
+          "work": "Ηγεμών εκ Δυτικής Λιβύης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_6.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-hegemon-08",
@@ -757,7 +964,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Ως τ' όνομά του κι η περιβολή, κοσμίως ελληνική.",
+          "locator": "αρχική περιγραφή",
+          "work": "Ηγεμών εκ Δυτικής Λιβύης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_6.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-hegemon-09",
@@ -785,7 +1001,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "μιλώντας με βαρβαρισμούς δεινούς τα ελληνικά,\nκι οι Αλεξανδρινοί τον πάρουν στο ψιλό,",
+          "locator": "χωρίο φόβου του χλευασμού",
+          "work": "Ηγεμών εκ Δυτικής Λιβύης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_6.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-hegemon-10",
@@ -813,7 +1038,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Μήτε βαθύς στες σκέψεις ήταν, μήτε τίποτε.",
+          "locator": "αρχή δεύτερης ενότητας",
+          "work": "Ηγεμών εκ Δυτικής Λιβύης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_6.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-alex-kings-01",
@@ -841,7 +1075,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Μαζεύθηκαν οι Αλεξανδρινοί\nνα δουν της Κλεοπάτρας τα παιδιά,",
+          "locator": "αρχή ποιήματος",
+          "work": "Αλεξανδρινοί βασιλείς",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_5.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-alex-kings-02",
@@ -869,7 +1112,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "τι κούφια λόγια ήσανε αυτές οι βασιλείες.",
+          "locator": "τελευταίος στίχος",
+          "work": "Αλεξανδρινοί βασιλείς",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_5.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-alex-kings-03",
@@ -925,7 +1177,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "ντυμένος σε μετάξι τριανταφυλλί,",
+          "locator": "περιγραφή Καισαρίωνα",
+          "work": "Αλεξανδρινοί βασιλείς",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_5.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-alex-kings-05",
@@ -953,7 +1214,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "κι ενθουσιάζονταν, κι επευφημούσαν\nελληνικά, κι αιγυπτιακά, και ποιοι εβραίικα,",
+          "locator": "αντίδραση του πλήθους",
+          "work": "Αλεξανδρινοί βασιλείς",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_5.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-alex-kings-06",
@@ -1009,7 +1279,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "κι ενθουσιάζονταν, κι επευφημούσαν\nελληνικά, κι αιγυπτιακά, και ποιοι εβραίικα,",
+          "locator": "αντίδραση του πλήθους",
+          "work": "Αλεξανδρινοί βασιλείς",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_5.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-alex-kings-08",
@@ -1037,7 +1316,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "τι κούφια λόγια ήσανε αυτές οι βασιλείες.",
+          "locator": "τελευταίος στίχος",
+          "work": "Αλεξανδρινοί βασιλείς",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_5.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-alex-kings-09",
@@ -1065,7 +1353,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "κι ενθουσιάζονταν, κι επευφημούσαν\nελληνικά, κι αιγυπτιακά, και ποιοι εβραίικα,",
+          "locator": "αντίδραση του πλήθους",
+          "work": "Αλεξανδρινοί βασιλείς",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_5.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-alex-kings-10",
@@ -1093,7 +1390,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "τι κούφια λόγια ήσανε αυτές οι βασιλείες.",
+          "locator": "τελευταίος στίχος",
+          "work": "Αλεξανδρινοί βασιλείς",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_5.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-sidon-01",
@@ -1121,7 +1427,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "πετάχθηκεν ευθύς ένα παιδί ζωηρό,\nφανατικό για γράμματα, και φώναξε·",
+          "locator": "παρέμβαση του νέου",
+          "work": "Νέοι της Σιδώνος 400 μ.Χ.",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexG3_7.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-sidon-02",
@@ -1149,7 +1464,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Δώσε - κηρύττω - στο έργον σου όλην την δύναμή σου",
+          "locator": "λόγος του Σιδωνίου",
+          "work": "Νέοι της Σιδώνος 400 μ.Χ.",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexG3_7.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-sidon-03",
@@ -1177,7 +1501,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "πετάχθηκεν ευθύς ένα παιδί ζωηρό,\nφανατικό για γράμματα, και φώναξε·",
+          "locator": "παρέμβαση του νέου",
+          "work": "Νέοι της Σιδώνος 400 μ.Χ.",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexG3_7.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-sidon-04",
@@ -1205,7 +1538,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "τι Αγαμέμνονα, τι Προμηθέα θαυμαστό,\nτι Ορέστου, τι Κασσάνδρας παρουσίες,",
+          "locator": "απαρίθμηση τραγικών μορφών",
+          "work": "Νέοι της Σιδώνος 400 μ.Χ.",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexG3_7.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-sidon-05",
@@ -1233,7 +1575,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Δώσε - κηρύττω - στο έργον σου όλην την δύναμή σου",
+          "locator": "λόγος του Σιδωνίου",
+          "work": "Νέοι της Σιδώνος 400 μ.Χ.",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexG3_7.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-sidon-06",
@@ -1289,7 +1640,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "πετάχθηκεν ευθύς ένα παιδί ζωηρό,\nφανατικό για γράμματα, και φώναξε·",
+          "locator": "παρέμβαση του νέου",
+          "work": "Νέοι της Σιδώνος 400 μ.Χ.",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexG3_7.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-sidon-08",
@@ -1317,7 +1677,16 @@
       "note": "Ο οδηγός ανάγνωσης παραπέμπει στο κείμενο, δεν αποτελεί αυτούσιο απόσπασμα. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Δώσε - κηρύττω - στο έργον σου όλην την δύναμή σου",
+          "locator": "λόγος του Σιδωνίου",
+          "work": "Νέοι της Σιδώνος 400 μ.Χ.",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexG3_7.html",
+          "rights": "Κ. Π. Καβάφης (1863–1933), έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής."
+        }
+      ]
     },
     {
       "id": "v3-sidon-09",

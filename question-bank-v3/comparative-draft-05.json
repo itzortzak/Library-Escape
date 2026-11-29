@@ -50,7 +50,23 @@
       "note": "Πρώτη συγκριτική επιμέλεια βάσει σχολικών αποσπασμάτων· εκκρεμεί ανεξάρτητη αξιολόγηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "Από το μυριανάθεμα και τη βαριά κατάρα,\nη γης αναταράχτηκε κι ο Κωσταντής εβγήκε.",
+          "locator": "επεισόδιο έγερσης",
+          "work": "Του νεκρού αδελφού",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        },
+        {
+          "text": "Χριστέ, να ράγην το πλακί, να σκόρπισεν το χώμα,\nνα γέρθημεν οι ταπεινοί από τ' ανήλιον στρώμα!",
+          "locator": "αρχή μοιρολογιού",
+          "work": "Απόκοπος – Ειπέ μας αν κρατεί ουρανός",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB3.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-compare-05-01-2",
@@ -98,7 +114,23 @@
       "note": "Πρώτη συγκριτική επιμέλεια βάσει σχολικών αποσπασμάτων· εκκρεμεί ανεξάρτητη αξιολόγηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "το τάξιμο που μου 'ταξες, πότε θα μου το κάμεις;",
+          "locator": "κατάρα της μητέρας",
+          "work": "Του νεκρού αδελφού",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        },
+        {
+          "text": "οι ζωντανοί, οπού χαίρουνται, αν μας θυμούντ' ειπέ μας",
+          "locator": "ερώτημα για τη μνήμη",
+          "work": "Απόκοπος – Ειπέ μας αν κρατεί ουρανός",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB3.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-compare-05-02-1",
@@ -146,7 +178,23 @@
       "note": "Πρώτη συγκριτική επιμέλεια βάσει σχολικών αποσπασμάτων· εκκρεμεί ανεξάρτητη αξιολόγηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "Χριστέ, να ράγην το πλακί, να σκόρπισεν το χώμα,\nνα γέρθημεν οι ταπεινοί από τ' ανήλιον στρώμα!",
+          "locator": "αρχή μοιρολογιού",
+          "work": "Απόκοπος – Ειπέ μας αν κρατεί ουρανός",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB3.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        },
+        {
+          "text": "ν' αποδεκτού τον Ισαάκ, που 'ρχετ' απού τον άδη.",
+          "locator": "αναγγελία Σιμπάν",
+          "work": "Η θυσία του Αβραάμ",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB6_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-compare-05-02-2",
@@ -242,7 +290,23 @@
       "note": "Πρώτη συγκριτική επιμέλεια βάσει σχολικών αποσπασμάτων· εκκρεμεί ανεξάρτητη αξιολόγηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "Του πλούτου αχορταγιά, τση δόξας πείνα,",
+          "locator": "αρχή χορικού",
+          "work": "Ερωφίλη – Πράξη Γ΄, σκηνή Ε΄",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexB5_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        },
+        {
+          "text": "Κερά, τα συχαρίκια μου, επά 'ναι το παιδί σου,",
+          "locator": "αναγγελία Σιμπάν",
+          "work": "Η θυσία του Αβραάμ",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB6_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-compare-05-03-2",
@@ -434,7 +498,23 @@
       "note": "Πρώτη συγκριτική επιμέλεια βάσει σχολικών αποσπασμάτων· εκκρεμεί ανεξάρτητη αξιολόγηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "Πουλάκια είναι κι ας κιλαηδούν, πουλάκια είναι κι ας λένε",
+          "locator": "πρώτη υπεκφυγή του Κωσταντή",
+          "work": "Του νεκρού αδελφού",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        },
+        {
+          "text": "και φαίνεταί σου και χαρές μεγάλες προμηνούσι.",
+          "locator": "σκηνή των πουλιών",
+          "work": "Ερωτόκριτος – Ήρθεν η ώρα κι ο καιρός",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB6_3.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-compare-05-05-2",
@@ -482,7 +562,23 @@
       "note": "Πρώτη συγκριτική επιμέλεια βάσει σχολικών αποσπασμάτων· εκκρεμεί ανεξάρτητη αξιολόγηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "Από το μυριανάθεμα και τη βαριά κατάρα,\nη γης αναταράχτηκε κι ο Κωσταντής εβγήκε.",
+          "locator": "επεισόδιο έγερσης",
+          "work": "Του νεκρού αδελφού",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        },
+        {
+          "text": "Ήρθεν η ώρα κι ο καιρός κι η μέρα ξημερώνει\nνα φανερώσει ο Ρώκριτος το πρόσωπο που χώνει.",
+          "locator": "αρχική προαναγγελία",
+          "work": "Ερωτόκριτος – Ήρθεν η ώρα κι ο καιρός",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB6_3.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-compare-05-06-1",

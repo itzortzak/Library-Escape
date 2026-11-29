@@ -32,6 +32,20 @@ for(const q of questions){
  check(q.sourceUrl===entries[0].sourceUrl,q.id+' source URL differs from catalogue');
  }
 }
+// Excerpts are explicit, never generated from a source locator or rationale.
+let excerptQuestions=0, comparativeComplete=0, excerptCount=0;
+for(const q of questions){
+ if(q.excerpts===undefined)continue;
+ check(q.category!=='theory'&&Array.isArray(q.excerpts)&&q.excerpts.length>0,q.id+' invalid excerpts');
+ const refs=q.category==='comparative'?q.sourceRefs.map(r=>({url:r.url,work:coverage.entries.find(e=>e.id===r.entryId).work})):[{url:q.sourceUrl,work:q.work}];
+ for(const e of q.excerpts){
+  check(typeof e.text==='string'&&e.text.trim()&&e.text.length<=2400&&e.locator&&e.rights,q.id+' incomplete excerpt');
+  check(refs.some(r=>r.url===e.url&&r.work===e.work),q.id+' excerpt does not match source work');
+  excerptCount++;
+ }
+ excerptQuestions++;
+ if(q.category==='comparative'&&refs.every(r=>q.excerpts.some(e=>e.url===r.url&&e.work===r.work)))comparativeComplete++;
+}
 for(const entry of coverage.entries){
  const qs=questions.filter(q=>q.category!=='comparative'&&q.category!=='theory'&&(q.entryId?q.entryId===entry.id:q.work===(entry.legacyBankTitle||entry.work)));
  check(entry.draftQuestions===qs.length,entry.id+' stale coverage');
@@ -47,4 +61,4 @@ for(const room of Array.from({length:10},(_,i)=>i))for(const level of [1,2,3]){
  check(pool.length>=6,'Room '+room+' level '+level+' needs at least 6 questions for two complete sessions');
 }
 const result=runSelectionTests(questions);
-console.log(JSON.stringify({files,questions:questions.length,works:coverage.entries.filter(e=>e.draftQuestions>0).length,anthology:questions.filter(q=>q.category!=='comparative'&&q.category!=='theory').length,comparative:questions.filter(q=>q.category==='comparative').length,theory:questions.filter(q=>q.category==='theory').length,choices:questions.length*3,coverage:coverage.summary,selection:result},null,2));
+console.log(JSON.stringify({files,questions:questions.length,works:coverage.entries.filter(e=>e.draftQuestions>0).length,anthology:questions.filter(q=>q.category!=='comparative'&&q.category!=='theory').length,comparative:questions.filter(q=>q.category==='comparative').length,theory:questions.filter(q=>q.category==='theory').length,choices:questions.length*3,excerptQuestions,excerptCount,comparativeComplete,coverage:coverage.summary,selection:result},null,2));

@@ -29,7 +29,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "να τον ειπώ ότι «μάθε το γραμματικά να ζήση»;\nαν ου τον είπω «μάθε το τσαγκάρην το παιδίν σου»,",
+          "locator": "αρχική υποθετική συμβουλή",
+          "work": "Πτωχοπροδρομικά – μάθε το τσαγκάρην το παιδίν σου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA7.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα ή δημοτικό τραγούδι· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-ptochos-02",
@@ -113,7 +123,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "αν ου κινούν τα σάλια μου και τρέχουν ως ποτάμιν.",
+          "locator": "κατακλείδα",
+          "work": "Πτωχοπροδρομικά – μάθε το τσαγκάρην το παιδίν σου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA7.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα ή δημοτικό τραγούδι· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-ptochos-05",
@@ -197,7 +217,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "αν ου κινούν τα σάλια μου και τρέχουν ως ποτάμιν.",
+          "locator": "κατακλείδα",
+          "work": "Πτωχοπροδρομικά – μάθε το τσαγκάρην το παιδίν σου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA7.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα ή δημοτικό τραγούδι· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-ptochos-08",
@@ -225,7 +255,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "να τον ειπώ ότι «μάθε το γραμματικά να ζήση»;\nαν ου τον είπω «μάθε το τσαγκάρην το παιδίν σου»,",
+          "locator": "αρχική υποθετική συμβουλή",
+          "work": "Πτωχοπροδρομικά – μάθε το τσαγκάρην το παιδίν σου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA7.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα ή δημοτικό τραγούδι· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-ptochos-09",
@@ -281,7 +321,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "και έμεναν ήλθε λογισμός πάλιν δια τη Μυρτάνην",
+          "locator": "μετάβαση στον θρήνο του Κλιτοβού",
+          "work": "Λίβιστρος και Ροδάμνη – Άγουρος ποθοφλόγιστος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA8_1.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα ή δημοτικό τραγούδι· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-livistros-02",
@@ -309,7 +359,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "και έμεναν ήλθε λογισμός πάλιν δια τη Μυρτάνην",
+          "locator": "μετάβαση στον θρήνο του Κλιτοβού",
+          "work": "Λίβιστρος και Ροδάμνη – Άγουρος ποθοφλόγιστος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA8_1.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα ή δημοτικό τραγούδι· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-livistros-03",
@@ -365,7 +425,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Αναστενάζουν τα βουνά, πάσχουν δι' εμέν οι κάμποι,",
+          "locator": "θρήνος Λίβιστρου",
+          "work": "Λίβιστρος και Ροδάμνη – Άγουρος ποθοφλόγιστος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA8_1.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα ή δημοτικό τραγούδι· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-livistros-05",
@@ -393,7 +463,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "και έμεναν ήλθε λογισμός πάλιν δια τη Μυρτάνην",
+          "locator": "μετάβαση στον θρήνο του Κλιτοβού",
+          "work": "Λίβιστρος και Ροδάμνη – Άγουρος ποθοφλόγιστος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA8_1.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα ή δημοτικό τραγούδι· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-livistros-06",
@@ -421,7 +501,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "και εις ξένον κόσμον περπατεί και αιχμάλωτος διαβαίνει,",
+          "locator": "μοιρολόγι Κλιτοβού",
+          "work": "Λίβιστρος και Ροδάμνη – Άγουρος ποθοφλόγιστος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA8_1.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα ή δημοτικό τραγούδι· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-livistros-07",
@@ -477,7 +567,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "και εις ξένον κόσμον περπατεί και αιχμάλωτος διαβαίνει,",
+          "locator": "μοιρολόγι Κλιτοβού",
+          "work": "Λίβιστρος και Ροδάμνη – Άγουρος ποθοφλόγιστος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA8_1.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα ή δημοτικό τραγούδι· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-livistros-09",
@@ -561,7 +661,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Ήρθεν η ώρα κι ο καιρός κι η μέρα ξημερώνει\nνα φανερώσει ο Ρώκριτος το πρόσωπο που χώνει.",
+          "locator": "Ε΄ μέρος, αρχική προαναγγελία",
+          "work": "Ερωτόκριτος – Ήρθεν η ώρα κι ο καιρός",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB6_3.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα ή δημοτικό τραγούδι· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-erotokritos-recognition-02",
@@ -589,7 +699,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Ήρθεν η ώρα κι ο καιρός κι η μέρα ξημερώνει\nνα φανερώσει ο Ρώκριτος το πρόσωπο που χώνει.",
+          "locator": "Ε΄ μέρος, αρχική προαναγγελία",
+          "work": "Ερωτόκριτος – Ήρθεν η ώρα κι ο καιρός",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB6_3.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα ή δημοτικό τραγούδι· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-erotokritos-recognition-03",
@@ -645,7 +765,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Γελούν τση χώρας τα στενά κι οι στράτες καμαρώνου,",
+          "locator": "εικόνα της πόλης",
+          "work": "Ερωτόκριτος – Ήρθεν η ώρα κι ο καιρός",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB6_3.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα ή δημοτικό τραγούδι· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-erotokritos-recognition-05",
@@ -757,7 +887,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "σημάδι είναι του γάμου σου,",
+          "locator": "λόγος Φροσύνης",
+          "work": "Ερωτόκριτος – Ήρθεν η ώρα κι ο καιρός",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB6_3.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα ή δημοτικό τραγούδι· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-erotokritos-recognition-09",
@@ -897,7 +1037,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Τα παιδιά μας δεν πρέπει ναν τα μεταχειριζόμασθε ως πράγματα εμπορεύσιμα.",
+          "locator": "απόρριψη της εμπορευματικής λογικής",
+          "work": "Τα μυστήρια της Κεφαλονιάς – Η προίκα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD5_2.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-dowry-04",
@@ -925,7 +1075,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "ο γονής αρνείται κάθε έξοδο δια την ανατροφήν της κόρης του",
+          "locator": "κριτική της προίκας",
+          "work": "Τα μυστήρια της Κεφαλονιάς – Η προίκα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD5_2.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα ή δημοτικό τραγούδι· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-dowry-05",
@@ -981,7 +1141,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "ο γονής αρνείται κάθε έξοδο δια την ανατροφήν της κόρης του",
+          "locator": "κριτική της προίκας",
+          "work": "Τα μυστήρια της Κεφαλονιάς – Η προίκα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD5_2.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα ή δημοτικό τραγούδι· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-dowry-07",
@@ -1065,7 +1235,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "μ' έκαμεν ο Θεός παραπολύ ευαίσθητον.",
+          "locator": "αρχική αυτοπαρουσίαση",
+          "work": "Μονόλογος ευαισθήτου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexE10_2.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα ή δημοτικό τραγούδι· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-sensitive-02",
@@ -1149,7 +1329,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "αυτή ούτε στιγμή δεν έλειψεν από κοντά μου· αγρύπνησε δέκα νύχτες",
+          "locator": "καταληκτικό περιστατικό της ασθένειας",
+          "work": "Μονόλογος ευαισθήτου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexE10_2.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-sensitive-05",
@@ -1233,7 +1423,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "πρέπει να σηκωθώ εις τας επτά",
+          "locator": "περιστατικό μονομαχίας",
+          "work": "Μονόλογος ευαισθήτου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexE10_2.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα ή δημοτικό τραγούδι· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-sensitive-08",
@@ -1261,7 +1461,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "μ' έκαμεν ο Θεός παραπολύ ευαίσθητον.",
+          "locator": "αρχική αυτοπαρουσίαση",
+          "work": "Μονόλογος ευαισθήτου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexE10_2.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα ή δημοτικό τραγούδι· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-sensitive-09",
@@ -1289,7 +1499,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "αυτή ούτε στιγμή δεν έλειψεν από κοντά μου· αγρύπνησε δέκα νύχτες",
+          "locator": "καταληκτικό περιστατικό της ασθένειας",
+          "work": "Μονόλογος ευαισθήτου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexE10_2.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-sensitive-10",
@@ -1345,7 +1565,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Κοντεύγ' η ώρα κι ο καιρός, κυρά μου,\nπου μέλλει να μισέψω από ξαυτόν σου,",
+          "locator": "πρώτο τετράστιχο",
+          "work": "Κυπριακά – Πάγω",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexB2.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-cyprus-farewell-02",
@@ -1401,7 +1631,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "με δίχως την καρδιάν, πώς ν' αγαπήσει;",
+          "locator": "τελευταίος στίχος",
+          "work": "Κυπριακά – Πάγω",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexB2.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-cyprus-farewell-04",
@@ -1429,7 +1669,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "με δίχως την καρδιάν, πώς ν' αγαπήσει;",
+          "locator": "τελευταίος στίχος",
+          "work": "Κυπριακά – Πάγω",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexB2.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-cyprus-farewell-05",
@@ -1485,7 +1735,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Κοντεύγ' η ώρα κι ο καιρός, κυρά μου,\nπου μέλλει να μισέψω από ξαυτόν σου,",
+          "locator": "πρώτο τετράστιχο",
+          "work": "Κυπριακά – Πάγω",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexB2.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-cyprus-farewell-07",
@@ -1513,7 +1773,17 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "με δίχως την καρδιάν, πώς ν' αγαπήσει;",
+          "locator": "τελευταίος στίχος",
+          "work": "Κυπριακά – Πάγω",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexB2.html",
+          "rights": "Παλαιό έργο δημόσιου τομέα· σύντομο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με το ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-cyprus-farewell-08",

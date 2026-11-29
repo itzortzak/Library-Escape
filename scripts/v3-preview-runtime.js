@@ -44,16 +44,27 @@ filterValues=function(){
 };
 const v3SafeSource=url=>{try{const u=new URL(url);return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&((u.hostname==='ebooks.edu.gr'&&u.pathname.startsWith('/ebooks/'))||(u.hostname==='dev.old.ebooks.edu.gr'&&u.pathname.startsWith('/modules/ebook/show.php/DSGL-A111/')));}catch{return false}};
 const legacyV3Passage=passage;
+const V3_BY_ID=new Map(V3_DATA.map(q=>[q.id,q]));
 passage=function(q){
  if(!q.periods)return legacyV3Passage(q);
- const refs=q.sourceRefs?.length?q.sourceRefs:[{url:q.sourceUrl,locator:q.sourceLocator}];
- const links=refs.map(r=>{
-  const safe=v3SafeSource(r.url);
+ // Restore older saved games without embedding stale reading material.
+ const canonical=V3_BY_ID.get(q.id)||q;
+ const refs=canonical.readingRefs||canonical.sourceRefs||[{url:canonical.sourceUrl,locator:canonical.sourceLocator,work:canonical.work,author:canonical.author}];
+ if(q.category==='theory'){
+  const r=refs[0], title=esc(r.locator||'Θεωρία λογοτεχνίας');
+  return '<p class="source"><strong>Πρωτότυπο διδακτικό παράδειγμα</strong></p><blockquote class="quote" style="white-space:pre-wrap">'+esc(q.text)+'</blockquote><p class="source">Πηγή θεωρίας: '+esc(q.source)+'</p><p class="source">'+(v3SafeSource(r.url)?'<a target="_blank" rel="noopener noreferrer" href="'+esc(r.url)+'">'+title+'</a>':title)+'</p>';
+ }
+ const excerpts=canonical.excerpts||[];
+ const cards=refs.map((r,i)=>{
+  const label=refs.length>1?'Κείμενο '+(i+1)+': ':'';
   const title=esc(r.locator||'Σχολικό κείμενο');
-  return '<li>'+(safe?'<a target="_blank" rel="noopener noreferrer" href="'+esc(r.url)+'">'+title+'</a>':title)+'</li>';
+  const heading=esc([r.author,r.work].filter(Boolean).join(' — '));
+  const selected=excerpts.filter(e=>e.url===r.url&&e.work===(r.work||canonical.work));
+  const blocks=selected.map(e=>'<figure style="margin:.65em 0"><blockquote class="quote v3-excerpt" style="white-space:pre-wrap;overflow-wrap:anywhere;margin:.25em 0">'+esc(e.text)+'</blockquote><figcaption class="source">Αυτούσιο χωρίο · '+esc(e.locator)+'</figcaption></figure>').join('');
+  const link=v3SafeSource(r.url)?'<a target="_blank" rel="noopener noreferrer" href="'+esc(r.url)+'">'+title+'</a>':title;
+  return '<section class="v3-reading-card" style="border:1px solid #8d7858;border-radius:8px;padding:.65em .8em;margin:.5em 0"><p class="source" style="margin:0 0 .35em"><strong>'+label+heading+'</strong></p>'+ (blocks||'<p class="source">Το συγκεκριμένο χωρίο δεν έχει ενσωματωθεί αυτούσιο. Μελέτησέ το από την παραπομπή.</p>')+'<p class="source">Σχολικό ανθολόγιο: '+link+'</p></section>';
  }).join('');
- const body=q.category==='theory'?'<blockquote class="quote">«'+esc(q.text)+'»</blockquote>':'<p class="quote">'+esc(q.text)+'</p>';
- return body+'<p class="source">Πηγή: '+esc(q.source)+'</p><ul class="source">'+links+'</ul>';
+ return '<div class="v3-reading" aria-label="Κείμενα προς μελέτη"><p class="source"><strong>Κείμενα προς μελέτη</strong></p>'+cards+'</div>';
 };
 const v3OldMenu=menu;
 menu=function(){
