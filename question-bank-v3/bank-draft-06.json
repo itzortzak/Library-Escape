@@ -57,7 +57,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "τον πλια αντρειωμένο από τους δυο δεν ξεύρουσι να πούσι",
+          "locator": "στ. 20",
+          "work": "Ερωτόκριτος – Μονομαχία Κρητικού και Καραμανίτη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexB6_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-erotokritos-duel-03",
@@ -113,7 +123,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Σα δυο λιοντάρια, όντε βρεθού με πείναν εις τα δάση",
+          "locator": "στ. 13",
+          "work": "Ερωτόκριτος – Μονομαχία Κρητικού και Καραμανίτη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexB6_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-erotokritos-duel-05",
@@ -141,7 +161,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Μα τούτος έχει απομονή και πολεμά με γνώση",
+          "locator": "στ. 41",
+          "work": "Ερωτόκριτος – Μονομαχία Κρητικού και Καραμανίτη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexB6_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-erotokritos-duel-06",
@@ -281,7 +311,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Μα τούτος έχει απομονή και πολεμά με γνώση",
+          "locator": "στ. 41",
+          "work": "Ερωτόκριτος – Μονομαχία Κρητικού και Καραμανίτη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexB6_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-alexander-dark-01",
@@ -337,7 +377,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "είδαν το χώμα και ήτον όλον χρυσάφι.",
+          "locator": "έξοδος από τη σκοτεινή χώρα",
+          "work": "Φυλλάδα του Μεγαλέξανδρου – Περί των τόπων του σκότους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC1_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-alexander-dark-03",
@@ -449,7 +499,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "ένα χάος βαθύ και πλατύ",
+          "locator": "περιγραφή του κάμπου",
+          "work": "Φυλλάδα του Μεγαλέξανδρου – Περί των τόπων του σκότους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC1_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-alexander-dark-07",
@@ -533,7 +593,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "να τους πάρομεν εις την Μακεδονίαν δια θαύμα.",
+          "locator": "λόγος του Αλεξάνδρου για τους αλογανθρώπους",
+          "work": "Φυλλάδα του Μεγαλέξανδρου – Περί των τόπων του σκότους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC1_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-alexander-dark-10",
@@ -561,7 +631,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "δύο πουλία ανθρωποπρόσωπα",
+          "locator": "συνάντηση με τα ανθρωποπρόσωπα πουλιά",
+          "work": "Φυλλάδα του Μεγαλέξανδρου – Περί των τόπων του σκότους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC1_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-solomos-free-01",
@@ -589,7 +669,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Έρμο τουφέκι σκοτεινό, τι σ' έχω γω στο χέρι;",
+          "locator": "Β΄ Σχεδίασμα, απόσπ. 1",
+          "work": "Ελεύθεροι Πολιορκημένοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-solomos-free-02",
@@ -673,7 +763,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Έρμο τουφέκι σκοτεινό, τι σ' έχω γω στο χέρι;",
+          "locator": "Β΄ Σχεδίασμα, απόσπ. 1",
+          "work": "Ελεύθεροι Πολιορκημένοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-solomos-free-05",
@@ -729,7 +829,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Λαλεί πουλί, παίρνει σπυρί, κι η μάνα το ζηλεύει.",
+          "locator": "Β΄ Σχεδίασμα, απόσπ. 1",
+          "work": "Ελεύθεροι Πολιορκημένοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-solomos-free-07",
@@ -785,7 +895,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Γυναικός, γέροντος, παιδιού, μη κόψουν την αντρεία",
+          "locator": "Β΄ Σχεδίασμα, απόσπ. 3",
+          "work": "Ελεύθεροι Πολιορκημένοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-solomos-free-09",
@@ -869,7 +989,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Εσείς δεν έχετε άλλη δουλειά παρά να ψωμοζητάτε.",
+          "locator": "κεφ. 4, §23",
+          "work": "Η γυναίκα της Ζάκυθος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-solomos-woman-03",
@@ -953,7 +1083,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Μάτια μου, ψυχή μου, να γένεις καλή",
+          "locator": "κεφ. 4, §3",
+          "work": "Η γυναίκα της Ζάκυθος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-solomos-woman-06",
@@ -981,7 +1121,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "η γη έτρεμε αποκάτου από τα πόδια μας.",
+          "locator": "κεφ. 3, §10",
+          "work": "Η γυναίκα της Ζάκυθος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-solomos-woman-07",
@@ -1093,7 +1243,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Εσείς δεν έχετε άλλη δουλειά παρά να ψωμοζητάτε.",
+          "locator": "κεφ. 4, §23",
+          "work": "Η γυναίκα της Ζάκυθος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-mavilis-dusk-01",
@@ -1121,7 +1281,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "ρόδινο σούρουπο, ώρα μυροφόρα,",
+          "locator": "στ. 4",
+          "work": "Μούχρωμα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-mavilis-dusk-02",
@@ -1149,7 +1319,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "και δάκρυα· πλάνα δώρα ζηλεμένα",
+          "locator": "στ. 12",
+          "work": "Μούχρωμα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-mavilis-dusk-03",
@@ -1177,7 +1357,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "της ζήσης, που αχνοσβιέται και τελειώνει\nσαν το θαμπό γιουλί που ολοένα λιώνει.",
+          "locator": "στ. 13–14",
+          "work": "Μούχρωμα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-mavilis-dusk-04",
@@ -1205,7 +1395,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "ρόδινο σούρουπο, ώρα μυροφόρα,",
+          "locator": "στ. 4",
+          "work": "Μούχρωμα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-mavilis-dusk-05",
@@ -1233,7 +1433,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "και δάκρυα· πλάνα δώρα ζηλεμένα",
+          "locator": "στ. 12",
+          "work": "Μούχρωμα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-mavilis-dusk-06",
@@ -1261,7 +1471,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "της ζήσης, που αχνοσβιέται και τελειώνει\nσαν το θαμπό γιουλί που ολοένα λιώνει.",
+          "locator": "στ. 13–14",
+          "work": "Μούχρωμα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-mavilis-dusk-07",
@@ -1401,7 +1621,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "σαν ανθισμένη αγράμπελη που πέφτει από κοτρόνι·",
+          "locator": "αρχική προσωπογραφία",
+          "work": "Φωτεινός",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD7.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-valaoritis-foteinos-05",
@@ -1429,7 +1659,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Ξένος ζυγός δεν έγειρε του Φωτεινού την πλάτη.",
+          "locator": "αρχική προσωπογραφία",
+          "work": "Φωτεινός",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD7.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-valaoritis-foteinos-06",
@@ -1513,7 +1753,17 @@
       "note": "Παραπομπή σε χωρίο του ανθολογίου, όχι αυτούσια αναπαραγωγή. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Κανένα γλυκοχάραμα· νύχτα, σκοτάδι, πίσσα.",
+          "locator": "κατακλείδα",
+          "work": "Φωτεινός",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD7.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ηλεκτρονικό σχολικό ανθολόγιο, 29 Νοεμβρίου 2026."
+        }
+      ]
     },
     {
       "id": "v3-valaoritis-foteinos-09",
