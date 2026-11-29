@@ -666,6 +666,139 @@
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
       "note": "Οι αρχικοί και καταληκτικοί δείκτες οριοθετούν το απόσπασμα. Η διάκριση από την ευρύτερη υπόθεση απαιτεί συνεξέταση της σχολικής εισαγωγής."
+    },
+    {
+      "question": "v3-kolokotr-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ρητή ονομασία του Θοδωράκη εισάγει τον ευθύ λόγο."
+    },
+    {
+      "question": "v3-kolokotr-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αρχική λάμψη και η προτροπή διασποράς οριοθετούν τη μεταβολή. Το δυσοίωνο όνειρο διαβάζεται ανάμεσά τους."
+    },
+    {
+      "question": "v3-kolokotr-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η προτροπή τεκμηριώνει την πρωτοβουλία· η κατανομή των προορισμών αναδεικνύεται στους ακόλουθους στίχους."
+    },
+    {
+      "question": "v3-kolokotr-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δύο τοπωνυμικές ενδείξεις διακρίνουν τον ενδιάμεσο και τον τελικό προορισμό. Ο πλήρης τελευταίος στίχος δηλώνει τη θαλάσσια μετάβαση."
+    },
+    {
+      "question": "v3-kolokotr-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η προσφορά και η επίκληση ευλογίας των όπλων συνδέουν θρησκευτική πρακτική και πολεμική ταυτότητα."
+    },
+    {
+      "question": "v3-kolokotr-09",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δύο δείκτες επιτρέπουν σύγκριση φωτεινότητας και θολότητας· η λάμψη των σπαθιών δηλώνεται στον δεύτερο στίχο."
+    },
+    {
+      "question": "v3-kontog-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η μεταφορική ταύτιση των προσώπων με τα μπαϊράκια είναι σαφής στην κατακλείδα."
+    },
+    {
+      "question": "v3-kontog-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η παράκληση για στήριξη του κεφαλιού και ο δηλωμένος σκοπός της τεκμηριώνουν την προετοιμασία του μοιρολογιού."
+    },
+    {
+      "question": "v3-kontog-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η εικόνα των χρυσών κλινοσκεπασμάτων και ο χαρακτηρισμός της είδησης συγκροτούν την αντίθεση."
+    },
+    {
+      "question": "v3-kontog-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Το ερώτημα δηλώνει αδυναμία ιεράρχησης του πόνου· η διαφορετική μοίρα των δύο προσώπων ελέγχεται στην αναγγελία και στην εισαγωγή."
+    },
+    {
+      "question": "v3-kontog-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η συγγενική ονομασία και ο προσωπικός ευθύς λόγος επιτρέπουν διάκριση κοινωνικής ταυτότητας και έκφρασης του βιώματος."
+    },
+    {
+      "question": "v3-digenis-death-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η εισαγωγή της ομιλίας και η προσφώνηση του Βασιλείου τεκμηριώνουν τον αυτοθρήνο."
+    },
+    {
+      "question": "v3-digenis-death-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο τριτοπρόσωπος θρήνος και η αυτοπροσφώνηση αντιστοιχούν στα δύο χωριστά τμήματα του ανθολογίου."
+    },
+    {
+      "question": "v3-digenis-death-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Τα ρήματα δηλώνουν την τωρινή αδυναμία και την προηγούμενη δύναμη· η χρονική αντίθεση είναι σαφής."
+    },
+    {
+      "question": "v3-digenis-death-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Τα δάκρυα και η αναγγελία του τέλους στηρίζουν την ερμηνεία· οι ρητορικές ερωτήσεις εξειδικεύουν την απώλεια της δύναμης."
+    },
+    {
+      "question": "v3-digenis-death-09",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Το δεύτερο παράθεμα ανήκει στο συμπληρωματικό δημοτικό τραγούδι της άσκησης 1 και όχι στο έπος. Η προσεκτική ανάγνωση των δύο κειμένων είναι αναγκαία."
+    },
+    {
+      "question": "v3-anak-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η έναρξη του θρήνου και η αποστροφή προς τον ήλιο οριοθετούν τις δύο ενότητες."
+    },
+    {
+      "question": "v3-anak-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η απώλεια της ιερής πόλης συνδέεται ρητά με την προσβολή των εκκλησιών."
+    },
+    {
+      "question": "v3-anak-09",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η προσφώνηση του πλοίου και του ήλιου στηρίζει την προσωποποίηση· ο διάλογος και ο δεκαπεντασύλλαβος ελέγχονται στο πλήρες κείμενο."
     }
   ]
 }
