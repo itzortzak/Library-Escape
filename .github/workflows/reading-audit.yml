@@ -44,6 +44,18 @@ jobs:
         env:
           MAX_SOURCES: ${{ inputs.max_sources }}
         run: python3 scripts/audit-literary-excerpts.py --check-source --max-sources "$MAX_SOURCES" --output reading-audit.json
+      - name: Bounded source comparison on review branch
+        if: github.event_name == 'pull_request'
+        run: |
+          python3 scripts/audit-literary-excerpts.py --check-source --max-sources 12 --timeout 5 --output reading-audit.json
+          python3 - <<'PY'
+          import json
+          r=json.load(open('reading-audit.json'))
+          print("Preliminary source status:",r["status_counts"])
+          for x in r["checks"]:
+              if x["status"] in ("not_found","unavailable"):
+                  print(x["question"], x["status"], x["source"])
+          PY
       - uses: actions/upload-artifact@v4
         with:
           name: reading-audit
