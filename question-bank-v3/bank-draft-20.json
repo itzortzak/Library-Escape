@@ -30,7 +30,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "προσθέτει και τη θυσία της θυγατέρας του·",
+          "locator": "πρώτη παράγραφος",
+          "work": "Τα μυστήρια της Κεφαλονιάς – Η προίκα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD5_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026, γραμμές 7.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-dowry-advanced-02",
@@ -59,7 +70,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Θυσιάζουμε το βέβαιο εις το αβέβαιο· το κύριον εις το εξαρτούμενο.",
+          "locator": "παράγραφος για τις διαδοχικές αντιθέσεις",
+          "work": "Τα μυστήρια της Κεφαλονιάς – Η προίκα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD5_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026, γραμμές 18.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-dowry-advanced-03",
@@ -88,7 +110,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "ένας κύκλος φαύλος προλήψεων κάνει το σύστημα των οικογενειών μας.",
+          "locator": "παράγραφος για την οικογενειακή τυραννία",
+          "work": "Τα μυστήρια της Κεφαλονιάς – Η προίκα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD5_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026, γραμμές 19.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-dowry-advanced-04",
@@ -175,7 +208,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Εφοβήθηκα κάποτε μη δειλιάσουν και τες επαρατήρησα αδιάκοπα,",
+          "locator": "Β΄ Σχεδίασμα, απόσπ. 7",
+          "work": "Ελεύθεροι Πολιορκημένοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026, γραμμές 153.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-free-advanced-03",
@@ -233,7 +277,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Εμείς λοιπόν μπορούμε να μάθουμε απ' αυτές και να τες λατρεύουμε έως την ύστερην ώρα.",
+          "locator": "Β΄ Σχεδίασμα, απόσπ. 7, κατακλείδα",
+          "work": "Ελεύθεροι Πολιορκημένοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_1.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με την ηλεκτρονική σχολική σελίδα, 29 Νοεμβρίου 2026, γραμμές 167.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-polylas-advanced-01",
