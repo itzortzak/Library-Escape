@@ -110,7 +110,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "βρέθηκε η μάνα μοναχή σαν καλαμιά στον κάμπο.",
+          "locator": "στ. 24",
+          "work": "Του νεκρού αδελφού",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_1.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-dead-brother-05",
@@ -299,7 +308,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Τ' αηδόνια της Ανατολής και τα πουλιά της Δύσης",
+          "locator": "στ. 1",
+          "work": "Το κρούσος της Αντριανούπολης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA4_1.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-adrianople-02",
@@ -542,7 +560,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Του πλούτου αχορταγιά, τση δόξας πείνα,\nτου χρυσαφιού ακριβιά καταραμένη,",
+          "locator": "αρχή χορικού",
+          "work": "Ερωφίλη – Πράξη Γ΄, σκηνή Ε΄",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexB5_2.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-erofili-03",
@@ -569,7 +596,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Τη λύπηση μισάτε, και κρατείτε\nμακρά τη δικιοσύνη ξορισμένη,",
+          "locator": "στ. 17–18 του χορικού (όπως αριθμούνται στο ανθολόγιο)",
+          "work": "Ερωφίλη – Πράξη Γ΄, σκηνή Ε΄",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexB5_2.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-erofili-04",
@@ -650,7 +686,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Τη λύπηση μισάτε, και κρατείτε\nμακρά τη δικιοσύνη ξορισμένη,",
+          "locator": "στ. 17–18 του χορικού (όπως αριθμούνται στο ανθολόγιο)",
+          "work": "Ερωφίλη – Πράξη Γ΄, σκηνή Ε΄",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexB5_2.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-erofili-07",
@@ -677,7 +722,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "με τς αδερφούς τ' αδέρφια πολεμούσι,",
+          "locator": "καταληκτική τερτσίνα (πρώτος στίχος)",
+          "work": "Ερωφίλη – Πράξη Γ΄, σκηνή Ε΄",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexB5_2.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-erofili-08",
@@ -785,7 +839,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Δεν είν' καιρός να σου μιλώ εδώ στο μονοπάτι,\nμ' α θέλεις να μ' αφουκραστείς, ακλούθα και πορπάτει.",
+          "locator": "δεύτερη ομιλία Σιμπάν",
+          "work": "Η θυσία του Αβραάμ",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB6_1.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-abraham-04",
@@ -812,7 +875,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "σαν αέρα και δροσά τριγύρου στην καρδιά μου.",
+          "locator": "πρώτη ομιλία Σάρρας",
+          "work": "Η θυσία του Αβραάμ",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB6_1.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-abraham-05",
@@ -974,7 +1046,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Σαν πεταλούδα στη φωτιά, σ' εσένα γύρες φέρω",
+          "locator": "α΄ στίχος",
+          "work": "Σαν πεταλούδα στη φωτιά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC5_1.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-vilaras-love-02",
@@ -1001,7 +1082,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Σαν πεταλούδα στη φωτιά, σ' εσένα γύρες φέρω",
+          "locator": "α΄ στίχος",
+          "work": "Σαν πεταλούδα στη φωτιά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC5_1.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-vilaras-love-03",
@@ -1028,7 +1118,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Σαν πεταλούδα στη φωτιά, σ' εσένα γύρες φέρω",
+          "locator": "α΄ στίχος",
+          "work": "Σαν πεταλούδα στη φωτιά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC5_1.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-vilaras-love-04",
@@ -1109,7 +1208,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Στα δυο σου μάτια τα γλυκά ο έρωτας φωλιάζει",
+          "locator": "προτελευταίο δίστιχο, πρώτος στίχος",
+          "work": "Σαν πεταλούδα στη φωτιά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC5_1.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-vilaras-love-07",
@@ -1190,7 +1298,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Βογκομαχούσεν αστενής\nκατάκοιτος στην κλίνη,",
+          "locator": "αρχή ποιήματος",
+          "work": "Γιατρική παρηγορία",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC5_1.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-vilaras-doctor-02",
@@ -1325,7 +1442,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Βογκομαχούσεν αστενής\nκατάκοιτος στην κλίνη,",
+          "locator": "αρχή ποιήματος",
+          "work": "Γιατρική παρηγορία",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC5_1.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-vilaras-doctor-07",
@@ -1487,7 +1613,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "στης λησμονιάς την κρουσταλλένια βρύση·\nμα βούρκος το νεράκι θα μαυρίσει,\nα στάξει γι' αυτές δάκρυ όθε αγαπάνε.",
+          "locator": "β΄ τετράστιχο",
+          "work": "Λήθη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_1.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-lethe-04",
@@ -1541,7 +1676,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "τους ζωντανούς τα μάτια σου ας θρηνήσουν:",
+          "locator": "προτελευταίος στίχος",
+          "work": "Λήθη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_1.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-lethe-06",
@@ -1568,7 +1712,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "στης λησμονιάς την κρουσταλλένια βρύση·\nμα βούρκος το νεράκι θα μαυρίσει,\nα στάξει γι' αυτές δάκρυ όθε αγαπάνε.",
+          "locator": "β΄ τετράστιχο",
+          "work": "Λήθη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_1.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-lethe-07",
@@ -1703,7 +1856,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Και συ τα δέχεσαι με απελπισία\nαυτά τα πράγματα που δεν τα θέλεις.\nΆλλα ζητεί η ψυχή σου, γι' άλλα κλαίει·",
+          "locator": "χωρίο αποδοχής των προσφορών",
+          "work": "Η σατραπεία",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexG3_3.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-satrapy-04",
@@ -1730,7 +1892,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Και συ τα δέχεσαι με απελπισία\nαυτά τα πράγματα που δεν τα θέλεις.\nΆλλα ζητεί η ψυχή σου, γι' άλλα κλαίει·",
+          "locator": "χωρίο αποδοχής των προσφορών",
+          "work": "Η σατραπεία",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexG3_3.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-satrapy-05",
@@ -1784,7 +1955,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Και συ τα δέχεσαι με απελπισία\nαυτά τα πράγματα που δεν τα θέλεις.\nΆλλα ζητεί η ψυχή σου, γι' άλλα κλαίει·",
+          "locator": "χωρίο αποδοχής των προσφορών",
+          "work": "Η σατραπεία",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexG3_3.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-satrapy-07",
@@ -1811,7 +1991,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Και συ τα δέχεσαι με απελπισία\nαυτά τα πράγματα που δεν τα θέλεις.\nΆλλα ζητεί η ψυχή σου, γι' άλλα κλαίει·",
+          "locator": "χωρίο αποδοχής των προσφορών",
+          "work": "Η σατραπεία",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexG3_3.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-satrapy-08",
@@ -1946,7 +2135,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Σαν έτοιμος από καιρό, σα θαρραλέος,",
+          "locator": "επαναλαμβανόμενος στίχος",
+          "work": "Απολείπειν ο Θεός Αντώνιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_4.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-antony-04",
@@ -1973,7 +2171,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Σαν έτοιμος από καιρό, σα θαρραλέος,",
+          "locator": "επαναλαμβανόμενος στίχος",
+          "work": "Απολείπειν ο Θεός Αντώνιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_4.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-antony-05",
@@ -2000,7 +2207,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Σαν έξαφνα, ώρα μεσάνυχτ', ακουσθεί",
+          "locator": "α΄ στίχος",
+          "work": "Απολείπειν ο Θεός Αντώνιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_4.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-antony-06",
@@ -2027,7 +2243,16 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "κι άκουσε με συγκίνησιν, αλλ' όχι\nμε των δειλών τα παρακάλια και παράπονα,",
+          "locator": "τελευταία ενότητα",
+          "work": "Απολείπειν ο Θεός Αντώνιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_4.html",
+          "rights": "Σύντομο αυτούσιο χωρίο από παλαιό έργο ή δημοτικό τραγούδι· σχολική μεταγραφή."
+        }
+      ]
     },
     {
       "id": "v3-antony-07",
