@@ -50,7 +50,23 @@
       "note": "Πρώτη συγκριτική φιλολογική επιμέλεια με άμεσο επανέλεγχο των σχολικών πηγών· εκκρεμεί ανεξάρτητη αξιολόγηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "Τ' αηδόνια της Ανατολής και τα πουλιά της Δύσης\nκλαίγουν αργά, κλαίγουν ταχιά, κλαίγουν το μεσημέρι,",
+          "locator": "στ. 1–2",
+          "work": "Το κρούσος της Αντριανούπολης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA4_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        },
+        {
+          "text": "σ' τω Μπαρμπαρέσσω τις αυλές, ήλιε, μην ανατείλεις,",
+          "locator": "στ. 3",
+          "work": "Οι σκλάβοι των Μπαρμπαρέσων",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexA4_3.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-compare-04-01-2",
@@ -98,7 +114,23 @@
       "note": "Πρώτη συγκριτική φιλολογική επιμέλεια με άμεσο επανέλεγχο των σχολικών πηγών· εκκρεμεί ανεξάρτητη αξιολόγηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "κλαίγουν αργά, κλαίγουν ταχιά, κλαίγουν το μεσημέρι,",
+          "locator": "στ. 2",
+          "work": "Το κρούσος της Αντριανούπολης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA4_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        },
+        {
+          "text": "κι αν ανατείλεις, ήλιε μου, να γοργοβασιλέψεις,",
+          "locator": "στ. 4",
+          "work": "Οι σκλάβοι των Μπαρμπαρέσων",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexA4_3.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-compare-04-02-1",
@@ -338,7 +370,23 @@
       "note": "Πρώτη συγκριτική φιλολογική επιμέλεια με άμεσο επανέλεγχο των σχολικών πηγών· εκκρεμεί ανεξάρτητη αξιολόγηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "Ποτέ δεν σε ελησμόνησα,\nποτέ· - Και η τύχη μ' έρριψε",
+          "locator": "στροφή γ΄",
+          "work": "Ο φιλόπατρις",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD1_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        },
+        {
+          "text": "Θέλω τ' αψήλου ν' ανεβώ· ν' αράξω θέλω, αϊτέ μου,",
+          "locator": "χωρίο επιθυμίας επιστροφής",
+          "work": "Στο Σταυραΐτό",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG4.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-compare-04-03-2",
@@ -386,7 +434,23 @@
       "note": "Πρώτη συγκριτική φιλολογική επιμέλεια με άμεσο επανέλεγχο των σχολικών πηγών· εκκρεμεί ανεξάρτητη αξιολόγηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "είναι γλυκύς ο θάνατος\nμόνον όταν κοιμώμεθα\nεις την πατρίδα.",
+          "locator": "στροφή κγ΄",
+          "work": "Ο φιλόπατρις",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD1_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        },
+        {
+          "text": "πάρε με απάνου στα βουνά, τι θα με φάει ο κάμπος!",
+          "locator": "τελευταίος στίχος",
+          "work": "Στο Σταυραΐτό",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG4.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-compare-04-04-1",
@@ -626,7 +690,23 @@
       "note": "Πρώτη συγκριτική φιλολογική επιμέλεια με άμεσο επανέλεγχο των σχολικών πηγών· εκκρεμεί ανεξάρτητη αξιολόγηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "σ' τω Μπαρμπαρέσσω τις αυλές, ήλιε, μην ανατείλεις,",
+          "locator": "στ. 3",
+          "work": "Οι σκλάβοι των Μπαρμπαρέσων",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexA4_3.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        },
+        {
+          "text": "πάρε με απάνου στα βουνά, τι θα με φάει ο κάμπος!",
+          "locator": "τελευταίος στίχος",
+          "work": "Στο Σταυραΐτό",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG4.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-compare-04-06-2",
@@ -722,7 +802,23 @@
       "note": "Πρώτη συγκριτική φιλολογική επιμέλεια με άμεσο επανέλεγχο των σχολικών πηγών· εκκρεμεί ανεξάρτητη αξιολόγηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "Οι Αλεξανδρινοί ένιωθαν βέβαια\nπου ήσαν λόγια αυτά και θεατρικά.",
+          "locator": "χωρίο επίγνωσης του πλήθους",
+          "work": "Αλεξανδρινοί βασιλείς",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_5.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        },
+        {
+          "text": "Θά 'ταν βαθύς στες σκέψεις, διεδίδετο,",
+          "locator": "χωρίο της εντύπωσης",
+          "work": "Ηγεμών εκ Δυτικής Λιβύης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_6.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-compare-04-07-2",
@@ -770,7 +866,23 @@
       "note": "Πρώτη συγκριτική φιλολογική επιμέλεια με άμεσο επανέλεγχο των σχολικών πηγών· εκκρεμεί ανεξάρτητη αξιολόγηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "ντυμένος σε μετάξι τριανταφυλλί,",
+          "locator": "περιγραφή Καισαρίωνα",
+          "work": "Αλεξανδρινοί βασιλείς",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_5.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        },
+        {
+          "text": "Ως τ' όνομά του κι η περιβολή, κοσμίως ελληνική.",
+          "locator": "αρχική περιγραφή",
+          "work": "Ηγεμών εκ Δυτικής Λιβύης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_6.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-compare-04-08-1",
@@ -818,7 +930,23 @@
       "note": "Πρώτη συγκριτική φιλολογική επιμέλεια με άμεσο επανέλεγχο των σχολικών πηγών· εκκρεμεί ανεξάρτητη αξιολόγηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "Και συ τα δέχεσαι με απελπισία\nαυτά τα πράγματα που δεν τα θέλεις.",
+          "locator": "χωρίο αποδοχής",
+          "work": "Η σατραπεία",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexG3_3.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        },
+        {
+          "text": "χαλάσει την καλούτσικην εντύπωσι",
+          "locator": "χωρίο φόβου αποκάλυψης",
+          "work": "Ηγεμών εκ Δυτικής Λιβύης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_6.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-compare-04-08-2",
@@ -914,7 +1042,23 @@
       "note": "Πρώτη συγκριτική φιλολογική επιμέλεια με άμεσο επανέλεγχο των σχολικών πηγών· εκκρεμεί ανεξάρτητη αξιολόγηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "Και συ τα δέχεσαι με απελπισία\nαυτά τα πράγματα που δεν τα θέλεις.",
+          "locator": "χωρίο αποδοχής",
+          "work": "Η σατραπεία",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexG3_3.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        },
+        {
+          "text": "Σαν έτοιμος από καιρό, σα θαρραλέος,",
+          "locator": "επαναλαμβανόμενος στίχος",
+          "work": "Απολείπειν ο Θεός Αντώνιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_4.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-compare-04-09-2",
@@ -962,7 +1106,23 @@
       "note": "Πρώτη συγκριτική φιλολογική επιμέλεια με άμεσο επανέλεγχο των σχολικών πηγών· εκκρεμεί ανεξάρτητη αξιολόγηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "αυτά πού θα τα βρεις στη σατραπεία·",
+          "locator": "καταληκτικό ερώτημα",
+          "work": "Η σατραπεία",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexG3_3.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        },
+        {
+          "text": "κι αποχαιρέτα την, την Αλεξάνδρεια που χάνεις.",
+          "locator": "τελευταίος στίχος",
+          "work": "Απολείπειν ο Θεός Αντώνιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_4.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     },
     {
       "id": "v3-compare-04-10-1",
@@ -1058,7 +1218,23 @@
       "note": "Πρώτη συγκριτική φιλολογική επιμέλεια με άμεσο επανέλεγχο των σχολικών πηγών· εκκρεμεί ανεξάρτητη αξιολόγηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "μάταιες ελπίδες τέτοιες μην καταδεχθείς.",
+          "locator": "άρνηση της αυταπάτης",
+          "work": "Απολείπειν ο Θεός Αντώνιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_4.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        },
+        {
+          "text": "μόλο που βέβαια ήξευραν τι άξιζαν αυτά,\nτι κούφια λόγια ήσανε αυτές οι βασιλείες.",
+          "locator": "κατακλείδα",
+          "work": "Αλεξανδρινοί βασιλείς",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_5.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· αυτούσιο από το σχολικό ανθολόγιο."
+        }
+      ]
     }
   ]
 }
