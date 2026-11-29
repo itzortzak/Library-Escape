@@ -482,7 +482,28 @@
       "note": "Συγκριτική ανάγνωση των επίσημων ηλεκτρονικών σχολικών κειμένων, 27/11/2026· εκκρεμεί ανεξάρτητη τελική επιμέλεια.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "Όταν ήθελε ανασταίνομε γουρούνια για πούλημα",
+          "locator": "αρχή της αναλογίας (γραμμή 12)",
+          "work": "Τα μυστήρια της Κεφαλονιάς – Η προίκα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD5_2.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από το σχολικό ανθολόγιο.",
+          "verification": "Αντιπαραβολή με ανακτηθέν σχολικό κείμενο, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση των συμφραζομένων."
+        },
+        {
+          "text": "Όπως βλέπεις εις την λίμνην την εικόνα σου πιστήν,",
+          "locator": "στ. 1 (γραμμή 24)",
+          "work": "Ασμάτιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_4.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από το σχολικό ανθολόγιο.",
+          "verification": "Αντιπαραβολή με ανακτηθέν σχολικό κείμενο, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση των συμφραζομένων.",
+          "verifiedUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_4.html"
+        }
+      ]
     },
     {
       "id": "v3-compare-lithi-asmation-01",
@@ -530,7 +551,28 @@
       "note": "Συγκριτική ανάγνωση των επίσημων ηλεκτρονικών σχολικών κειμένων, 27/11/2026· εκκρεμεί ανεξάρτητη τελική επιμέλεια.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "μην τους κλαις, ο καημός σου όσος και να 'ναι.",
+          "locator": "στ. 4 (γραμμή 28)",
+          "work": "Λήθη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_1.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από το σχολικό ανθολόγιο.",
+          "verification": "Αντιπαραβολή με ανακτηθέν σχολικό κείμενο, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση των συμφραζομένων."
+        },
+        {
+          "text": "Εις τον άνεμον μη λέγε τα δεινά σου· δεν σ' ακούει.",
+          "locator": "στ. 9 (γραμμή 33)",
+          "work": "Ασμάτιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_4.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από το σχολικό ανθολόγιο.",
+          "verification": "Αντιπαραβολή με ανακτηθέν σχολικό κείμενο, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση των συμφραζομένων.",
+          "verifiedUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_4.html"
+        }
+      ]
     },
     {
       "id": "v3-compare-lithi-asmation-02",
@@ -578,7 +620,28 @@
       "note": "Συγκριτική ανάγνωση των επίσημων ηλεκτρονικών σχολικών κειμένων, 27/11/2026· εκκρεμεί ανεξάρτητη τελική επιμέλεια.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "στης λησμονιάς την κρουσταλλένια βρύση·",
+          "locator": "στ. 6 (γραμμή 30)",
+          "work": "Λήθη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_1.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από το σχολικό ανθολόγιο.",
+          "verification": "Αντιπαραβολή με ανακτηθέν σχολικό κείμενο, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση των συμφραζομένων."
+        },
+        {
+          "text": "Όπως βλέπεις εις την λίμνην την εικόνα σου πιστήν,",
+          "locator": "στ. 1 (γραμμή 24)",
+          "work": "Ασμάτιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_4.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από το σχολικό ανθολόγιο.",
+          "verification": "Αντιπαραβολή με ανακτηθέν σχολικό κείμενο, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση των συμφραζομένων.",
+          "verifiedUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_4.html"
+        }
+      ]
     }
   ]
 }
