@@ -18,6 +18,26 @@ const assert=require('node:assert/strict');
   // Validate rendering of every school reference, not just a random session.
   const missingSources=await page.evaluate(()=>V3_DATA.filter(q=>{const div=document.createElement('div');div.innerHTML=passage(q);const links=[...div.querySelectorAll('a[href]')];const refs=q.sourceRefs?.length?q.sourceRefs:[{url:q.sourceUrl}];return links.length!==refs.length||links.some(a=>!v3SafeSource(a.href))}).map(q=>q.id));
   assert.deepEqual(missingSources,[]);
+  const reading=await page.evaluate(()=>{
+   let count=0,paired=0,fallback=0,failures=[];
+   for(const q of V3_DATA){
+    const div=document.createElement('div');div.innerHTML=passage(q);
+    const cards=[...div.querySelectorAll('.v3-reading-card')],quotes=[...div.querySelectorAll('.v3-excerpt')];
+    if(q.category==='theory'){if(!div.textContent.includes('Πρωτότυπο διδακτικό παράδειγμα'))failures.push(q.id);continue;}
+    if(cards.length!==q.readingRefs.length)failures.push(q.id);
+    if(q.excerpts?.length){
+     count++;if(q.category==='comparative'&&cards.every(c=>c.querySelector('.v3-excerpt')))paired++;
+     if(quotes.length!==q.excerpts.length||q.excerpts.some(e=>!quotes.some(x=>x.textContent===e.text)))failures.push(q.id);
+     if(quotes.some(x=>x.style.whiteSpace!=='pre-wrap'))failures.push(q.id);
+     const old={...q};delete old.excerpts;delete old.readingRefs;
+     if(passage(old)!==passage(q))failures.push(q.id+' saved-game reading');
+    }else{fallback++;if(quotes.length||!div.textContent.includes('δεν έχει ενσωματωθεί αυτούσιο'))failures.push(q.id);}
+   }
+   return {count,paired,fallback,failures};
+  });
+  assert.deepEqual(reading.failures,[]);
+  assert(reading.count>=65&&reading.paired>=17&&reading.fallback>0,JSON.stringify(reading));
+  console.log('PASS: reading cards, exact excerpt rendering, comparative pairs and saved-game references:',reading);
   assert.equal(await page.evaluate(()=>v3SafeSource('https://dev.old.ebooks.edu.gr/modules/ebook/show.php/DSGL-A111/262/1917,6376/')),true);
   assert.equal(await page.evaluate(()=>v3SafeSource('https://ebooks.edu.gr.example.org/ebooks/')),false);
   await page.selectOption('#count','all');
