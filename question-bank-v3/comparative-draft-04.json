@@ -226,7 +226,27 @@
       "note": "Πρώτη συγκριτική φιλολογική επιμέλεια με άμεσο επανέλεγχο των σχολικών πηγών· εκκρεμεί ανεξάρτητη αξιολόγηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "Εγνώρισα τον άνθρωπον",
+          "locator": "αναγνώριση του Γρηγόρη (γραμμή 17)",
+          "work": "Σκηνές από την έξοδο",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexC6_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με σχολική HTML στις 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένο τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        },
+        {
+          "text": "ενομίζαμε ότι είναι Τούρκοι, και ήτον Έλληνες.",
+          "locator": "χωρίο της παρανόησης (γραμμή 17)",
+          "work": "Η μάχη στο Βαλτέτσι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC6_3.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με σχολική HTML στις 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένο τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-compare-04-02-3",
@@ -322,7 +342,27 @@
       "note": "Πρώτη συγκριτική φιλολογική επιμέλεια με άμεσο επανέλεγχο των σχολικών πηγών· εκκρεμεί ανεξάρτητη αξιολόγηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "σε τα δίδω με την ευχήν μου",
+          "locator": "λόγος του Τζαλαχά (γραμμή 11)",
+          "work": "Σκηνές από την έξοδο",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexC6_2.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με σχολική HTML στις 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένο τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        },
+        {
+          "text": "Εκείνος ο πόλεμος εστάθη η ευτυχία της Πατρίδος.",
+          "locator": "καταληκτική αποτίμηση (γραμμή 19)",
+          "work": "Η μάχη στο Βαλτέτσι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC6_3.html",
+          "rights": "Σύντομο χωρίο παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με σχολική HTML στις 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένο τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-compare-04-03-1",
