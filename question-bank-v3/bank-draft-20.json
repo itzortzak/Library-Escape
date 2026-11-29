@@ -346,7 +346,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "ακαθρέφτιστα εκεί θεωρεί τα η φαντασία,",
+          "locator": "στ. 10",
+          "work": "Ερασιτέχνης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD3.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το σχολικό κείμενο, 29 Νοεμβρίου 2026, γραμμές 36.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-polylas-advanced-03",
@@ -375,7 +386,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "με ουράνιο λάλημα να ειπώ τραγούδια θεία.",
+          "locator": "τελευταίος στίχος",
+          "work": "Ερασιτέχνης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD3.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το σχολικό κείμενο, 29 Νοεμβρίου 2026, γραμμές 39.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-lethe-advanced-01",
@@ -404,7 +426,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Κι αν πιουν θολό νερό ξαναθυμούνται,",
+          "locator": "στ. 9",
+          "work": "Λήθη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_1.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το σχολικό κείμενο, 29 Νοεμβρίου 2026, γραμμές 34.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-lethe-advanced-02",
@@ -433,7 +466,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "θέλουν - μα δε βολεί να λησμονήσουν.",
+          "locator": "στ. 14",
+          "work": "Λήθη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_1.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το σχολικό κείμενο, 29 Νοεμβρίου 2026, γραμμές 40.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-lethe-advanced-03",
@@ -491,7 +535,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "ρόδινο σούρουπο, ώρα μυροφόρα,",
+          "locator": "στ. 4",
+          "work": "Μούχρωμα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_2.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το σχολικό κείμενο, 29 Νοεμβρίου 2026, γραμμές 26.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-dusk-advanced-02",
@@ -549,7 +604,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "κάθε της γνώρα\nαξέχαστη·",
+          "locator": "στ. 8–9, διασκελισμός",
+          "work": "Μούχρωμα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_2.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το σχολικό κείμενο, 29 Νοεμβρίου 2026, γραμμές 31–33.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-asma-advanced-01",
@@ -665,7 +731,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "κάτι μου έχουν πάρει, μέσ' απ' την ψυχή\nκάτι μου έχουν πάρει.",
+          "locator": "α΄ και δ΄ στροφή",
+          "work": "Δε γυρεύω ξένο",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG5.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το σχολικό κείμενο, 29 Νοεμβρίου 2026, γραμμές 27–28, 41–42.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-chatz-loss-advanced-02",
@@ -752,7 +829,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "κι όλοι κοιτάζανε χλωμοί",
+          "locator": "τελευταία στροφή",
+          "work": "Ήρθες",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG5.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το σχολικό κείμενο, 29 Νοεμβρίου 2026, γραμμές 69.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-chatz-arrival-advanced-02",
@@ -868,7 +956,18 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "κι άκουγες βόγκους κι άκουγες και γέλια ευτυχισμένα.",
+          "locator": "στ. 8",
+          "work": "Το θέατρο",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG8.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Άμεση αντιπαραβολή με το σχολικό κείμενο, 29 Νοεμβρίου 2026, γραμμές 14.",
+          "scope": "Επιλεγμένος κειμενικός δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-theatre-advanced-03",
