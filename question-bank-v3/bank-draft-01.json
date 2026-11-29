@@ -164,7 +164,18 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "εγώ να σου τη φέρω",
+          "locator": "όρκος του Κωσταντή, στ. 17 (HTML 52)",
+          "work": "Του νεκρού αδελφού",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_1.html",
+          "rights": "Σύντομο απόσπασμα παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση επίσημης σχολικής HTML στις 29 Νοεμβρίου 2026· η θέση ανάκτησης καταγράφεται στο locator.",
+          "scope": "Επιλεγμένο τεκμήριο· η απάντηση μπορεί να απαιτεί τα πλήρη συμφραζόμενα."
+        }
+      ]
     },
     {
       "id": "v3-dead-brother-06",
@@ -191,7 +202,18 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "replace_work_after_review"
+      "legacyAction": "replace_work_after_review",
+      "excerpts": [
+        {
+          "text": "Κάνει το σύγνεφο άλογο",
+          "locator": "υπερφυσική αναχώρηση, στ. 33 (HTML 74)",
+          "work": "Του νεκρού αδελφού",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA1_1.html",
+          "rights": "Σύντομο απόσπασμα παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση επίσημης σχολικής HTML στις 29 Νοεμβρίου 2026· η θέση ανάκτησης καταγράφεται στο locator.",
+          "scope": "Επιλεγμένο τεκμήριο· η απάντηση μπορεί να απαιτεί τα πλήρη συμφραζόμενα."
+        }
+      ]
     },
     {
       "id": "v3-dead-brother-07",
@@ -875,7 +897,18 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "κι επέψασιν εμέν' ομπρός να φέρω το μαντάτο",
+          "locator": "Σιμπάν, αρχική ατάκα (HTML 34)",
+          "work": "Η θυσία του Αβραάμ",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB6_1.html",
+          "rights": "Σύντομο απόσπασμα παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση επίσημης σχολικής HTML στις 29 Νοεμβρίου 2026· η θέση ανάκτησης καταγράφεται στο locator.",
+          "scope": "Επιλεγμένο τεκμήριο· η απάντηση μπορεί να απαιτεί τα πλήρη συμφραζόμενα."
+        }
+      ]
     },
     {
       "id": "v3-abraham-02",
@@ -902,7 +935,18 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "εγώ βαστώ άλλο καλό κι όλο χαρές γεμάτο·",
+          "locator": "Σιμπάν, αρχική ατάκα (HTML 31)",
+          "work": "Η θυσία του Αβραάμ",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB6_1.html",
+          "rights": "Σύντομο απόσπασμα παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση επίσημης σχολικής HTML στις 29 Νοεμβρίου 2026· η θέση ανάκτησης καταγράφεται στο locator.",
+          "scope": "Επιλεγμένο τεκμήριο· η απάντηση μπορεί να απαιτεί τα πλήρη συμφραζόμενα."
+        }
+      ]
     },
     {
       "id": "v3-abraham-03",
@@ -1073,7 +1117,18 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "δόξα στην εσπλαχνία σου",
+          "locator": "Άντα, δοξολογία (HTML 39)",
+          "work": "Η θυσία του Αβραάμ",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB6_1.html",
+          "rights": "Σύντομο απόσπασμα παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση επίσημης σχολικής HTML στις 29 Νοεμβρίου 2026· η θέση ανάκτησης καταγράφεται στο locator.",
+          "scope": "Επιλεγμένο τεκμήριο· η απάντηση μπορεί να απαιτεί τα πλήρη συμφραζόμενα."
+        }
+      ]
     },
     {
       "id": "v3-abraham-08",
@@ -1100,7 +1155,18 @@
       "note": "Η ένδειξη χωρίου είναι οδηγός ανάγνωσης, όχι αυτούσιο απόσπασμα. Η ερμηνευτική απάντηση είναι η καλύτερα τεκμηριωμένη από τις συγκεκριμένες επιλογές.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "καλά μαντάτα μάς βαστά",
+          "locator": "Ταμάρ, ανακοίνωση (HTML 75)",
+          "work": "Η θυσία του Αβραάμ",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB6_1.html",
+          "rights": "Σύντομο απόσπασμα παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Άμεση ανάγνωση επίσημης σχολικής HTML στις 29 Νοεμβρίου 2026· η θέση ανάκτησης καταγράφεται στο locator.",
+          "scope": "Επιλεγμένο τεκμήριο· η απάντηση μπορεί να απαιτεί τα πλήρη συμφραζόμενα."
+        }
+      ]
     },
     {
       "id": "v3-abraham-09",
