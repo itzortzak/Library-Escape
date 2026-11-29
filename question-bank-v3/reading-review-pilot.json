@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "review_basis": "Εξέταση εκφωνήσεων, ορθών απαντήσεων και επιλεγμένων κειμενικών δεικτών στον κύκλο 29 Νοεμβρίου 2026. Η αντιστοιχία των νέων εγγραφών στο CI εκκρεμεί. Η αποτίμηση αφορά τους συγκεκριμένους δείκτες και δεν αποτελεί ανεξάρτητη έγκριση.",
+  "review_basis": "Εξέταση εκφωνήσεων, ορθών απαντήσεων και επιλεγμένων κειμενικών δεικτών στην επίσημη σχολική HTML στις 29 Νοεμβρίου 2026. Η αποτίμηση αφορά τη συνάφεια των συγκεκριμένων δεικτών· δεν αποτελεί ανεξάρτητη έγκριση ή έλεγχο δικαιωμάτων της σχολικής έκδοσης.",
   "reviews": [
     {
       "question": "v3-adrianople-02",
@@ -120,6 +120,300 @@
       "context_review": "selected_indicators",
       "rights_review": "public_domain_original_edition_pending",
       "note": "Οι τρεις δείκτες καλύπτουν σύνθετα επίθετα, αριθμητική υπερβολή και κοσμική αναστάτωση."
+    },
+    {
+      "question": "v3-erofili-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο καταληκτικός στίχος στηρίζει τη θεματική συσχέτιση, όχι το γεγονός της αδελφοκτονίας του Φιλόγονου, το οποίο επιβεβαιώνεται στο εισαγωγικό σημείωμα της σχολικής έκδοσης."
+    },
+    {
+      "question": "v3-erofili-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ευχή της εξαφάνισης των παθών τεκμηριώνει την ηθική αποδοκιμασία."
+    },
+    {
+      "question": "v3-erofili-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι τρεις καταλήξεις σε -μένη/-μένοι/-μένη τεκμηριώνουν τη σύνδεση δύο διαδοχικών τριστίχων. Για το σύνολο του χορικού χρειάζεται ολόκληρο το κείμενο."
+    },
+    {
+      "question": "v3-abraham-09",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι προσφωνήσεις και η εναλλαγή των ατακών είναι ενδείξεις διαλόγου. Οι ονομαστικές ενδείξεις και η απουσία χορού ελέγχονται στην τυπογραφική διάταξη και στο εισαγωγικό σημείωμα."
+    },
+    {
+      "question": "v3-lethe-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δύο ποιητικές εικόνες είναι ορατές στα χωρία· η προέλευσή τους από διαφορετικές παραδόσεις επιβεβαιώνεται στις σχολικές υποσημειώσεις."
+    },
+    {
+      "question": "v3-lethe-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι καταλήξεις αποτελούν ενδεικτικό δείγμα. Το συνολικό σχήμα ΑΒΒΑ ΑΒΒΑ ΓΔΓ ΔΕΕ επιβεβαιώθηκε από τους δεκατέσσερις στίχους της σχολικής HTML."
+    },
+    {
+      "question": "v3-satrapy-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Τα επιλεγμένα σημεία δείχνουν τη διαδοχή των εμποδίων, της ενδοτικότητας και του καταληκτικού αδιεξόδου."
+    },
+    {
+      "question": "v3-satrapy-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αναχώρηση για τα Σούσα και η απαρίθμηση της Αγοράς και του Θεάτρου υποστηρίζουν τη χωρική και αξιολογική αντίθεση."
+    },
+    {
+      "question": "v3-satrapy-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι σατραπείες αντιπαραβάλλονται προς την επιθυμητή αναγνώριση του Δήμου και των Σοφιστών. Η εξήγηση δεν ταυτίζει γενικά τη δημόσια αναγνώριση με ηθική υπεροχή."
+    },
+    {
+      "question": "v3-satrapy-09",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Τα καταληκτικά ρητορικά ερωτήματα στηρίζουν την αδυναμία αναπλήρωσης των επιθυμητών αγαθών."
+    },
+    {
+      "question": "v3-antony-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ακολουθία απαγορεύσεων και προστακτικών δείχνει τη σταδιακή μετάβαση από την αποφυγή του θρήνου στην ενεργό αποδοχή."
+    },
+    {
+      "question": "v3-antony-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δείκτες καλύπτουν την απόρριψη της αυταπάτης και τις προστακτικές προσέγγισης, ακρόασης και αποχαιρετισμού."
+    },
+    {
+      "question": "v3-erofili-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η προσφώνηση των παθών αναδεικνύει τον χορικό λόγο, αλλά η ταυτότητα του ομιλητή βεβαιώνεται από την ένδειξη ΧΟΡΟΣ."
+    },
+    {
+      "question": "v3-erofili-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αρχική απαρίθμηση κατονομάζει τα πάθη· η ανάπτυξη της καταγγελίας τεκμηριώνεται στους επόμενους στίχους με τις κοινωνικές συνέπειες."
+    },
+    {
+      "question": "v3-erofili-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η εξορία της δικαιοσύνης και η δράση των παθών τεκμηριώνουν την προσωποποίηση."
+    },
+    {
+      "question": "v3-erofili-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η δικαιοσύνη παρουσιάζεται ως εξόριστο πρόσωπο."
+    },
+    {
+      "question": "v3-erofili-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι τρεις καταληκτικοί στίχοι απαριθμούν συγκρούσεις και διάρρηξη συγγενικών ή φιλικών σχέσεων."
+    },
+    {
+      "question": "v3-abraham-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αναγγελία της είδησης μέσω του Σιμπάν στηρίζεται στην αναφορά του ρόλου του ως αγγελιαφόρου."
+    },
+    {
+      "question": "v3-abraham-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η δήλωση της χαρμόσυνης είδησης από τον Σιμπάν στηρίζει τη διαφορά γνώσης, αλλά η προηγούμενη αγωνία της Άντας χρειάζεται συμφραζόμενα."
+    },
+    {
+      "question": "v3-abraham-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η προτροπή να περπατήσει η Άντα δείχνει την επείγουσα εξέλιξη της δράσης."
+    },
+    {
+      "question": "v3-abraham-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η εικόνα του αέρα και της δροσιάς αποδίδει την προσωρινή ανακούφιση της Σάρρας."
+    },
+    {
+      "question": "v3-abraham-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η διπλή προστακτική και η επιθυμία να παρατηρεί τον δρόμο τεκμηριώνουν την προτεραιότητα της αναζήτησης είδησης."
+    },
+    {
+      "question": "v3-abraham-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αναφορά στο μονοπάτι προσδιορίζει τον τόπο, αλλά η διασταύρωση των πορειών των υπηρετών αναδεικνύεται στον πλήρη διάλογο."
+    },
+    {
+      "question": "v3-abraham-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η δοξολογία μαρτυρεί τη χαρά και ευγνωμοσύνη· η εξέλιξη από την αγωνία χρειάζεται τις προηγούμενες ατάκες."
+    },
+    {
+      "question": "v3-abraham-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ανακοίνωση της Ταμάρ υποστηρίζει τη συναισθηματική συμμετοχή της· η στάση των άλλων υπηρετών εξετάζεται στις δικές τους ατάκες."
+    },
+    {
+      "question": "v3-lethe-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η απαγόρευση του θρήνου είναι σαφής· το αντικείμενο της αντωνυμίας αναγνωρίζεται στον πρώτο στίχο."
+    },
+    {
+      "question": "v3-lethe-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Το χωρίο καλύπτει την αρχική απαγόρευση αλλά η μετατόπιση στους ζωντανούς τεκμηριώνεται στην κατακλείδα."
+    },
+    {
+      "question": "v3-lethe-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η μετάβαση από το κρουσταλλένιο νερό στον βούρκο συνδέει την ανάμνηση με τον θρήνο."
+    },
+    {
+      "question": "v3-lethe-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Το χωρίο παρουσιάζει τον ασφοδελό λειμώνα· ο συνδυασμός με δειλινό και πηγή χρειάζεται τα υπόλοιπα αντίστοιχα σημεία."
+    },
+    {
+      "question": "v3-lethe-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η καταληκτική προτροπή στρέφει τη συμπόνια στους ζωντανούς."
+    },
+    {
+      "question": "v3-lethe-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αντίθεση διαυγούς και θολού νερού αποδίδει τη λήθη και τη διατάραξή της· η συνέπεια για τις ψυχές εξηγείται στο πρώτο τρίστιχο."
+    },
+    {
+      "question": "v3-satrapy-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Το δεύτερο ενικό πρόσωπο φαίνεται στον στίχο· η επιμονή και η λειτουργία του αναδεικνύονται στο σύνολο του ποιήματος."
+    },
+    {
+      "question": "v3-satrapy-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Το χωρίο αντιπαραθέτει την αποδοχή ανεπιθύμητων προσφορών προς τις πραγματικές επιθυμίες."
+    },
+    {
+      "question": "v3-satrapy-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η απελπισία και η αποδοχή συνυπάρχουν ρητά στο χωρίο."
+    },
+    {
+      "question": "v3-satrapy-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ψυχική διάσταση του συμβιβασμού τεκμηριώνεται από τη διάκριση πράξης και επιθυμίας."
+    },
+    {
+      "question": "v3-satrapy-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αντίθεση πράξης και επιθυμίας στηρίζει τη συμβολική ανάγνωση· ο ιστορικός συμβολισμός της σατραπείας απαιτεί συσχέτιση με την προηγούμενη ενότητα."
+    },
+    {
+      "question": "v3-antony-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο επαναλαμβανόμενος στίχος εισάγει το ήθος των προτροπών· η σχέση φωνής και αποδέκτη διαπιστώνεται από τις προστακτικές και το δεύτερο ενικό στο σύνολο."
+    },
+    {
+      "question": "v3-antony-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο ίδιος στίχος εμφανίζεται δύο φορές στο πλήρες κείμενο· μία μεμονωμένη εμφάνιση δεν αποδεικνύει την επανάληψη."
+    },
+    {
+      "question": "v3-antony-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο στίχος δηλώνει την ετοιμότητα και το θάρρος· η σύνδεση με την αξίωση της πόλης βρίσκεται στον επόμενο στίχο."
+    },
+    {
+      "question": "v3-antony-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο αρχικός στίχος τεκμηριώνει τον χρόνο της σκηνής, όχι το παράθυρο, που εμφανίζεται στην καταληκτική ενότητα."
+    },
+    {
+      "question": "v3-antony-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Το χωρίο αντιδιαστέλλει τη συγκίνηση από τα παρακάλια και παράπονα."
+    },
+    {
+      "question": "v3-antony-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο τελευταίος στίχος στηρίζει την αποδοχή της απώλειας· η συμβολική γενίκευση απαιτεί συσχέτιση με την προηγούμενη αναφορά στα σχέδια ζωής."
     }
   ]
 }
