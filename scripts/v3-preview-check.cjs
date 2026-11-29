@@ -36,7 +36,20 @@ const assert=require('node:assert/strict');
    return {count,paired,fallback,failures};
   });
   assert.deepEqual(reading.failures,[]);
-  assert(reading.count===643&&reading.paired===32&&reading.fallback===607,JSON.stringify(reading));
+  // Compute the exact expected coverage from the checked-in question bank.
+  // Keep a regression floor, but allow the ongoing enrichment to increase it.
+  const fs=require('node:fs'),path=require('node:path');
+  const bankDir=path.resolve(__dirname,'../question-bank-v3');
+  const bank=fs.readdirSync(bankDir).filter(f=>/^(bank|comparative|theory)-draft-\d+\.json$/.test(f))
+   .flatMap(f=>JSON.parse(fs.readFileSync(path.join(bankDir,f),'utf8')).questions);
+  const literary=bank.filter(q=>q.category!=='theory');
+  const expected={count:literary.filter(q=>q.excerpts?.length).length,
+   paired:literary.filter(q=>q.category==='comparative'&&q.excerpts?.length&&q.sourceRefs?.length===2&&q.sourceRefs.every((r,i)=>q.excerpts.some(e=>e.url===r.url&&e.work===(r.work||q.work.split(' / ')[i])))).length,
+   fallback:literary.filter(q=>!q.excerpts?.length).length};
+  assert.equal(bank.length,1350);
+  assert.equal(literary.length,1250);
+  assert(expected.count>=655&&expected.paired>=32,JSON.stringify(expected));
+  assert.deepEqual({count:reading.count,paired:reading.paired,fallback:reading.fallback},expected);
   console.log('PASS: reading cards, exact excerpt rendering, comparative pairs and saved-game references:',reading);
   assert.equal(await page.evaluate(()=>v3SafeSource('https://dev.old.ebooks.edu.gr/modules/ebook/show.php/DSGL-A111/262/1917,6376/')),true);
   assert.equal(await page.evaluate(()=>v3SafeSource('https://ebooks.edu.gr.example.org/ebooks/')),false);
