@@ -64,6 +64,10 @@ for p in sorted(bankdir.glob("*-draft-*.json")):
             e = by_id[q["entryId"]] if q.get("entryId") else by_title[q["work"]]
             periods = entry_filters(e)
             authors = [e["author"]]
+        if q.get("category") == "comparative":
+            q["readingRefs"] = [dict(r, work=by_id[r["entryId"]]["work"], author=by_id[r["entryId"]]["author"]) for r in q["sourceRefs"]]
+        else:
+            q["readingRefs"] = [{"url": q["sourceUrl"], "locator": q["sourceLocator"], "work": q["work"], "author": q["author"]}]
         q.update(periods=periods, authors=authors, reviewed=p.name in reviewed_files)
         questions.append(q)
 assert len(questions) == 1350
@@ -125,13 +129,13 @@ data = html.encode("utf-8")
 for name in ["README.txt", "CHANGELOG.md", "VERSION", "VALIDATION.txt"]:
     shutil.copyfile(root / name, out / name)
 (out / "SHA256SUMS").write_text(hashlib.sha256(data).hexdigest()+"  index.html\n", encoding="utf-8")
-(out / "PREVIEW.txt").write_text("Υποψήφια έκδοση. 1350 ερωτήσεις πρώτης επιμέλειας. Απαιτείται ανεξάρτητη αξιολόγηση και δοκιμή με μαθητές. Τα σχολικά χωρία παραπέμπονται με συνδέσμους, δεν αναπαράγονται αυτούσια.\n", encoding="utf-8")
+(out / "PREVIEW.txt").write_text("Υποψήφια έκδοση. 1350 ερωτήσεις πρώτης επιμέλειας. Απαιτείται ανεξάρτητη αξιολόγηση και δοκιμή με μαθητές. Εμφανίζονται επιλεγμένα αυτούσια χωρία όπου έχουν ενσωματωθεί, με παραπομπή στο σχολικό ανθολόγιο. Οι υπόλοιπες ερωτήσεις παρέχουν συγκεκριμένο εντοπισμό και σύνδεσμο.\n", encoding="utf-8")
 with (out / "catalogue.csv").open("w", encoding="utf-8-sig", newline="") as f:
     w = csv.writer(f, delimiter=";")
-    w.writerow(["ID","Έργο","Συγγραφέας","Αίθουσα","Δυσκολία","Πρώτη επιμέλεια","Ερώτηση","Σωστή απάντηση","Αιτιολόγηση","Πηγή","Χωρίο"])
+    w.writerow(["ID","Έργο","Συγγραφέας","Αίθουσα","Δυσκολία","Πρώτη επιμέλεια","Ερώτηση","Σωστή απάντηση","Αιτιολόγηση","Πηγή","Εντοπισμός χωρίου","Αυτούσια χωρία"])
     def cell(v):
         v = str(v if v is not None else "")
         return "'" + v if v.startswith(("=", "+", "-", "@")) else v
     for q in questions:
-        w.writerow([cell(v) for v in [q["id"],q["work"],q["author"],q["room"]+1,q["level"],"Ναι" if q["reviewed"] else "Όχι",q["prompt"],q["correct"],q["why"],q["sourceUrl"],q["sourceLocator"]]])
+        w.writerow([cell(v) for v in [q["id"],q["work"],q["author"],q["room"]+1,q["level"],"Ναι" if q["reviewed"] else "Όχι",q["prompt"],q["correct"],q["why"],q["sourceUrl"],q["sourceLocator"]," | ".join(e["text"] for e in q.get("excerpts", []))]])
 print("Built v3 release candidate with 1350 first-reviewed questions.")
