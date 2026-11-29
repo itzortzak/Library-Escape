@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "review_basis": "Εξέταση εκφωνήσεων, ορθών απαντήσεων και επιλεγμένων κειμενικών δεικτών στον κύκλο 29 Νοεμβρίου 2026. Η αντιστοιχία των νέων εγγραφών στο CI εκκρεμεί. Η αποτίμηση αφορά τους συγκεκριμένους δείκτες και δεν αποτελεί ανεξάρτητη έγκριση.",
+  "reviews": [
+    {
+      "question": "v3-adrianople-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αρχική επανάληψη του θρήνου και η αναφορά στις εορτές τεκμηριώνουν τη μετατόπιση. Για τις συγκεκριμένες αλώσεις χρειάζονται οι τελευταίοι στίχοι."
+    },
+    {
+      "question": "v3-adrianople-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι τρεις αρχικοί στίχοι επιτρέπουν παρατήρηση του μέτρου και της επανάληψης· ο χαρακτηρισμός του εξαστίχου απαιτεί εξέταση του συνόλου."
+    },
+    {
+      "question": "v3-vilaras-love-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι τρεις επιλεγμένοι δείκτες αφορούν τη φωνή, τα μάτια και τα χείλη, δηλαδή ακριβώς τα στοιχεία της εκφώνησης."
+    },
+    {
+      "question": "v3-vilaras-love-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι φυσικές εικόνες που αφορούν τη λαλιά και τα μάγουλα συγκροτούν τον εγκωμιαστικό τόνο."
+    },
+    {
+      "question": "v3-vilaras-love-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δείκτες αποδεικνύουν την απεύθυνση και το εγκώμιο· για την απουσία απάντησης της αγαπημένης χρειάζεται όλο το ποίημα."
+    },
+    {
+      "question": "v3-vilaras-love-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Το αρχικό δίστιχο επιτρέπει παρατήρηση δεκαπεντασύλλαβου και ζευγαρωτής ομοιοκαταληξίας· οι ευρύτερες φυσικές εικόνες εξετάζονται στο πλήρες ποίημα."
+    },
+    {
+      "question": "v3-vilaras-doctor-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι αναφορές στους τρεις συγγενείς τεκμηριώνουν την επαναληπτική δομή· οι καθησυχαστικές αποκρίσεις εξετάζονται στα συμφραζόμενα."
+    },
+    {
+      "question": "v3-vilaras-doctor-09",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η επανάληψη των συγγενικών αναφορών και η καταληκτική ερώτηση της γυναίκας συνδέουν την προετοιμασία με τη σατιρική ανατροπή."
+    },
+    {
+      "question": "v3-romania-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δείκτες αντιστοιχούν στη διαδρομή, την καθυστέρηση, την ανάγνωση και τον θρήνο· η διαδοχή επιβεβαιώνεται στην πλήρη αφήγηση."
+    },
+    {
+      "question": "v3-romania-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αναχώρηση από την Πόλη και η άφιξη στο κάστρο τεκμηριώνουν τους δύο αφηγηματικούς τόπους."
+    },
+    {
+      "question": "v3-romania-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δύο διαδοχικές εικόνες του αιματοβαμμένου φτερού και του γραπτού μηνύματος στηρίζουν την ερμηνεία."
+    },
+    {
+      "question": "v3-digenis-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η άμεση μετάβαση της αναχώρησης στην άφιξη συμπυκνώνεται στον συγκεκριμένο στίχο."
+    },
+    {
+      "question": "v3-digenis-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι τρεις χωρικοί δείκτες στηρίζουν τη διαδοχή· η αναγνώριση και η απελευθέρωση διαβάζονται στους επόμενους στίχους."
+    },
+    {
+      "question": "v3-digenis-10",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η σπορά, η ομιλία του πουλιού και του αλόγου και η υπερβολή της απόστασης στηρίζουν την αντιπαραβολή καθημερινού και υπερφυσικού."
+    },
+    {
+      "question": "v3-widow-son-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι διαδοχικές υποθετικές διατυπώσεις στηρίζουν την ερμηνεία της ετοιμότητας και της κλιμάκωσης."
+    },
+    {
+      "question": "v3-widow-son-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η λέξη ξαγκριγεμένη και η επανάληψη της προσφώνησης δηλώνουν την ταραχή της μητέρας. Η αντίθεση με το γεύμα χρειάζεται το προοίμιο."
+    },
+    {
+      "question": "v3-widow-son-10",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι τρεις δείκτες καλύπτουν σύνθετα επίθετα, αριθμητική υπερβολή και κοσμική αναστάτωση."
+    }
+  ]
+}
