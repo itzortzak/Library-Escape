@@ -455,7 +455,27 @@
       "note": "Συγκριτική ανάγνωση δύο σχολικών κειμένων· εκκρεμεί τελική επιμέλεια.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "κάτι μου έχουν πάρει, μέσ' απ' την ψυχή\nκάτι μου έχουν πάρει.",
+          "locator": "α΄ και δ΄ στροφή (γραμμές 27–28, 41–42)",
+          "work": "Δε γυρεύω ξένο",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG5.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ανακτηθέν σχολικό κείμενο, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένο τεκμήριο· για τα πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        },
+        {
+          "text": "με απλωμένα τα πανιά\nέμενε το πλοίο.",
+          "locator": "α΄ και δ΄ στροφή (γραμμές 52–53, 70–71)",
+          "work": "Ήρθες",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG5.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ανακτηθέν σχολικό κείμενο, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένο τεκμήριο· για τα πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-compare-chatz-symbolism-02",
@@ -503,7 +523,27 @@
       "note": "Συγκριτική ανάγνωση δύο σχολικών κειμένων· εκκρεμεί τελική επιμέλεια.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "κάτι μου έχουν πάρει, μέσ' απ' την ψυχή\nκάτι μου έχουν πάρει.",
+          "locator": "δ΄ στροφή (γραμμές 41–42)",
+          "work": "Δε γυρεύω ξένο",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG5.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ανακτηθέν σχολικό κείμενο, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένο τεκμήριο· για τα πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        },
+        {
+          "text": "με απλωμένα τα πανιά\nέμενε το πλοίο.",
+          "locator": "δ΄ στροφή (γραμμές 70–71)",
+          "work": "Ήρθες",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG5.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με το ανακτηθέν σχολικό κείμενο, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένο τεκμήριο· για τα πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-compare-chatz-porfyras-01",
