@@ -146,7 +146,28 @@
       "note": "Συγκριτική ανάγνωση δύο σχολικών κειμένων· εκκρεμεί τελική επιμέλεια.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "Τα παιδιά μας δεν πρέπει ναν τα μεταχειριζόμασθε ως πράγματα εμπορεύσιμα.",
+          "locator": "απόρριψη της εμπορευματοποίησης (γραμμή 14)",
+          "work": "Τα μυστήρια της Κεφαλονιάς – Η προίκα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD5_2.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από το σχολικό ανθολόγιο.",
+          "verification": "Αντιπαραβολή με ανακτηθέν σχολικό κείμενο, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση των συμφραζομένων."
+        },
+        {
+          "text": "Εις την άμμον μη χαράσσης τ' όνομά σου· θα χαθή.",
+          "locator": "στ. 10 (γραμμή 34)",
+          "work": "Ασμάτιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_4.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα από το σχολικό ανθολόγιο.",
+          "verification": "Αντιπαραβολή με ανακτηθέν σχολικό κείμενο, 29 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση των συμφραζομένων.",
+          "verifiedUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_4.html"
+        }
+      ]
     },
     {
       "id": "v3-compare-gender-voice-02",
