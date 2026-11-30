@@ -379,7 +379,7 @@
       "author": "Ανώνυμος",
       "work": "Πτωχοπροδρομικά – μάθε το τσαγκάρην το παιδίν σου",
       "legacyQuestions": 10,
-      "draftQuestions": 9,
+      "draftQuestions": 10,
       "draftTopics": [
         0,
         1,
@@ -388,6 +388,7 @@
         4,
         5,
         6,
+        7,
         8,
         9
       ],
@@ -551,7 +552,7 @@
       "author": "Γεώργιος Χορτάτσης",
       "work": "Κατζούρμπος",
       "legacyQuestions": 0,
-      "draftQuestions": 9,
+      "draftQuestions": 10,
       "draftTopics": [
         0,
         1,
@@ -560,6 +561,7 @@
         4,
         5,
         6,
+        7,
         8,
         9
       ],
@@ -958,7 +960,7 @@
       "author": "Παναγής Σκουζές",
       "work": "Οι φυλακές",
       "legacyQuestions": 0,
-      "draftQuestions": 9,
+      "draftQuestions": 10,
       "draftTopics": [
         0,
         1,
@@ -967,6 +969,7 @@
         4,
         5,
         6,
+        7,
         8,
         9
       ],
@@ -979,7 +982,7 @@
       "author": "Παναγής Σκουζές",
       "work": "Στη Χαλκίδα πρόσφυγες",
       "legacyQuestions": 0,
-      "draftQuestions": 9,
+      "draftQuestions": 10,
       "draftTopics": [
         0,
         1,
@@ -988,6 +991,7 @@
         4,
         5,
         6,
+        7,
         8,
         9
       ],
@@ -1022,7 +1026,7 @@
       "author": "Θεόδωρος Κολοκοτρώνης",
       "work": "Η μάχη στο Βαλτέτσι",
       "legacyQuestions": 0,
-      "draftQuestions": 12,
+      "draftQuestions": 13,
       "draftTopics": [
         0,
         1,
@@ -1031,6 +1035,7 @@
         4,
         5,
         6,
+        7,
         8,
         9
       ],
@@ -1064,7 +1069,7 @@
       "author": "Ανδρέας Κάλβος",
       "work": "Ο φιλόπατρις",
       "legacyQuestions": 0,
-      "draftQuestions": 12,
+      "draftQuestions": 13,
       "draftTopics": [
         0,
         2,
@@ -1073,6 +1078,7 @@
         5,
         6,
         7,
+        8,
         9
       ],
       "status": "draft-authored",
@@ -1105,7 +1111,7 @@
       "author": "Ανδρέας Κάλβος",
       "work": "Τα ηφαίστεια",
       "legacyQuestions": 0,
-      "draftQuestions": 8,
+      "draftQuestions": 9,
       "draftTopics": [
         0,
         2,
@@ -1114,6 +1120,7 @@
         5,
         6,
         7,
+        8,
         9
       ],
       "status": "draft-authored",
@@ -1398,7 +1405,7 @@
       "author": "Αλέξανδρος Ρίζος Ραγκαβής",
       "work": "Διονύσου πλους",
       "legacyQuestions": 0,
-      "draftQuestions": 9,
+      "draftQuestions": 10,
       "draftTopics": [
         0,
         1,
@@ -1408,6 +1415,7 @@
         5,
         6,
         7,
+        8,
         9
       ],
       "status": "draft-authored",
@@ -1459,7 +1467,7 @@
       "author": "Γρηγόριος Παλαιολόγος",
       "work": "Ο Πολυπαθής",
       "legacyQuestions": 0,
-      "draftQuestions": 12,
+      "draftQuestions": 13,
       "draftTopics": [
         0,
         1,
@@ -1468,6 +1476,7 @@
         4,
         5,
         6,
+        7,
         8,
         9
       ],
@@ -1588,7 +1597,7 @@
       "author": "Άγγελος Βλάχος",
       "work": "Η μπογάτσα",
       "legacyQuestions": 0,
-      "draftQuestions": 8,
+      "draftQuestions": 9,
       "draftTopics": [
         0,
         2,
@@ -1596,6 +1605,7 @@
         4,
         5,
         6,
+        7,
         8,
         9
       ],
