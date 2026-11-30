@@ -34,13 +34,13 @@ jobs:
           import json
           r=json.load(open('reading-audit.json'))
           assert len(r['collections'])==31
-          assert r['total_questions']==1391
-          assert r['literary_questions']==1291
-          assert r['questions_with_excerpts']+len(r['unfilled_question_ids'])==1291
+          assert r['total_questions']==1399
+          assert r['literary_questions']==1299
+          assert r['questions_with_excerpts']+len(r['unfilled_question_ids'])==1299
           print({k:r[k] for k in ('total_questions','questions_with_excerpts','comparative_with_excerpts','excerpt_records','status_counts')})
           p=r['pedagogical_screen']
-          assert sum(p['levels'].values())==1391
-          assert sum(sum(x.values()) for x in p['room_levels'].values())==1391
+          assert sum(p['levels'].values())==1399
+          assert sum(sum(x.values()) for x in p['room_levels'].values())==1399
           assert sum(p['excerpt_questions_by_level'].values())==r['questions_with_excerpts']
           assert sum(x['missing'] for x in p['pending_by_work'])==len(r['unfilled_question_ids'])
           assert p['strong_length_gap_count']<=p['strict_longest_count']
