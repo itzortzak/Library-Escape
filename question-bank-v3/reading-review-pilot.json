@@ -3494,6 +3494,62 @@
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
       "note": "Η σιωπή του τρίτου κύματος δεν επιβεβαιώνει συγκεκριμένο κίνητρο της κόρης. Η ερώτηση ζητεί ασφαλές συμπέρασμα για την πρόθεση και όχι γενικό χαρακτηρισμό του προσώπου."
+    },
+    {
+      "question": "v3-elenitsa-deep-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Προστέθηκε ο δείκτης του έρωτα στην αρχή, ώστε να συνδυάζεται με την υποθετική εξήγηση της μητέρας. Η διαφορά γνώσης διακρίνεται από την απλή αναγνώριση εστίασης."
+    },
+    {
+      "question": "v3-elenitsa-deep-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η νέα εκφώνηση εξετάζει την αξιολογική λειτουργία του έμφυλου προτύπου και όχι την απλή αναγνώριση γενίκευσης."
+    },
+    {
+      "question": "v3-porfyras-deep-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Δείκτες και από τα αποσπάσματα 6 και 8· η ευδαιμονία τεκμηριώνεται επίσης από το σχολικό σχόλιο."
+    },
+    {
+      "question": "v3-free-advanced-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αρχική επιφύλαξη και η καταληκτική αξιολόγηση τεκμηριώνονται χωριστά. Η μεταβολή αφορά την κρίση του παρατηρητή."
+    },
+    {
+      "question": "v3-free-advanced-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η μαθητεία αποδίδεται ως δηλωμένη στάση και αναγνωρισμένη δυνατότητα αμοιβαιότητας, όχι ως αποδεδειγμένη μεταβολή όλων των ανδρών."
+    },
+    {
+      "question": "v3-dusk-advanced-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η συντακτική σχέση ουσιαστικού και επιθέτου υπερβαίνει τόσο τον στίχο όσο και το στροφικό όριο."
+    },
+    {
+      "question": "v3-enrich21-7-23-4",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δύο δείκτες τεκμηριώνουν τη συνύπαρξη υποχώρησης του πόνου και αγωνίας· η λύτρωση δεν παρουσιάζεται ως ολοκληρωμένη."
+    },
+    {
+      "question": "v3-enrich22-7-05-3",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η επαναφορά της τετραμερούς απαρίθμησης τεκμηριώνεται στην αρχή και στο πρώτο τρίστιχο."
     }
   ]
 }
