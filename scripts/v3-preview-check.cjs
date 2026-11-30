@@ -12,8 +12,8 @@ const assert=require('node:assert/strict');
   assert.equal(await page.getByText('Εισαγωγή προόδου JSON',{exact:true}).filter({visible:true}).count(),0);
   assert.equal(await page.getByText(/εκκρεμούν ανεξάρτητη αξιολόγηση/).filter({visible:true}).count(),0);
   assert.equal(await page.locator('#collection').inputValue(),'v3-reviewed');
-  assert.equal(await page.evaluate(()=>V3_DATA.length),1350);
-  assert.equal(await page.evaluate(()=>V3_REVIEWED.flat().length),1350);
+  assert.equal(await page.evaluate(()=>V3_DATA.length),1353);
+  assert.equal(await page.evaluate(()=>V3_REVIEWED.flat().length),1353);
   assert.equal(await page.evaluate(()=>available().reduce((n,r)=>n+r.count,0)),30);
   // Validate rendering of every school reference, not just a random session.
   const missingSources=await page.evaluate(()=>V3_DATA.filter(q=>{const div=document.createElement('div');div.innerHTML=passage(q);const links=[...div.querySelectorAll('a[href]')];const refs=q.sourceRefs?.length?q.sourceRefs:[{url:q.sourceUrl}];return links.length!==refs.length||links.some(a=>!v3SafeSource(a.href))}).map(q=>q.id));
@@ -46,15 +46,15 @@ const assert=require('node:assert/strict');
   const expected={count:literary.filter(q=>q.excerpts?.length).length,
    paired:literary.filter(q=>q.category==='comparative'&&q.excerpts?.length&&q.sourceRefs?.length===2&&q.sourceRefs.every((r,i)=>q.excerpts.some(e=>e.url===r.url&&e.work===(r.work||q.work.split(' / ')[i])))).length,
    fallback:literary.filter(q=>!q.excerpts?.length).length};
-  assert.equal(bank.length,1350);
-  assert.equal(literary.length,1250);
+  assert.equal(bank.length,1353);
+  assert.equal(literary.length,1253);
   assert(expected.count>=655&&expected.paired>=32,JSON.stringify(expected));
   assert.deepEqual({count:reading.count,paired:reading.paired,fallback:reading.fallback},expected);
   console.log('PASS: reading cards, exact excerpt rendering, comparative pairs and saved-game references:',reading);
   assert.equal(await page.evaluate(()=>v3SafeSource('https://dev.old.ebooks.edu.gr/modules/ebook/show.php/DSGL-A111/262/1917,6376/')),true);
   assert.equal(await page.evaluate(()=>v3SafeSource('https://ebooks.edu.gr.example.org/ebooks/')),false);
   await page.selectOption('#count','all');
-  assert.equal(await page.evaluate(()=>available().reduce((n,r)=>n+r.count,0)),1350);
+  assert.equal(await page.evaluate(()=>available().reduce((n,r)=>n+r.count,0)),1353);
   const sections=await page.evaluate(()=>[...$('period').options].map(o=>o.value));
   for(const name of ['Δημοτικό τραγούδι','Παραλογές','Ακριτικά τραγούδια','Του Χάροντα – Του Κάτω Κόσμου','Ιστορικά τραγούδια','Κλέφτικα τραγούδια','Η λόγια δημιουργία','Κρητική λογοτεχνία','Νεοελληνικός Διαφωτισμός','Απομνημονεύματα','Δημοτικισμός'])assert(sections.includes(name),name);
   for(const section of sections.filter(x=>x!=='all')){
@@ -161,6 +161,6 @@ const assert=require('node:assert/strict');
   else{for(let i=0;i<mobile.idx;i++)await p.click('#dialNext');await p.click('#dialSelect')}
   assert.equal(await p.evaluate(()=>s.right),1);
   assert.deepEqual(errors,[]);
-  console.log('PASS: v3 menu, 1350/1350 counts, school sections, surname order, individual author and level filters, 60 unique selections, 30-answer 10-room escape, source links, save/resume, mobile visible controls. Correct positions:',positions);
+  console.log('PASS: v3 menu, 1353/1353 counts, school sections, surname order, individual author and level filters, 60 unique selections, 30-answer 10-room escape, source links, save/resume, mobile visible controls. Correct positions:',positions);
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exit(1)});
