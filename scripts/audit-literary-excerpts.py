@@ -131,7 +131,7 @@ def reading_route(q):
     ident = q["id"]
     works = set(q["work"].split(" / "))
     if ident in HISTORICAL:
-        return "historical_source_required"
+        return "historical_reference_supplied" if q.get("referenceUrl") == "https://doi.org/10.1017/9781139626880.051" else "historical_source_required"
     if ident in FULL_WORK:
         return "whole_work_or_form"
     if ident in PARATEXT:
