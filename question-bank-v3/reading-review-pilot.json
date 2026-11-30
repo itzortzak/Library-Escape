@@ -3608,13 +3608,6 @@
       "note": "Σχολική HTML, γραμμή 15: προστέθηκε ο δεύτερος δείκτης της αντίφασης μεταξύ προφορικής, γραπτής και φανταζόμενης γλώσσας."
     },
     {
-      "question": "v3-enrich24-3-14-4",
-      "philological_review": "indicators_reviewed",
-      "context_review": "full_text_required",
-      "rights_review": "public_domain_original_edition_pending",
-      "note": "Σχολική HTML, γραμμές 6–7, 9–34: η σχολική εισαγωγή διακρίνει τη βιογραφία από την ανακρεοντική σύμβαση· δεν προστέθηκε χωρίο της νεότερης σχολικής εισαγωγής."
-    },
-    {
       "question": "v3-enrich24-3-17-3",
       "philological_review": "indicators_reviewed",
       "context_review": "full_text_required",
@@ -3627,13 +3620,6 @@
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
       "note": "Σχολική HTML, γραμμές 16–17: η συγκίνηση δεν αποδεικνύει ρητή μεταμέλεια ή αποδοχή της αιτιολόγησης από τον γιο."
-    },
-    {
-      "question": "v3-enrich24-3-18-4",
-      "philological_review": "indicators_reviewed",
-      "context_review": "full_text_required",
-      "rights_review": "public_domain_original_edition_pending",
-      "note": "Σχολική HTML, γραμμές 8–10: η προφορική υπαγόρευση στον Τερτσέτη διακρίνεται από την αυτολεξεί σύγχρονη καταγραφή· δεν προστέθηκε χωρίο της νεότερης σχολικής εισαγωγής."
     }
   ]
 }
