@@ -2409,6 +2409,293 @@
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
       "note": "Η αναφορά στα προγράμματα των υποψηφίων συνδέει το ευτράπελο με την πολιτική σάτιρα· απαιτείται συνεξέταση της διάψευσης της υπόσχεσης. Βάση: πλήρης σχολική μεταγραφή στο ΠΣΔ και προηγούμενη επιτυχής αντιπαραβολή των ήδη καταχωρισμένων δεικτών· για τους νέους εκκρεμεί αυτοματοποιημένη αντιπαραβολή."
+    },
+    {
+      "question": "v3-sikelianos-agrafon-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η τριτοπρόσωπη αφήγηση μεταβαίνει σε επίκληση· το πρώτο πρόσωπο διαπιστώνεται στην πλήρη τελευταία ενότητα."
+    },
+    {
+      "question": "v3-sikelianos-agrafon-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αντίδραση των μαθητών και ο θαυμασμός του Ιησού διαφοροποιούνται σαφώς."
+    },
+    {
+      "question": "v3-sikelianos-agrafon-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η εικόνα της υπέρβασης της φθοράς επανέρχεται ως αίτημα της σύγχρονης φωνής."
+    },
+    {
+      "question": "v3-sikelianos-agrafon-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η τοπική αναφορά διευρύνεται σε οικουμενική κλίμακα."
+    },
+    {
+      "question": "v3-sikelianos-march-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η υποτακτική πρώτου πληθυντικού και η προσφώνηση δηλώνουν κοινή συμμετοχή."
+    },
+    {
+      "question": "v3-sikelianos-march-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η επαναφορά της προτροπής πλαισιώνει την ανάπτυξη· απαιτείται σύγκριση αρχικών και καταληκτικών στίχων."
+    },
+    {
+      "question": "v3-sikelianos-march-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι προστακτικές ενισχύουν την προτρεπτική και ρυθμική λειτουργία."
+    },
+    {
+      "question": "v3-sikelianos-march-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η μεταφορά της λίπανσης και η μελλοντική εργασία συνδέουν απώλεια και δημιουργία."
+    },
+    {
+      "question": "v3-sikelianos-march-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο συμβολισμός δηλώνεται ρητά· η συλλογική προσπάθεια αναπτύσσεται στις παρακλήσεις."
+    },
+    {
+      "question": "v3-sikelianos-march-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η κατανεμημένη ευθύνη της κοινής δράσης δηλώνεται ρητά."
+    },
+    {
+      "question": "v3-sikelianos-march-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η προσφώνηση και η επανάληψή της συνδυάζονται με τις προστακτικές που ακολουθούν."
+    },
+    {
+      "question": "v3-sikelianos-dinner-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η κτητική αντωνυμία δηλώνει συμμετοχή στο συλλογικό βίωμα."
+    },
+    {
+      "question": "v3-sikelianos-dinner-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Τα υλικά στοιχεία και η ψυχική ιδιότητα υποδεικνύουν τη μετατόπιση."
+    },
+    {
+      "question": "v3-sikelianos-dinner-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Τα παράθυρα συνδέουν τη συντροφιά με το εξωτερικό τοπίο."
+    },
+    {
+      "question": "v3-sikelianos-dinner-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αισθητηριακή αναλογία και η σύνδεση του πόνου με το φεγγάρι στηρίζουν την ερμηνεία."
+    },
+    {
+      "question": "v3-sikelianos-iera-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η πρωτοπρόσωπη εκφορά δηλώνει τον αφηγητή ως μάρτυρα του περιστατικού."
+    },
+    {
+      "question": "v3-sikelianos-iera-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η διαφορά επίγνωσης αποδίδεται στα ζώα από τον αφηγητή· δεν αποτελεί ανεξάρτητη γνώση του εσωτερικού τους κόσμου."
+    },
+    {
+      "question": "v3-sikelianos-iera-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η συνάντηση των ζώων μεσολαβεί ανάμεσα στην αρχική περισυλλογή και στο αίτημα λύτρωσης."
+    },
+    {
+      "question": "v3-sikelianos-iera-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο αυτοχαρακτηρισμός συνδέει τον αφηγητή με το θέαμα· η συμπόνια τεκμηριώνεται από την περιγραφή και τη χειρονομία του."
+    },
+    {
+      "question": "v3-sikelianos-iera-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Τα τρία υποκείμενα της κοινής γιορτής κατονομάζονται αμέσως πριν από το ερώτημα."
+    },
+    {
+      "question": "v3-sikelianos-iera-09",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αβέβαιη ακουστική εντύπωση αποκλείει την παρουσίαση της λύτρωσης ως βέβαιου γεγονότος."
+    },
+    {
+      "question": "v3-sikelianos-loukas-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η τοπική αναφορά συνδέεται με την πρωτοπρόσωπη μαρτυρία."
+    },
+    {
+      "question": "v3-sikelianos-loukas-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αναμενόμενη απώλεια αντιπαραβάλλεται με την επιστροφή του επιζώντος."
+    },
+    {
+      "question": "v3-sikelianos-loukas-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αντιπαράθεση των δύο τρόπων θρήνου συνδέει το τελετουργικό με τον βιωμένο πόνο."
+    },
+    {
+      "question": "v3-sikelianos-loukas-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η χειρονομία αποδίδει τη μητρική αγάπη και τη συγκίνηση."
+    },
+    {
+      "question": "v3-sikelianos-loukas-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι λειτουργικοί δείκτες συνδέουν τον θρήνο με την Ανάσταση και την επιστροφή."
+    },
+    {
+      "question": "v3-sikelianos-loukas-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η διαφορετική ένταση και μορφή του θρήνου είναι σαφής."
+    },
+    {
+      "question": "v3-sikelianos-loukas-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ποιητική αναλογία με τον Άδωνη δεν τεκμηριώνει ιστορική ταύτιση λατρειών."
+    },
+    {
+      "question": "v3-sikelianos-loukas-09",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αντίθεση παρελθόντος και παρόντος αναδεικνύει τις επιπτώσεις του πολέμου, όχι μειωμένη αξία του προσώπου."
+    },
+    {
+      "question": "v3-psycharis-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Τα δύο χωρία προσδιορίζουν τη μέθοδο και το είδος· ο εθνικός στόχος και η πρόσληψη ελέγχονται στην αρχή και στο τέλος."
+    },
+    {
+      "question": "v3-psycharis-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ειρωνεία αναδεικνύεται από την απαρίθμηση και την απόρριψη αυτού του τρόπου αφήγησης."
+    },
+    {
+      "question": "v3-psycharis-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο συγγραφέας δηλώνει ρητά την προσαρμογή του δανείου."
+    },
+    {
+      "question": "v3-psycharis-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δύο προτάσεις διακρίνουν τη διδασκαλία της δημοτικής και τη βαθύτερη μελέτη της αρχαίας."
+    },
+    {
+      "question": "v3-fotiadis-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η μορφωτική πρόταση συνδέεται με την αμέσως προηγούμενη επιχειρηματολογία για την πολιτισμική ανταλλαγή."
+    },
+    {
+      "question": "v3-fotiadis-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αντίθεση δηλώνει δύο συμπληρωματικές λειτουργίες."
+    },
+    {
+      "question": "v3-fotiadis-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η διάκριση αφορά τη θέση του συγγραφέα για διανοητική και εθνική μόρφωση, όχι γενικά αποδεδειγμένο παιδαγωγικό νόμο."
+    },
+    {
+      "question": "v3-fotiadis-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η απαξιωτική μεταφορά συνδέεται με την προηγούμενη προτροπή δημιουργικής υπέρβασης."
+    },
+    {
+      "question": "v3-glinos-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η μετάβαση ορίζει την αναλυτική διάκριση· τα ιστορικά παραδείγματα εξετάζονται στις αντίστοιχες ενότητες."
+    },
+    {
+      "question": "v3-glinos-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η οργανική ανάπτυξη διακρίνεται από την επιβολή αμετάβλητης μορφής."
+    },
+    {
+      "question": "v3-glinos-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Τα παραδείγματα συνδέονται με διαφορετικές ιστορικές συνθήκες και αντιδράσεις στην παράδοση."
+    },
+    {
+      "question": "v3-glinos-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η κοινωνική προέλευση και η σχέση των αξιών με τα συμφέροντα δηλώνονται ρητά."
     }
   ]
 }
