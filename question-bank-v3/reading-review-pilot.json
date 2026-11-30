@@ -3962,7 +3962,7 @@
       "philological_review": "indicators_reviewed",
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
-      "note": "Σχολική HTML γραμμές 19–20. Η χωρική γενίκευση και η αντίθεση αρχαίων και νέων, παλατιών και ερειπίων, αναδεικνύουν την έκταση της κρίσης στην ποιητική αναπαράσταση."
+      "note": "Διόρθωση μετά το CI 46403040303: διατηρήθηκε αυτούσια η φράση του στ. 5, επιβεβαιωμένη στη σχολική HTML. Η αιτία της μη αντιστοίχισης του προηγούμενου διαστιχικού χωρίου δεν έχει προσδιοριστεί."
     },
     {
       "question": "v3-supplement-7-22-5",
@@ -3984,6 +3984,41 @@
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
       "note": "Σχολική HTML γραμμές 12. Η αλλαγή του ονόματος και η εξαγορά επαίνων παρουσιάζονται σατιρικά ως μέσα κοινωνικής προβολής. Η ερμηνεία του κινήτρου στηρίζεται στις πράξεις που αναφέρει ο αφηγητής."
+    },
+    {
+      "question": "v3-supplement-3-13-7",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Σχολική HTML, γραμμή 28. Η αναφορά στον Χάρο αποδίδει με παραδοσιακή προσωποποίηση την εγγύτητα του θανάτου. Το ποίημα χρησιμοποιεί τη σοβαρή αυτή αφετηρία για να αναπτύξει τη σάτιρα του τρόπου παρηγορίας του γιατρού."
+    },
+    {
+      "question": "v3-supplement-4-09-7",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Σχολική HTML, γραμμή 10. Η θέα του άστρου συνδέεται ρητά με την ανάμνηση των αγγέλων. Η φωτεινή εικόνα αποκτά συνδηλώσεις του χαμένου Παραδείσου, χωρίς να προαναγγέλλει πραγματική επιστροφή."
+    },
+    {
+      "question": "v3-supplement-5-10-7",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Σχολική HTML, γραμμή 16. Οι δάφνες λειτουργούν ως καθιερωμένο σύμβολο νίκης. Ο Ροΐδης τις συνδέει ειρωνικά με τις φιλοδοξίες των αθλουμένων και με την ανάγκη καθαρού αέρα."
+    },
+    {
+      "question": "v3-supplement-7-14-7",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Σχολική HTML, γραμμή 8, 18. Ο Μαραθώνας παραπέμπει στην ιστορική μάχη και, στο επίγραμμα, στην ανδρεία του Αισχύλου. Ο Σιδώνιος αντιπαραθέτει την ποιητική δημιουργία σε αυτή την επιλογή μνημόνευσης. Η στάση του νέου δεν ταυτίζεται αυτομάτως με εκείνη του Καβάφη."
+    },
+    {
+      "question": "v3-supplement-7-31-7",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Σχολική HTML, γραμμή 14. Η εικόνα της πλάσης αποδίδει μεταφορικά τη μεταβλητότητα των κοινωνικών φαινομένων. Υπηρετεί την επιχειρηματολογία για τη σταδιακή βελτίωση μέσω της μόρφωσης, όχι μια κυριολεκτική περιγραφή χειρωνακτικής εργασίας."
     }
   ]
 }
