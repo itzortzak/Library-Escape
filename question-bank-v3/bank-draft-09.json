@@ -358,7 +358,19 @@
       "status": "draft_text_checked",
       "legacyAction": "new_work",
       "attributionNote": "Σχολικός τίτλος: Γ. Φραντζής. Τα ανθολογούμενα χωρία προέρχονται από το Chronicon Maius, το οποίο αποδίδεται στη νεότερη έρευνα στον Μακάριο Μελισσηνό/Ψευδο-Σφραντζή.",
-      "referenceUrl": "https://www.cambridge.org/core/books/abs/guide-to-byzantine-historical-writing/george-sphrantzes/ADC0456664600BCB09332F210693AE1A"
+      "referenceUrl": "https://www.cambridge.org/core/books/abs/guide-to-byzantine-historical-writing/george-sphrantzes/ADC0456664600BCB09332F210693AE1A",
+      "excerpts": [
+        {
+          "text": "Στο πρώτο μιλάει ο Μωάμεθ στους συμπολεμιστές του, στο δεύτερο ο Κων/νος Παλαιολόγος στους δικούς του.",
+          "locator": "Σχολική εισαγωγή, τελευταία πρόταση",
+          "work": "Χρονικό",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA8_2.html",
+          "rights": "Σύντομο παράθεμα σχολικού παρακειμένου για τεκμηρίωση συγκεκριμένης ερώτησης.",
+          "verification": "Αντιπαραβολή με επίσημη σχολική HTML, 30/11/2026.",
+          "scope": "Σχολικό παρακείμενο· δεν είναι στίχος ή λόγος του λογοτεχνικού έργου.",
+          "kind": "school_paratext"
+        }
+      ]
     },
     {
       "id": "v3-sphrantzes-02",
@@ -1122,7 +1134,29 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "σώθηκαν σε χειρόγραφα.",
+          "locator": "Σχολική εισαγωγή, πρώτη πρόταση",
+          "work": "Καταλόγια – Αν ήξευρα, κυράτσα μου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB1.html",
+          "rights": "Σύντομο παράθεμα σχολικού παρακειμένου για τεκμηρίωση συγκεκριμένης ερώτησης.",
+          "verification": "Αντιπαραβολή με επίσημη σχολική HTML, 30/11/2026.",
+          "scope": "Σχολικό παρακείμενο· δεν είναι στίχος ή λόγος του λογοτεχνικού έργου.",
+          "kind": "school_paratext"
+        },
+        {
+          "text": "Τα ποιήματα αυτά δεν είναι δημοτικά, αλλά βρίσκονται πολύ κοντά στη δημοτική ποίηση",
+          "locator": "Σχολική εισαγωγή, τρίτη πρόταση",
+          "work": "Καταλόγια – Αν ήξευρα, κυράτσα μου",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB1.html",
+          "rights": "Σύντομο παράθεμα σχολικού παρακειμένου για τεκμηρίωση συγκεκριμένης ερώτησης.",
+          "verification": "Αντιπαραβολή με επίσημη σχολική HTML, 30/11/2026.",
+          "scope": "Σχολικό παρακείμενο· δεν είναι στίχος ή λόγος του λογοτεχνικού έργου.",
+          "kind": "school_paratext"
+        }
+      ]
     },
     {
       "id": "v3-apokopos-01",
@@ -1561,7 +1595,19 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "[Χορικό της Γ' πράξης]",
+          "locator": "Σχολική επικεφαλίδα πριν από τους στίχους",
+          "work": "Ροδολίνος – Χορικό της Γ΄ πράξης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB4.html",
+          "rights": "Σύντομο παράθεμα σχολικού παρακειμένου για τεκμηρίωση συγκεκριμένης ερώτησης.",
+          "verification": "Αντιπαραβολή με επίσημη σχολική HTML, 30/11/2026.",
+          "scope": "Σχολικό παρακείμενο· δεν είναι στίχος ή λόγος του λογοτεχνικού έργου.",
+          "kind": "school_paratext"
+        }
+      ]
     },
     {
       "id": "v3-rodolinos-02",

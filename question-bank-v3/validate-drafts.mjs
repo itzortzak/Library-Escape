@@ -50,12 +50,25 @@ for(const entry of coverage.entries){
  const qs=questions.filter(q=>q.category!=='comparative'&&q.category!=='theory'&&(q.entryId?q.entryId===entry.id:q.work===(entry.legacyBankTitle||entry.work)));
  check(entry.draftQuestions===qs.length,entry.id+' stale coverage');
 }
+// Every previously open coverage cell has an explicit, source-linked editorial decision.
+const coverageReview=JSON.parse(fs.readFileSync(path.join(dir,'coverage-review-rc5.json'),'utf8'));
+check(coverageReview.decisions.length===83,'Expected 83 coverage decisions');
+unique(coverageReview.decisions.map(d=>d.entryId+':'+d.room),'coverage decision');
+for(const d of coverageReview.decisions){
+ const e=coverage.entries.find(e=>e.id===d.entryId);
+ check(e&&d.sourceUrl===e.sourceUrl&&d.reason&&d.basis,'Invalid coverage decision '+d.entryId);
+ if(d.decision==='question_added')check(questions.some(q=>q.id===d.questionId&&q.entryId===d.entryId&&q.room===d.room),'Missing added coverage question');
+ else check(d.decision==='no_separate_question_added'&&!e.draftTopics.includes(d.room),'Stale no-addition decision');
+}
+for(const e of coverage.entries)for(let room=0;room<10;room++){
+ if(!e.draftTopics.includes(room))check(coverageReview.decisions.some(d=>d.entryId===e.id&&d.room===room&&d.decision==='no_separate_question_added'),'Undocumented coverage gap '+e.id+':'+room);
+}
 check(files.length===31,'Expected 31 draft collections');
-check(questions.length===1399,'Expected 1399 questions');
+check(questions.length===1414,'Expected 1414 questions');
 check(coverage.entries.length===115,'Expected 115 catalogue entries');
 check(questions.filter(q=>q.category==='theory').length===100,'Expected 100 theory questions');
 check(questions.filter(q=>q.category==='comparative').length===100,'Expected 100 comparative questions');
-check(questions.filter(q=>q.category!=='comparative'&&q.category!=='theory').length===1199,'Expected 1199 anthology questions');
+check(questions.filter(q=>q.category!=='comparative'&&q.category!=='theory').length===1214,'Expected 1214 anthology questions');
 for(const room of Array.from({length:10},(_,i)=>i))for(const level of [1,2,3]){
  const pool=questions.filter(q=>q.room===room&&q.level===level);
  check(pool.length>=6,'Room '+room+' level '+level+' needs at least 6 questions for two complete sessions');

@@ -448,7 +448,19 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Τελικά το ποίημα έμεινε αποσπασματικό.",
+          "locator": "Σχολική εισαγωγή, κατάσταση διατήρησης του έργου",
+          "work": "Ο Πόρφυρας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_3.html",
+          "rights": "Σύντομο παράθεμα σχολικού παρακειμένου για τεκμηρίωση συγκεκριμένης ερώτησης.",
+          "verification": "Αντιπαραβολή με επίσημη σχολική HTML, 30/11/2026.",
+          "scope": "Σχολικό παρακείμενο· δεν είναι στίχος ή λόγος του λογοτεχνικού έργου.",
+          "kind": "school_paratext"
+        }
+      ]
     },
     {
       "id": "v3-porfyras-deep-04",

@@ -178,7 +178,29 @@
       "note": "Ερώτηση σχολικού παρακειμένου, όχι αυτούσιων λογοτεχνικών χωρίων.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "από το 1832 άρχισε να γράφει τις εμπειρίες του από τον Αγώνα.",
+          "locator": "Σχολική εισαγωγή, καταγραφή των αναμνήσεων",
+          "work": "Σκηνές από την έξοδο",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexC6_2.html",
+          "rights": "Σύντομο παράθεμα σχολικού παρακειμένου για τεκμηρίωση συγκεκριμένης ερώτησης.",
+          "verification": "Αντιπαραβολή με επίσημη σχολική HTML, 30/11/2026.",
+          "scope": "Σχολικό παρακείμενο· δεν είναι στίχος ή λόγος του λογοτεχνικού έργου.",
+          "kind": "school_paratext"
+        },
+        {
+          "text": "μίλειε κι εγώ γράφω",
+          "locator": "Σχολική εισαγωγή, λόγια Τερτσέτη προς Κολοκοτρώνη",
+          "work": "Η μάχη στο Βαλτέτσι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC6_3.html",
+          "rights": "Σύντομο παράθεμα σχολικού παρακειμένου για τεκμηρίωση συγκεκριμένης ερώτησης.",
+          "verification": "Αντιπαραβολή με επίσημη σχολική HTML, 30/11/2026.",
+          "scope": "Σχολικό παρακείμενο· δεν είναι στίχος ή λόγος του λογοτεχνικού έργου.",
+          "kind": "school_paratext"
+        }
+      ]
     },
     {
       "id": "v3-compare-04-02-2",

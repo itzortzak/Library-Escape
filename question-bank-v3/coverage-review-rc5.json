@@ -1,0 +1,1422 @@
+{
+  "date": "2026-11-30",
+  "base_commit": "d5127a317a67155c875392ba3880b912feb58b05",
+  "scope": "Πρώτη επιμέρους απόφαση για τους 83 μη εκπροσωπούμενους συνδυασμούς της RC.4. Δεν είναι ανεξάρτητη πιστοποίηση ούτε δήλωση ότι αποκλείεται άλλη έγκυρη ερώτηση.",
+  "summary": {
+    "reviewed_cells": 83,
+    "question_added": 15,
+    "no_separate_question_added": 68
+  },
+  "decisions": [
+    {
+      "entryId": "1-09",
+      "work": "Το κρούσος της Αντριανούπολης",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA4_1.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Ο σύντομος θρήνος προσωποποιεί τα πουλιά και συνοψίζει καταστροφές· δεν αναπτύσσει ατομικό χαρακτήρα ή αυτοτελή εσωτερική οπτική πέρα από τη φωνή του θρήνου.",
+      "relatedQuestions": [
+        "v3-adrianople-01",
+        "v3-adrianople-02",
+        "v3-adrianople-05",
+        "v3-adrianople-07",
+        "v3-enrich23-1-09-2"
+      ]
+    },
+    {
+      "entryId": "1-09",
+      "work": "Το κρούσος της Αντριανούπολης",
+      "room": 4,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexA4_1.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Ο σύντομος θρήνος προσωποποιεί τα πουλιά και συνοψίζει καταστροφές· δεν αναπτύσσει ατομικό χαρακτήρα ή αυτοτελή εσωτερική οπτική πέρα από τη φωνή του θρήνου.",
+      "relatedQuestions": [
+        "v3-adrianople-01",
+        "v3-adrianople-02",
+        "v3-adrianople-05",
+        "v3-adrianople-07",
+        "v3-enrich23-1-09-2"
+      ]
+    },
+    {
+      "entryId": "1-11",
+      "work": "Οι σκλάβοι των Μπαρμπαρέσων",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexA4_3.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η παράκληση στον ήλιο είναι λυρική αποστροφή. Η στάση προς τους σκλάβους και η συλλογική τους σκιαγράφηση εξετάζονται ήδη· δεν προστίθεται ετικέτα αφηγηματικής εστίασης.",
+      "relatedQuestions": [
+        "v3-barbary-01",
+        "v3-barbary-02",
+        "v3-barbary-05",
+        "v3-barbary-07",
+        "v3-supplement-1-11-4",
+        "v3-enrich23-1-11-3"
+      ]
+    },
+    {
+      "entryId": "1-21",
+      "work": "Το ανακάλημα της Κωνσταντινόπολης",
+      "room": 4,
+      "decision": "question_added",
+      "questionId": "v3-rc5-1-21-4",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexA9.html",
+      "basis": "Πρώτο απόσπασμα, καταληκτική απάντηση του πλοίου",
+      "reason": "Η αντίθεση φορτίου και ειδήσεων συγκροτεί τον ρόλο του πλοίου στον διάλογο. Ο χαρακτηρισμός αφορά την προσωποποιημένη μορφή του κειμένου.",
+      "relatedQuestions": [
+        "v3-anak-01",
+        "v3-anak-03",
+        "v3-anak-06",
+        "v3-anak-08",
+        "v3-rc5-1-21-4"
+      ]
+    },
+    {
+      "entryId": "2-01",
+      "work": "Καταλόγια – Αν ήξευρα, κυράτσα μου",
+      "room": 1,
+      "decision": "question_added",
+      "questionId": "v3-rc5-2-01-1",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB1.html",
+      "basis": "Δεύτερο απόσπασμα, συμβουλή γειτόνων και απάντηση της κόρης",
+      "reason": "Η κόρη αφηγείται την παρέμβαση και την απάντησή της. Η πληροφορία προέρχεται από τη δική της οπτική, χωρίς αυτοτελή αφήγηση ή εσωτερικό μονόλογο των γειτόνων.",
+      "relatedQuestions": [
+        "v3-katalogia-01",
+        "v3-katalogia-02",
+        "v3-katalogia-04",
+        "v3-katalogia-06",
+        "v3-katalogia-08"
+      ]
+    },
+    {
+      "entryId": "2-02",
+      "work": "Κυπριακά – Πάγω",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexB2.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Ο αποχωρισμός εκφέρεται ως άμεση ερωτική διαβεβαίωση. Η σχέση ομιλητή/αποδέκτη ήδη εξετάζεται χωρίς να ταυτίζεται με κατηγορία αφηγητή.",
+      "relatedQuestions": [
+        "v3-cyprus-farewell-01",
+        "v3-cyprus-farewell-02",
+        "v3-cyprus-farewell-04",
+        "v3-cyprus-farewell-06",
+        "v3-cyprus-farewell-08"
+      ]
+    },
+    {
+      "entryId": "2-04",
+      "work": "Ροδολίνος – Χορικό της Γ΄ πράξης",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB4.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Το ανθολογημένο χορικό εγκωμιάζει αλληγορικά τη Γνώση. Οι ήρωες της περίληψης δεν δρουν σε αυτό· δεν μετατρέπεται η Γνώση σε ψυχολογικό χαρακτήρα ούτε ο Χορός σε αφηγητή.",
+      "relatedQuestions": [
+        "v3-rodolinos-01",
+        "v3-rodolinos-02",
+        "v3-rodolinos-05",
+        "v3-rodolinos-07",
+        "v3-enrich23-2-04-3"
+      ]
+    },
+    {
+      "entryId": "2-04",
+      "work": "Ροδολίνος – Χορικό της Γ΄ πράξης",
+      "room": 4,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB4.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Το ανθολογημένο χορικό εγκωμιάζει αλληγορικά τη Γνώση. Οι ήρωες της περίληψης δεν δρουν σε αυτό· δεν μετατρέπεται η Γνώση σε ψυχολογικό χαρακτήρα ούτε ο Χορός σε αφηγητή.",
+      "relatedQuestions": [
+        "v3-rodolinos-01",
+        "v3-rodolinos-02",
+        "v3-rodolinos-05",
+        "v3-rodolinos-07",
+        "v3-enrich23-2-04-3"
+      ]
+    },
+    {
+      "entryId": "2-06",
+      "work": "Ερωφίλη – Πράξη Γ΄, σκηνή Ε΄",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexB5_2.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Ανθολογείται χορικός σχολιασμός των παθών, όχι η σκηνική δράση των ηρώων. Η δραματική φωνή ήδη εξετάζεται· η δραματική εκφορά δεν ταξινομείται ως αφηγηματική εστίαση.",
+      "relatedQuestions": [
+        "v3-erofili-01",
+        "v3-erofili-02",
+        "v3-erofili-04",
+        "v3-erofili-05",
+        "v3-erofili-07",
+        "v3-erofili-deep-02",
+        "v3-erofili-deep-04"
+      ]
+    },
+    {
+      "entryId": "3-03",
+      "work": "Περί φθόνου",
+      "room": 1,
+      "decision": "question_added",
+      "questionId": "v3-rc5-3-03-1",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC3_1.html",
+      "basis": "Παράγραφος για τον τυφλό που θεραπεύεται",
+      "reason": "Η αναφορά του ρήτορα πλαισιώνει την απάντηση του τυφλού. Η οπτική εντύπωση ανήκει στο πρόσωπο του παραδείγματος και δεν αποτελεί δήλωση αυτόπτη παρουσίας του Μηνιάτη.",
+      "relatedQuestions": [
+        "v3-miniatis-01",
+        "v3-miniatis-02",
+        "v3-miniatis-04",
+        "v3-miniatis-05",
+        "v3-miniatis-07",
+        "v3-enrich23-3-03-1",
+        "v3-enrich23-3-03-4"
+      ]
+    },
+    {
+      "entryId": "3-04",
+      "work": "Από τις Διδαχές",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC3_2.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Οι δύο διδαχές απευθύνουν θρησκευτικές και εκπαιδευτικές παραινέσεις. Το παράδειγμα του ποιμένα είναι αναλογία, όχι αυτοτελής ιστορία με τεκμηριωμένο σύστημα εστίασης.",
+      "relatedQuestions": [
+        "v3-kosmas-01",
+        "v3-kosmas-02",
+        "v3-kosmas-04",
+        "v3-kosmas-05",
+        "v3-kosmas-07",
+        "v3-enrich23-3-04-3"
+      ]
+    },
+    {
+      "entryId": "3-05",
+      "work": "Από τη χρεία να οδηγούμαστε εις τα αναγκαία",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC4_1.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Το δοκίμιο προτείνει εκπαιδευτικό πρόγραμμα και αξιολογεί τη γλώσσα των σπουδών. Η συγγραφική επιχειρηματολογία δεν χρειάζεται πρόσθετη ταξινόμηση ως αφηγηματική γνώση.",
+      "relatedQuestions": [
+        "v3-katartzis-01",
+        "v3-katartzis-02",
+        "v3-katartzis-04",
+        "v3-katartzis-07",
+        "v3-enrich23-3-05-1",
+        "v3-enrich23-3-05-3",
+        "v3-enrich23-3-05-4"
+      ]
+    },
+    {
+      "entryId": "3-06",
+      "work": "Η επαναστατική προκήρυξη",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC4_2.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η προκήρυξη συγκροτεί συλλογικό πολιτικό λόγο και διακήρυξη δικαιωμάτων. Η φωνή και η χρονική αντίθεση ήδη εξετάζονται χωρίς εξομοίωση με μυθοπλαστική αφήγηση.",
+      "relatedQuestions": [
+        "v3-rigas-01",
+        "v3-rigas-02",
+        "v3-rigas-04",
+        "v3-rigas-05",
+        "v3-rigas-07",
+        "v3-enrich23-3-06-2"
+      ]
+    },
+    {
+      "entryId": "3-07",
+      "work": "Ελληνική Νομαρχία – Η εφεύρεσις των χρημάτων",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC4_3.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η τυποποιημένη αντίθεση πλούσιου/φτωχού υπηρετεί πολιτική επιχειρηματολογία· η υπάρχουσα εξέταση αποδέκτη και ρητορικών ερωτήσεων αρκεί χωρίς υποχρεωτική εστίαση.",
+      "relatedQuestions": [
+        "v3-nomarchia-01",
+        "v3-nomarchia-02",
+        "v3-nomarchia-04",
+        "v3-nomarchia-06",
+        "v3-nomarchia-08"
+      ]
+    },
+    {
+      "entryId": "3-09",
+      "work": "Αδελφική διδασκαλία – Όσοι προΐστασθε των Γραικών",
+      "room": 4,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC4_5.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η πολεμική απευθύνεται σε φορείς ιδεών και πρακτικών, όχι σε αναπτυγμένους αφηγηματικούς χαρακτήρες. Η κριτική τους αποτίμηση καλύπτεται στις αξίες και στη ρητορική.",
+      "relatedQuestions": [
+        "v3-adelfiki-01",
+        "v3-adelfiki-03",
+        "v3-adelfiki-05",
+        "v3-adelfiki-07"
+      ]
+    },
+    {
+      "entryId": "3-10",
+      "work": "Επιστολή στον Αθανάσιο Ψαλίδα",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC4_6.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η επιστολή χρησιμοποιεί παραδείγματα και υποθετικό διάλογο για τη γλώσσα. Η διάκριση θέσεων καλύπτεται ήδη· δεν τεκμηριώνεται ανάγκη ανεξάρτητης ερώτησης εστίασης.",
+      "relatedQuestions": [
+        "v3-vilaras-letter-01",
+        "v3-vilaras-letter-02",
+        "v3-vilaras-letter-04",
+        "v3-vilaras-letter-05",
+        "v3-vilaras-letter-07",
+        "v3-enrich24-3-10-1"
+      ]
+    },
+    {
+      "entryId": "3-12",
+      "work": "Σαν πεταλούδα στη φωτιά",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC5_1.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Το εγκώμιο της αγαπημένης εκφέρεται ως άμεσος λυρικός λόγος. Η φωνή και η εικόνα της αγαπημένης ήδη εξετάζονται χωρίς αυθαίρετη αφηγηματολογική ετικέτα.",
+      "relatedQuestions": [
+        "v3-vilaras-love-01",
+        "v3-vilaras-love-02",
+        "v3-vilaras-love-04",
+        "v3-vilaras-love-05",
+        "v3-vilaras-love-07",
+        "v3-enrich24-3-12-4"
+      ]
+    },
+    {
+      "entryId": "3-14",
+      "work": "Φαγοπότι",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC5_2.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Οι προτροπές προς φίλους συγκροτούν ανακρεοντική συμποτική φωνή. Η εκφορά και η στάση ζωής καλύπτονται ήδη, χωρίς να προϋποτίθεται πραγματικό αυτοβιογραφικό γλέντι.",
+      "relatedQuestions": [
+        "v3-fagopoti-01",
+        "v3-fagopoti-02",
+        "v3-fagopoti-04",
+        "v3-fagopoti-06",
+        "v3-fagopoti-07"
+      ]
+    },
+    {
+      "entryId": "3-19",
+      "work": "Τέτοι’ αρετή έχουν, τέτοια φώτα μάς δίνουν",
+      "room": 4,
+      "decision": "question_added",
+      "questionId": "v3-rc5-3-19-4",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC6_4.html",
+      "basis": "Παράγραφος για τους αρχαίους Έλληνες ως δασκάλους της ανθρωπότητας",
+      "reason": "Οι αρχαίοι παρουσιάζονται από τον απομνημονευματογράφο ως ανιδιοτελείς δάσκαλοι. Πρόκειται για αξιολογική σκιαγράφηση στο πλαίσιο του επιχειρήματός του, όχι για ουδέτερη βιογραφική απογραφή.",
+      "relatedQuestions": [
+        "v3-makrygiannis-01",
+        "v3-makrygiannis-03",
+        "v3-makrygiannis-06",
+        "v3-makrygiannis-08",
+        "v3-rc5-3-19-4"
+      ]
+    },
+    {
+      "entryId": "4-01",
+      "work": "Ο φιλόπατρις",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD1_1.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Οι αποστροφές προς την πατρίδα και η μνήμη ξένων τόπων υπηρετούν λυρικό εγκώμιο. Οι υπάρχουσες ερωτήσεις φωνής, στάσης και χρόνου καλύπτουν το διακριτό αντικείμενο.",
+      "relatedQuestions": [
+        "v3-supplement-4-01-8",
+        "v3-kalvos-patris-01",
+        "v3-kalvos-patris-02",
+        "v3-kalvos-patris-04",
+        "v3-kalvos-patris-06"
+      ]
+    },
+    {
+      "entryId": "4-02",
+      "work": "Εις Αγαρηνούς",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD1_2.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η ωδή διατυπώνει αποστροφές, προσευχή και καταγγελία της τυραννίας. Δεν προστίθεται δεύτερη ερώτηση με την ίδια λειτουργία της ποιητικής φωνής.",
+      "relatedQuestions": [
+        "v3-kalvos-agar-01",
+        "v3-kalvos-agar-02",
+        "v3-kalvos-agar-04",
+        "v3-kalvos-agar-05",
+        "v3-kalvos-agar-07"
+      ]
+    },
+    {
+      "entryId": "4-03",
+      "work": "Τα ηφαίστεια",
+      "room": 1,
+      "decision": "question_added",
+      "questionId": "v3-rc5-4-03-1",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD1_3.html",
+      "basis": "Στροφές λβ΄ και λς΄, ακουστική και οπτική παράσταση",
+      "reason": "Τα ρήματα δημιουργούν την εντύπωση παρόντος παρατηρητή μέσα στο ποίημα. Δεν αρκούν για ταύτιση της ποιητικής παράστασης με βιογραφικό γεγονός.",
+      "relatedQuestions": [
+        "v3-supplement-4-03-8",
+        "v3-kalvos-volcano-01",
+        "v3-kalvos-volcano-02",
+        "v3-kalvos-volcano-04",
+        "v3-kalvos-volcano-06"
+      ]
+    },
+    {
+      "entryId": "4-05",
+      "work": "Στοχασμοί του ποιητή",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexD2_1.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Πρόκειται για ποιητολογικές οδηγίες σύνθεσης. Οι προβλεπόμενοι ήρωες του έργου δεν πρέπει να αντιμετωπιστούν εδώ ως πλήρως δραματοποιημένοι χαρακτήρες ή ως διαφορετικοί αφηγητές.",
+      "relatedQuestions": [
+        "v3-solomos-thoughts-01",
+        "v3-solomos-thoughts-02",
+        "v3-solomos-thoughts-05",
+        "v3-solomos-thoughts-07"
+      ]
+    },
+    {
+      "entryId": "4-05",
+      "work": "Στοχασμοί του ποιητή",
+      "room": 4,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexD2_1.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Πρόκειται για ποιητολογικές οδηγίες σύνθεσης. Οι προβλεπόμενοι ήρωες του έργου δεν πρέπει να αντιμετωπιστούν εδώ ως πλήρως δραματοποιημένοι χαρακτήρες ή ως διαφορετικοί αφηγητές.",
+      "relatedQuestions": [
+        "v3-solomos-thoughts-01",
+        "v3-solomos-thoughts-02",
+        "v3-solomos-thoughts-05",
+        "v3-solomos-thoughts-07"
+      ]
+    },
+    {
+      "entryId": "4-08",
+      "work": "Ερασιτέχνης",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD3.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Ο πλατωνικός στοχασμός και η δημιουργική εμπειρία της ψυχής δεν δίνουν διακριτό κοινωνικό στερεότυπο ή αναπτυγμένο χαρακτήρα. Η λυρική αυτοέκφραση ήδη καλύπτεται.",
+      "relatedQuestions": [
+        "v3-polylas-advanced-03",
+        "v3-polylas-art-01",
+        "v3-polylas-art-02",
+        "v3-polylas-art-05"
+      ]
+    },
+    {
+      "entryId": "4-08",
+      "work": "Ερασιτέχνης",
+      "room": 4,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD3.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Ο πλατωνικός στοχασμός και η δημιουργική εμπειρία της ψυχής δεν δίνουν διακριτό κοινωνικό στερεότυπο ή αναπτυγμένο χαρακτήρα. Η λυρική αυτοέκφραση ήδη καλύπτεται.",
+      "relatedQuestions": [
+        "v3-polylas-advanced-03",
+        "v3-polylas-art-01",
+        "v3-polylas-art-02",
+        "v3-polylas-art-05"
+      ]
+    },
+    {
+      "entryId": "4-08",
+      "work": "Ερασιτέχνης",
+      "room": 8,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD3.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Ο πλατωνικός στοχασμός και η δημιουργική εμπειρία της ψυχής δεν δίνουν διακριτό κοινωνικό στερεότυπο ή αναπτυγμένο χαρακτήρα. Η λυρική αυτοέκφραση ήδη καλύπτεται.",
+      "relatedQuestions": [
+        "v3-polylas-advanced-03",
+        "v3-polylas-art-01",
+        "v3-polylas-art-02",
+        "v3-polylas-art-05"
+      ]
+    },
+    {
+      "entryId": "4-10",
+      "work": "Προβόδισμα",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD5_1.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η προπομπή των στίχων λειτουργεί ως σατιρική και ποιητολογική αποστροφή. Η ομιλούσα φωνή και η δημόσια αποστολή ήδη εξετάζονται.",
+      "relatedQuestions": [
+        "v3-laskaratos-sendoff-01",
+        "v3-laskaratos-sendoff-02",
+        "v3-laskaratos-sendoff-04",
+        "v3-laskaratos-sendoff-05",
+        "v3-laskaratos-sendoff-07"
+      ]
+    },
+    {
+      "entryId": "4-11",
+      "work": "Τα μυστήρια της Κεφαλονιάς – Η προίκα",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD5_2.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η υποθετική ένσταση γονέων εντάσσεται σε κοινωνικό επιχείρημα. Δεν πρέπει να εκληφθεί αυτομάτως ως αυτοτελής αφήγηση ή ως εσωτερικός μονόλογος πραγματικού προσώπου.",
+      "relatedQuestions": [
+        "v3-dowry-advanced-03",
+        "v3-dowry-01",
+        "v3-dowry-02",
+        "v3-dowry-04",
+        "v3-dowry-05",
+        "v3-dowry-07"
+      ]
+    },
+    {
+      "entryId": "4-12",
+      "work": "Λήθη",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_1.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Οι ψυχές και ο θρηνών αποτελούν γενικευμένες λυρικές μορφές, όχι εξατομικευμένους χαρακτήρες. Η υποθετική επιστροφή της μνήμης ήδη εξετάζεται στη δομή του σονέτου.",
+      "relatedQuestions": [
+        "v3-lethe-01",
+        "v3-lethe-02",
+        "v3-lethe-05",
+        "v3-lethe-07",
+        "v3-lethe-advanced-01"
+      ]
+    },
+    {
+      "entryId": "4-12",
+      "work": "Λήθη",
+      "room": 4,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_1.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Οι ψυχές και ο θρηνών αποτελούν γενικευμένες λυρικές μορφές, όχι εξατομικευμένους χαρακτήρες. Η υποθετική επιστροφή της μνήμης ήδη εξετάζεται στη δομή του σονέτου.",
+      "relatedQuestions": [
+        "v3-lethe-01",
+        "v3-lethe-02",
+        "v3-lethe-05",
+        "v3-lethe-07",
+        "v3-lethe-advanced-01"
+      ]
+    },
+    {
+      "entryId": "4-13",
+      "work": "Μούχρωμα",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_2.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η ψυχή και το σούρουπο συνδέονται συμβολικά με μνήμη και φθορά. Δεν τεκμηριώνεται ειδική κοινωνική ομάδα ή αναπτυγμένο πρόσωπο· αποφεύγεται διπλασιασμός της εξέτασης της λυρικής φωνής.",
+      "relatedQuestions": [
+        "v3-dusk-advanced-02",
+        "v3-mavilis-dusk-01",
+        "v3-mavilis-dusk-02",
+        "v3-mavilis-dusk-05"
+      ]
+    },
+    {
+      "entryId": "4-13",
+      "work": "Μούχρωμα",
+      "room": 4,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_2.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η ψυχή και το σούρουπο συνδέονται συμβολικά με μνήμη και φθορά. Δεν τεκμηριώνεται ειδική κοινωνική ομάδα ή αναπτυγμένο πρόσωπο· αποφεύγεται διπλασιασμός της εξέτασης της λυρικής φωνής.",
+      "relatedQuestions": [
+        "v3-dusk-advanced-02",
+        "v3-mavilis-dusk-01",
+        "v3-mavilis-dusk-02",
+        "v3-mavilis-dusk-05"
+      ]
+    },
+    {
+      "entryId": "4-13",
+      "work": "Μούχρωμα",
+      "room": 8,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_2.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η ψυχή και το σούρουπο συνδέονται συμβολικά με μνήμη και φθορά. Δεν τεκμηριώνεται ειδική κοινωνική ομάδα ή αναπτυγμένο πρόσωπο· αποφεύγεται διπλασιασμός της εξέτασης της λυρικής φωνής.",
+      "relatedQuestions": [
+        "v3-dusk-advanced-02",
+        "v3-mavilis-dusk-01",
+        "v3-mavilis-dusk-02",
+        "v3-mavilis-dusk-05"
+      ]
+    },
+    {
+      "entryId": "5-01",
+      "work": "Επιστολή προς τον βασιλέα της Ελλάδος Όθωνα",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_1.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η έμμετρη επιστολή είναι δημόσια προσφώνηση και ποιητική επισκόπηση. Η επικοινωνιακή περίσταση ήδη εξετάζεται, χωρίς να χρειάζεται κατηγορία αφηγηματικής εστίασης.",
+      "relatedQuestions": [
+        "v3-soutsos-01",
+        "v3-soutsos-02",
+        "v3-soutsos-04",
+        "v3-soutsos-05",
+        "v3-soutsos-07"
+      ]
+    },
+    {
+      "entryId": "5-04",
+      "work": "Ασμάτιον",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_4.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η απιστία της γυναίκας αποτελεί γενικευτική θέση του λυρικού ομιλητή, ήδη κριτικά εξεταζόμενη ως στερεότυπο· δεν αντιμετωπίζεται ως ουδέτερος χαρακτηρισμός συγκεκριμένης ηρωίδας.",
+      "relatedQuestions": [
+        "v3-asma-advanced-01",
+        "v3-asma-advanced-02",
+        "v3-paparrigopoulos-01",
+        "v3-paparrigopoulos-02",
+        "v3-paparrigopoulos-04",
+        "v3-paparrigopoulos-06"
+      ]
+    },
+    {
+      "entryId": "5-04",
+      "work": "Ασμάτιον",
+      "room": 4,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_4.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η απιστία της γυναίκας αποτελεί γενικευτική θέση του λυρικού ομιλητή, ήδη κριτικά εξεταζόμενη ως στερεότυπο· δεν αντιμετωπίζεται ως ουδέτερος χαρακτηρισμός συγκεκριμένης ηρωίδας.",
+      "relatedQuestions": [
+        "v3-asma-advanced-01",
+        "v3-asma-advanced-02",
+        "v3-paparrigopoulos-01",
+        "v3-paparrigopoulos-02",
+        "v3-paparrigopoulos-04",
+        "v3-paparrigopoulos-06"
+      ]
+    },
+    {
+      "entryId": "5-05",
+      "work": "Το άσμα του Ορφέως",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_5.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Ο ναύτης, ο πλάνης και οι συγγενείς λειτουργούν ως γενικευμένοι φορείς νόστου. Η στάση και τα συναισθήματα ήδη εξετάζονται χωρίς αναγκαστική εξατομίκευση χαρακτήρων ή αφηγητή.",
+      "relatedQuestions": [
+        "v3-vasileiadis-01",
+        "v3-vasileiadis-02",
+        "v3-vasileiadis-05",
+        "v3-vasileiadis-07"
+      ]
+    },
+    {
+      "entryId": "5-05",
+      "work": "Το άσμα του Ορφέως",
+      "room": 4,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_5.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Ο ναύτης, ο πλάνης και οι συγγενείς λειτουργούν ως γενικευμένοι φορείς νόστου. Η στάση και τα συναισθήματα ήδη εξετάζονται χωρίς αναγκαστική εξατομίκευση χαρακτήρων ή αφηγητή.",
+      "relatedQuestions": [
+        "v3-vasileiadis-01",
+        "v3-vasileiadis-02",
+        "v3-vasileiadis-05",
+        "v3-vasileiadis-07"
+      ]
+    },
+    {
+      "entryId": "5-10",
+      "work": "Αθηναϊκοί περίπατοι",
+      "room": 1,
+      "decision": "question_added",
+      "questionId": "v3-rc5-5-10-1",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE10_1.html",
+      "basis": "Παράγραφοι για την Πλάκα και τη μαρτυρία του καθηγητή",
+      "reason": "Η πρωτοπρόσωπη εμπειρία και η επώνυμη ως προς την ιδιότητα προφορική μαρτυρία αποτελούν διαφορετικά στηρίγματα του σχολιασμού. Δεν πρόκειται για παντογνώστη μυθοπλαστικό αφηγητή.",
+      "relatedQuestions": [
+        "v3-enrich21-5-10-2",
+        "v3-enrich21-5-10-3",
+        "v3-roidis-walks-01",
+        "v3-roidis-walks-02",
+        "v3-roidis-walks-05",
+        "v3-roidis-walks-06",
+        "v3-rc5-5-10-4"
+      ]
+    },
+    {
+      "entryId": "5-10",
+      "work": "Αθηναϊκοί περίπατοι",
+      "room": 4,
+      "decision": "question_added",
+      "questionId": "v3-rc5-5-10-4",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE10_1.html",
+      "basis": "Παράγραφος μετά τη σύνδεση υγιών πνευμόνων και ισχυρών μυώνων",
+      "reason": "Η πρόταση αξιοποιεί σατιρικά την ένταση του αθλητικού ενθουσιασμού και την ανοχή στην ακαθαρσία. Το γνώρισμα προκύπτει από την αντιπαραβολή προτεραιοτήτων.",
+      "relatedQuestions": [
+        "v3-enrich21-5-10-2",
+        "v3-enrich21-5-10-3",
+        "v3-roidis-walks-01",
+        "v3-roidis-walks-02",
+        "v3-roidis-walks-05",
+        "v3-roidis-walks-06",
+        "v3-rc5-5-10-4"
+      ]
+    },
+    {
+      "entryId": "6-03",
+      "work": "Σονέτο",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexF2.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Το σονέτο εγκωμιάζει τη μορφή της αγαπημένης μέσω λυρικής φωνής. Δεν προστίθεται επαναληπτική ερώτηση που απλώς μετονομάζει τη φωνή σε εστίαση.",
+      "relatedQuestions": [
+        "v3-petrarch-01",
+        "v3-petrarch-02",
+        "v3-petrarch-04",
+        "v3-petrarch-05",
+        "v3-petrarch-07"
+      ]
+    },
+    {
+      "entryId": "6-05",
+      "work": "Περί φιλίας",
+      "room": 1,
+      "decision": "question_added",
+      "questionId": "v3-rc5-6-05-1",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexF4.html",
+      "basis": "Ιστορία Ευδαμίδα, μετά την ανάγνωση της διαθήκης",
+      "reason": "Ο Μονταίν ενσωματώνει ένα αρχαίο περιστατικό ως παράδειγμα. Ο λόγος του αναφέρει τα συναισθήματα των άλλων, χωρίς συμμετοχή του στο περιστατικό ή αλλαγή αφηγητή στον Αρεταίο.",
+      "relatedQuestions": [
+        "v3-enrich21-6-05-1",
+        "v3-enrich21-6-05-2",
+        "v3-montaigne-01",
+        "v3-montaigne-02",
+        "v3-montaigne-05",
+        "v3-montaigne-06"
+      ]
+    },
+    {
+      "entryId": "7-01",
+      "work": "Το πανηγύρι στα σπάρτα",
+      "room": 1,
+      "decision": "question_added",
+      "questionId": "v3-rc5-7-01-1",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG1_1.html",
+      "basis": "Σκηνή πτώσης, επανάληψη του νιώθω",
+      "reason": "Οι αισθήσεις αποδίδονται από το ίδιο το υποκείμενο που υφίσταται τη δοκιμασία. Δεν δίνεται αντίστοιχη πρόσβαση στη συνείδηση της αγαπημένης.",
+      "relatedQuestions": [
+        "v3-rc5-7-01-8",
+        "v3-palamas-sparta-01",
+        "v3-palamas-sparta-02",
+        "v3-palamas-sparta-04",
+        "v3-palamas-sparta-06"
+      ]
+    },
+    {
+      "entryId": "7-01",
+      "work": "Το πανηγύρι στα σπάρτα",
+      "room": 8,
+      "decision": "question_added",
+      "questionId": "v3-rc5-7-01-8",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG1_1.html",
+      "basis": "Κατακλείδα της δοκιμασίας, πριν από την παρένθετη επίκληση στην αγαπημένη",
+      "reason": "Η αναφορά στον κόσμο υπερβαίνει το ατομικό πάθος, αλλά δεν δικαιολογεί αυθαίρετη ταύτιση με συγκεκριμένη τάξη ή ιστορικό κίνημα.",
+      "relatedQuestions": [
+        "v3-rc5-7-01-8",
+        "v3-palamas-sparta-01",
+        "v3-palamas-sparta-02",
+        "v3-palamas-sparta-04",
+        "v3-palamas-sparta-06"
+      ]
+    },
+    {
+      "entryId": "7-02",
+      "work": "Ο δωδεκάλογος του γύφτου",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG1_2.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η προφητική προσφώνηση προς Χώρα και Ψυχή χρησιμοποιεί αλληγορία. Δεν μετατρέπονται οι προσωποποιήσεις σε ψυχολογικά πρόσωπα, ούτε η προφητεία σε βεβαιωμένη αφηγηματική γνώση.",
+      "relatedQuestions": [
+        "v3-palamas-prophetic-01",
+        "v3-palamas-prophetic-02",
+        "v3-palamas-prophetic-05",
+        "v3-palamas-prophetic-07"
+      ]
+    },
+    {
+      "entryId": "7-02",
+      "work": "Ο δωδεκάλογος του γύφτου",
+      "room": 4,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG1_2.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η προφητική προσφώνηση προς Χώρα και Ψυχή χρησιμοποιεί αλληγορία. Δεν μετατρέπονται οι προσωποποιήσεις σε ψυχολογικά πρόσωπα, ούτε η προφητεία σε βεβαιωμένη αφηγηματική γνώση.",
+      "relatedQuestions": [
+        "v3-palamas-prophetic-01",
+        "v3-palamas-prophetic-02",
+        "v3-palamas-prophetic-05",
+        "v3-palamas-prophetic-07"
+      ]
+    },
+    {
+      "entryId": "7-03",
+      "work": "Σατιρικά γυμνάσματα",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG1_3.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Οι συνθηματικές φωνές και η σατιρική θέση ήδη διακρίνονται. Η νέα ερώτηση εστίασης θα επανέλαβε το ίδιο αντικείμενο χωρίς αυτοτελή αφηγηματική σκηνή.",
+      "relatedQuestions": [
+        "v3-palamas-satire-01",
+        "v3-palamas-satire-02",
+        "v3-palamas-satire-04",
+        "v3-palamas-satire-05",
+        "v3-palamas-satire-07"
+      ]
+    },
+    {
+      "entryId": "7-04",
+      "work": "Πατρίδες – Σαν των Φαιάκων το καράβι",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexG1_4.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Οι νοερές πατρίδες συγκροτούν ποιητική αυτοεικόνα, όχι ιστορία διαφορετικών προσώπων. Η φωνή, η πολυπλοκότητα και τα γεωγραφικά στερεότυπα ήδη εξετάζονται.",
+      "relatedQuestions": [
+        "v3-supplement-7-04-8",
+        "v3-palamas-phaeacians-01",
+        "v3-palamas-phaeacians-02",
+        "v3-palamas-phaeacians-05"
+      ]
+    },
+    {
+      "entryId": "7-04",
+      "work": "Πατρίδες – Σαν των Φαιάκων το καράβι",
+      "room": 4,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexG1_4.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Οι νοερές πατρίδες συγκροτούν ποιητική αυτοεικόνα, όχι ιστορία διαφορετικών προσώπων. Η φωνή, η πολυπλοκότητα και τα γεωγραφικά στερεότυπα ήδη εξετάζονται.",
+      "relatedQuestions": [
+        "v3-supplement-7-04-8",
+        "v3-palamas-phaeacians-01",
+        "v3-palamas-phaeacians-02",
+        "v3-palamas-phaeacians-05"
+      ]
+    },
+    {
+      "entryId": "7-05",
+      "work": "Πατρίδες – Πατρίδες! αέρας, γη",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG1_5.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η κοσμογονική επιστροφή στα στοιχεία και η ποιητική επιβίωση δεν προσδιορίζουν συγκεκριμένη κοινωνική διάκριση ή άλλον χαρακτήρα. Η αυτοπαρουσίαση ήδη καλύπτεται.",
+      "relatedQuestions": [
+        "v3-palamas-elements-01",
+        "v3-palamas-elements-02",
+        "v3-palamas-elements-05",
+        "v3-enrich22-7-05-1",
+        "v3-enrich22-7-05-3"
+      ]
+    },
+    {
+      "entryId": "7-05",
+      "work": "Πατρίδες – Πατρίδες! αέρας, γη",
+      "room": 4,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG1_5.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η κοσμογονική επιστροφή στα στοιχεία και η ποιητική επιβίωση δεν προσδιορίζουν συγκεκριμένη κοινωνική διάκριση ή άλλον χαρακτήρα. Η αυτοπαρουσίαση ήδη καλύπτεται.",
+      "relatedQuestions": [
+        "v3-palamas-elements-01",
+        "v3-palamas-elements-02",
+        "v3-palamas-elements-05",
+        "v3-enrich22-7-05-1",
+        "v3-enrich22-7-05-3"
+      ]
+    },
+    {
+      "entryId": "7-05",
+      "work": "Πατρίδες – Πατρίδες! αέρας, γη",
+      "room": 8,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG1_5.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η κοσμογονική επιστροφή στα στοιχεία και η ποιητική επιβίωση δεν προσδιορίζουν συγκεκριμένη κοινωνική διάκριση ή άλλον χαρακτήρα. Η αυτοπαρουσίαση ήδη καλύπτεται.",
+      "relatedQuestions": [
+        "v3-palamas-elements-01",
+        "v3-palamas-elements-02",
+        "v3-palamas-elements-05",
+        "v3-enrich22-7-05-1",
+        "v3-enrich22-7-05-3"
+      ]
+    },
+    {
+      "entryId": "7-06",
+      "work": "Αγορά",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG1_6.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η αυτοπροσφώνηση και η αποξένωση συγκροτούν λυρική αυτοπαρατήρηση. Οι υπάρχουσες ερωτήσεις φωνής, συναισθήματος και κοινωνικής διάστασης αποφεύγουν την αυθαίρετη διάσπαση σε δύο πρόσωπα.",
+      "relatedQuestions": [
+        "v3-palamas-agora-01",
+        "v3-palamas-agora-02",
+        "v3-palamas-agora-05",
+        "v3-palamas-agora-07"
+      ]
+    },
+    {
+      "entryId": "7-06",
+      "work": "Αγορά",
+      "room": 4,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG1_6.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η αυτοπροσφώνηση και η αποξένωση συγκροτούν λυρική αυτοπαρατήρηση. Οι υπάρχουσες ερωτήσεις φωνής, συναισθήματος και κοινωνικής διάστασης αποφεύγουν την αυθαίρετη διάσπαση σε δύο πρόσωπα.",
+      "relatedQuestions": [
+        "v3-palamas-agora-01",
+        "v3-palamas-agora-02",
+        "v3-palamas-agora-05",
+        "v3-palamas-agora-07"
+      ]
+    },
+    {
+      "entryId": "7-07",
+      "work": "Τα πρωτοβρόχια",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG2.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Το ζευγάρι εμφανίζεται ως συλλογική λυρική φωνή με κοινή επιθυμία ηρεμίας. Δεν αναπτύσσονται διαφορετικοί ατομικοί χαρακτήρες ή ανεξάρτητες εσωτερικές οπτικές.",
+      "relatedQuestions": [
+        "v3-enrich21-7-07-4",
+        "v3-supplement-7-07-8",
+        "v3-drosinis-01",
+        "v3-drosinis-02",
+        "v3-drosinis-05"
+      ]
+    },
+    {
+      "entryId": "7-07",
+      "work": "Τα πρωτοβρόχια",
+      "room": 4,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG2.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Το ζευγάρι εμφανίζεται ως συλλογική λυρική φωνή με κοινή επιθυμία ηρεμίας. Δεν αναπτύσσονται διαφορετικοί ατομικοί χαρακτήρες ή ανεξάρτητες εσωτερικές οπτικές.",
+      "relatedQuestions": [
+        "v3-enrich21-7-07-4",
+        "v3-supplement-7-07-8",
+        "v3-drosinis-01",
+        "v3-drosinis-02",
+        "v3-drosinis-05"
+      ]
+    },
+    {
+      "entryId": "7-09",
+      "work": "Ιθάκη",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG3_2.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η Ιθάκη απευθύνει προτροπές στον ταξιδιώτη. Η σχέση δεύτερου προσώπου και αποδέκτη ήδη εξετάζεται χωρίς αναγκαστική απόδοση τεχνικού τύπου αφηγητή.",
+      "relatedQuestions": [
+        "v3-ithaca-01",
+        "v3-ithaca-02",
+        "v3-ithaca-04",
+        "v3-ithaca-06",
+        "v3-ithaca-08"
+      ]
+    },
+    {
+      "entryId": "7-10",
+      "work": "Η σατραπεία",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexG3_3.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η προσφώνηση του απογοητευμένου προσώπου και η αντίφαση στάσης/πράξης ήδη εξετάζονται· δεν προστίθεται παραπλήσια ερώτηση που θα εκλάμβανε το δεύτερο πρόσωπο ως απόδειξη τύπου εστίασης.",
+      "relatedQuestions": [
+        "v3-satrapy-01",
+        "v3-satrapy-02",
+        "v3-satrapy-04",
+        "v3-satrapy-06",
+        "v3-satrapy-08"
+      ]
+    },
+    {
+      "entryId": "7-11",
+      "work": "Απολείπειν ο Θεός Αντώνιον",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG3_4.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Οι προτροπές προς τον Αντώνιο δεν αποτελούν αυτομάτως εξιστόρηση από αυτόπτη αφηγητή. Η επικοινωνιακή σχέση και η στάση στην απώλεια ήδη καλύπτονται.",
+      "relatedQuestions": [
+        "v3-antony-01",
+        "v3-antony-02",
+        "v3-antony-04",
+        "v3-antony-06",
+        "v3-supplement-7-11-8"
+      ]
+    },
+    {
+      "entryId": "7-15",
+      "work": "Στο Σταυραΐτό",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG4.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η αποστροφή στον σταυραϊτό και ο προσωποποιημένος πόθος υπηρετούν την επιθυμία ελευθερίας. Δεν προστίθεται ψυχολογικός χαρακτηρισμός του πτηνού ούτε διπλότυπη ερώτηση λυρικής φωνής.",
+      "relatedQuestions": [
+        "v3-enrich21-7-15-2",
+        "v3-krystallis-01",
+        "v3-krystallis-02",
+        "v3-krystallis-05",
+        "v3-supplement-7-15-8"
+      ]
+    },
+    {
+      "entryId": "7-15",
+      "work": "Στο Σταυραΐτό",
+      "room": 4,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG4.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η αποστροφή στον σταυραϊτό και ο προσωποποιημένος πόθος υπηρετούν την επιθυμία ελευθερίας. Δεν προστίθεται ψυχολογικός χαρακτηρισμός του πτηνού ούτε διπλότυπη ερώτηση λυρικής φωνής.",
+      "relatedQuestions": [
+        "v3-enrich21-7-15-2",
+        "v3-krystallis-01",
+        "v3-krystallis-02",
+        "v3-krystallis-05",
+        "v3-supplement-7-15-8"
+      ]
+    },
+    {
+      "entryId": "7-16",
+      "work": "Δε γυρεύω ξένο",
+      "room": 4,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG5.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η απροσδιόριστη απώλεια και η αδελφική προσφώνηση δεν παρέχουν ασφαλή ταυτότητα υπαιτίου, χαρακτήρα ή κοινωνικής ομάδας. Η ασάφεια αποτελεί ήδη αντικείμενο ερώτησης.",
+      "relatedQuestions": [
+        "v3-chatzopoulos-loss-01",
+        "v3-chatzopoulos-loss-02",
+        "v3-chatzopoulos-loss-05"
+      ]
+    },
+    {
+      "entryId": "7-16",
+      "work": "Δε γυρεύω ξένο",
+      "room": 8,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG5.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η απροσδιόριστη απώλεια και η αδελφική προσφώνηση δεν παρέχουν ασφαλή ταυτότητα υπαιτίου, χαρακτήρα ή κοινωνικής ομάδας. Η ασάφεια αποτελεί ήδη αντικείμενο ερώτησης.",
+      "relatedQuestions": [
+        "v3-chatzopoulos-loss-01",
+        "v3-chatzopoulos-loss-02",
+        "v3-chatzopoulos-loss-05"
+      ]
+    },
+    {
+      "entryId": "7-17",
+      "work": "Ήρθες",
+      "room": 4,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG5.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η ατμόσφαιρα υποδοχής και επικείμενης αναχώρησης δεν καθορίζει σταθερά χαρακτηριστικά ή κοινωνική θέση του αποδέκτη. Η περιορισμένη πληροφορία ήδη εξετάζεται.",
+      "relatedQuestions": [
+        "v3-chatzopoulos-arrival-01",
+        "v3-chatzopoulos-arrival-02",
+        "v3-chatzopoulos-arrival-05",
+        "v3-chatz-arrival-advanced-03"
+      ]
+    },
+    {
+      "entryId": "7-17",
+      "work": "Ήρθες",
+      "room": 8,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG5.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η ατμόσφαιρα υποδοχής και επικείμενης αναχώρησης δεν καθορίζει σταθερά χαρακτηριστικά ή κοινωνική θέση του αποδέκτη. Η περιορισμένη πληροφορία ήδη εξετάζεται.",
+      "relatedQuestions": [
+        "v3-chatzopoulos-arrival-01",
+        "v3-chatzopoulos-arrival-02",
+        "v3-chatzopoulos-arrival-05",
+        "v3-chatz-arrival-advanced-03"
+      ]
+    },
+    {
+      "entryId": "7-18",
+      "work": "Ο Μπαταριάς",
+      "room": 1,
+      "decision": "question_added",
+      "questionId": "v3-rc5-7-18-1",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexG6.html",
+      "basis": "Προσφώνηση του Μπαταριά κατά την έναρξη του τραγουδιού",
+      "reason": "Η αφήγηση μεταβαίνει από την παρουσίαση των προσώπων στην προσφώνηση του τραγουδιστή. Η ρητορική αποστροφή δεν αποτελεί από μόνη της τεκμήριο ομοδιηγητικής συμμετοχής.",
+      "relatedQuestions": [
+        "v3-malakasis-01",
+        "v3-malakasis-02",
+        "v3-malakasis-04",
+        "v3-malakasis-06",
+        "v3-malakasis-07"
+      ]
+    },
+    {
+      "entryId": "7-19",
+      "work": "Εστιάδες",
+      "room": 1,
+      "decision": "question_added",
+      "questionId": "v3-rc5-7-19-1",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG7.html",
+      "basis": "Σχολιαστική παρέμβαση μετά την εμφάνιση των Εστιάδων",
+      "reason": "Η σύγκριση με τη δική μας νιότη είναι σχόλιο που γεφυρώνει παρελθόν και παρόν. Δεν μετατρέπει τον αφηγητή σε πρόσωπο της αρχαίας ιστορίας.",
+      "relatedQuestions": [
+        "v3-griparis-01",
+        "v3-griparis-02",
+        "v3-griparis-04",
+        "v3-griparis-06",
+        "v3-griparis-08"
+      ]
+    },
+    {
+      "entryId": "7-20",
+      "work": "Το θέατρο",
+      "room": 4,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG8.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Οι θεατρίνοι είναι σκιές στο βλέμμα του ομιλητή, όχι εξατομικευμένα πρόσωπα. Η ασαφής παράσταση και τα όρια της οπτικής ήδη καλύπτονται.",
+      "relatedQuestions": [
+        "v3-porfyras-01",
+        "v3-porfyras-02",
+        "v3-porfyras-05",
+        "v3-supplement-7-20-8"
+      ]
+    },
+    {
+      "entryId": "7-22",
+      "work": "Πνευματικό εμβατήριο",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG9_2.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Το εμβατήριο συγκροτεί συλλογική αγωνιστική αποστροφή. Η συμμετοχή του ομιλητή ήδη εξετάζεται· δεν προστίθεται αφηγηματική ετικέτα σε προτρεπτικό λόγο.",
+      "relatedQuestions": [
+        "v3-sikelianos-march-01",
+        "v3-sikelianos-march-02",
+        "v3-sikelianos-march-04",
+        "v3-sikelianos-march-05",
+        "v3-sikelianos-march-07"
+      ]
+    },
+    {
+      "entryId": "7-23",
+      "work": "Δείπνος",
+      "room": 1,
+      "decision": "question_added",
+      "questionId": "v3-rc5-7-23-1",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG9_3.html",
+      "basis": "Μετάβαση από την περιγραφή του δείπνου στην εσωτερική γαλήνη",
+      "reason": "Το πρώτο πληθυντικό συνδέει τον ομιλητή με τους συνδαιτυμόνες και δηλώνει το κοινό ψυχικό αποτέλεσμα της γαλήνης. Δεν παρατίθενται αυτοτελείς εσωτερικοί μονόλογοι όλων.",
+      "relatedQuestions": [
+        "v3-enrich21-7-23-2",
+        "v3-sikelianos-dinner-01",
+        "v3-sikelianos-dinner-02",
+        "v3-sikelianos-dinner-05",
+        "v3-supplement-7-23-8"
+      ]
+    },
+    {
+      "entryId": "7-24",
+      "work": "Ιερά Οδός",
+      "room": 4,
+      "decision": "question_added",
+      "questionId": "v3-rc5-7-24-4",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG9_4.html",
+      "basis": "Σκηνή εξαναγκασμού της μεγάλης αρκούδας μέσω του πόνου του μικρού",
+      "reason": "Η αλληλουχία βίαιου τραβήγματος, πόνου και αντίδρασης της μάνας τεκμηριώνει εξαναγκασμό. Ο χαρακτηρισμός στηρίζεται στην πράξη του συγκεκριμένου προσώπου και δεν γενικεύεται σε εθνοτική ομάδα.",
+      "relatedQuestions": [
+        "v3-sikelianos-iera-01",
+        "v3-sikelianos-iera-03",
+        "v3-sikelianos-iera-06",
+        "v3-sikelianos-iera-08",
+        "v3-rc5-7-24-4",
+        "v3-iera-deep-03"
+      ]
+    },
+    {
+      "entryId": "7-26",
+      "work": "Οι μοιραίοι",
+      "room": 1,
+      "decision": "question_added",
+      "questionId": "v3-rc5-7-26-1",
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexG10_1.html",
+      "basis": "Πέμπτη στροφή, διαδοχικές αποδόσεις ευθύνης και αναπάντητο ερώτημα",
+      "reason": "Η διαδοχή διαφορετικών εξηγήσεων καταλήγει σε ρητή αδυναμία απάντησης. Το κοινό βίωμα δεν συνεπάγεται πλήρη επίγνωση των κοινωνικών αιτίων.",
+      "relatedQuestions": [
+        "v3-fatalists-01",
+        "v3-fatalists-02",
+        "v3-fatalists-04",
+        "v3-fatalists-06",
+        "v3-fatalists-08"
+      ]
+    },
+    {
+      "entryId": "7-27",
+      "work": "Πάλι μεθυσμένος είσαι",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG10_2.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η μετάβαση δεύτερου/πρώτου προσώπου ήδη εξετάζεται ως ερμηνευτική δυνατότητα αυτοπροσφώνησης. Δεν επιβάλλεται βεβαιότητα για δύο ανεξάρτητους ομιλητές ή νέο επαναληπτικό ερώτημα.",
+      "relatedQuestions": [
+        "v3-drunk-01",
+        "v3-drunk-02",
+        "v3-drunk-04",
+        "v3-drunk-06",
+        "v3-drunk-07"
+      ]
+    },
+    {
+      "entryId": "7-28",
+      "work": "Το πέρασμά σου",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG10_3.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Ο απροσδιόριστος αποδέκτης και η συλλογική ανακούφιση/ματαίωση δεν τεκμηριώνουν σταθερό χαρακτήρα. Η λειτουργία της συλλογικής φωνής ήδη καλύπτεται.",
+      "relatedQuestions": [
+        "v3-enrich21-7-28-4",
+        "v3-varnalis-passage-01",
+        "v3-varnalis-passage-02",
+        "v3-varnalis-passage-05",
+        "v3-supplement-7-28-8"
+      ]
+    },
+    {
+      "entryId": "7-28",
+      "work": "Το πέρασμά σου",
+      "room": 4,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG10_3.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Ο απροσδιόριστος αποδέκτης και η συλλογική ανακούφιση/ματαίωση δεν τεκμηριώνουν σταθερό χαρακτήρα. Η λειτουργία της συλλογικής φωνής ήδη καλύπτεται.",
+      "relatedQuestions": [
+        "v3-enrich21-7-28-4",
+        "v3-varnalis-passage-01",
+        "v3-varnalis-passage-02",
+        "v3-varnalis-passage-05",
+        "v3-supplement-7-28-8"
+      ]
+    },
+    {
+      "entryId": "7-29",
+      "work": "Οι πόνοι της Παναγιάς",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG10_4.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Ο δραματικός μονόλογος της μάνας ήδη εξετάζεται ως φωνή, προαίσθημα και προβολή φροντίδας. Το προαίσθημα δεν βαφτίζεται αφηγηματική παντογνωσία.",
+      "relatedQuestions": [
+        "v3-mary-01",
+        "v3-mary-02",
+        "v3-mary-04",
+        "v3-mary-06",
+        "v3-mary-08"
+      ]
+    },
+    {
+      "entryId": "7-30",
+      "work": "Δυο λόγια",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG11.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Ο δοκιμιακός πρόλογος εξηγεί την επιλογή πρώτου προσώπου στο Ταξίδι μου· η εξήγηση ήδη εξετάζεται χωρίς να συγχέεται ο πρόλογος με την αφηγηματική πραγμάτωση του βιβλίου.",
+      "relatedQuestions": [
+        "v3-psycharis-01",
+        "v3-psycharis-02",
+        "v3-psycharis-04",
+        "v3-psycharis-05",
+        "v3-psycharis-06",
+        "v3-enrich22-7-30-2",
+        "v3-enrich22-7-30-3"
+      ]
+    },
+    {
+      "entryId": "7-31",
+      "work": "Το γλωσσικό ζήτημα κι η εκπαιδευτική μας αναγέννησις",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexG12.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Το απόσπασμα αναπτύσσει θέσεις για πολιτισμική ανταλλαγή και παιδεία. Οι συλλογικές έννοιες δεν μετατρέπονται σε αφηγηματικούς χαρακτήρες ή εσωτερικές οπτικές.",
+      "relatedQuestions": [
+        "v3-fotiadis-01",
+        "v3-fotiadis-02",
+        "v3-fotiadis-05",
+        "v3-fotiadis-06",
+        "v3-enrich22-7-31-3"
+      ]
+    },
+    {
+      "entryId": "7-31",
+      "work": "Το γλωσσικό ζήτημα κι η εκπαιδευτική μας αναγέννησις",
+      "room": 4,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexG12.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Το απόσπασμα αναπτύσσει θέσεις για πολιτισμική ανταλλαγή και παιδεία. Οι συλλογικές έννοιες δεν μετατρέπονται σε αφηγηματικούς χαρακτήρες ή εσωτερικές οπτικές.",
+      "relatedQuestions": [
+        "v3-fotiadis-01",
+        "v3-fotiadis-02",
+        "v3-fotiadis-05",
+        "v3-fotiadis-06",
+        "v3-enrich22-7-31-3"
+      ]
+    },
+    {
+      "entryId": "7-32",
+      "work": "Το Ανθρωπιστικό Ιδανικό",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexG13.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Ο ορισμός του ανθρωπιστικού ιδανικού είναι δοκιμιακή ανάπτυξη με προτεινόμενο πρότυπο πολίτη. Δεν χρειάζεται τεχνικός τύπος εστίασης για τη συγγραφική θέση.",
+      "relatedQuestions": [
+        "v3-delmouzos-01",
+        "v3-delmouzos-02",
+        "v3-delmouzos-04",
+        "v3-delmouzos-05",
+        "v3-delmouzos-06",
+        "v3-enrich22-7-32-3"
+      ]
+    },
+    {
+      "entryId": "7-33",
+      "work": "Δημιουργικός Ιστορισμός",
+      "room": 1,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG14.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η ιστορική και κοινωνική επιχειρηματολογία διακρίνει συλλογικές τάσεις. Δεν είναι αφήγηση με ατομικούς χαρακτήρες· η οπτική και τα κίνητρα εξετάζονται ήδη στις θέσεις και στις αξίες.",
+      "relatedQuestions": [
+        "v3-glinos-01",
+        "v3-glinos-02",
+        "v3-glinos-06",
+        "v3-enrich22-7-33-1",
+        "v3-enrich22-7-33-2"
+      ]
+    },
+    {
+      "entryId": "7-33",
+      "work": "Δημιουργικός Ιστορισμός",
+      "room": 4,
+      "decision": "no_separate_question_added",
+      "questionId": null,
+      "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexG14.html",
+      "basis": "Ανθολογούμενο απόσπασμα και υπάρχουσες ερωτήσεις φωνής, δομής, συναισθήματος ή αξιών",
+      "reason": "Η ιστορική και κοινωνική επιχειρηματολογία διακρίνει συλλογικές τάσεις. Δεν είναι αφήγηση με ατομικούς χαρακτήρες· η οπτική και τα κίνητρα εξετάζονται ήδη στις θέσεις και στις αξίες.",
+      "relatedQuestions": [
+        "v3-glinos-01",
+        "v3-glinos-02",
+        "v3-glinos-06",
+        "v3-enrich22-7-33-1",
+        "v3-enrich22-7-33-2"
+      ]
+    }
+  ]
+}

@@ -60,13 +60,14 @@ passage=function(q){
   const title=esc(r.locator||'Σχολικό κείμενο');
   const heading=esc([r.author,r.work].filter(Boolean).join(' — '));
   const selected=excerpts.filter(e=>e.url===r.url&&e.work===(r.work||canonical.work));
-  const blocks=selected.map(e=>'<figure style="margin:.65em 0"><blockquote class="quote v3-excerpt" style="white-space:pre-wrap;overflow-wrap:anywhere;margin:.25em 0">'+esc(e.text)+'</blockquote><figcaption class="source">Αυτούσιο χωρίο · '+esc(e.locator)+'</figcaption></figure>').join('');
+  const blocks=selected.map(e=>'<figure style="margin:.65em 0"><blockquote class="quote v3-excerpt" style="white-space:pre-wrap;overflow-wrap:anywhere;margin:.25em 0">'+esc(e.text)+'</blockquote><figcaption class="source">'+(e.kind==='school_paratext'?'Σχολικό σημείωμα':'Αυτούσιο χωρίο')+' · '+esc(e.locator)+'</figcaption></figure>').join('');
   const verified=selected.find(e=>e.verifiedUrl&&v3SafeSource(e.verifiedUrl));
   const readingUrl=verified?verified.verifiedUrl:r.url;
   const link=v3SafeSource(readingUrl)?'<a target="_blank" rel="noopener noreferrer" href="'+esc(readingUrl)+'">'+title+'</a>':title;
   return '<section class="v3-reading-card" style="border:1px solid #8d7858;border-radius:8px;padding:.65em .8em;margin:.5em 0"><p class="source" style="margin:0 0 .35em"><strong>'+label+heading+'</strong></p>'+ (blocks||'<p class="source">Διάβασε το σχετικό χωρίο από το σχολικό ανθολόγιο.</p>')+(blocks?'<p class="source v3-context-note">Για τα πλήρη συμφραζόμενα, συμβουλεύσου το σχολικό κείμενο.</p>':'')+'<p class="source">Σχολικό ανθολόγιο: '+link+'</p></section>';
  }).join('');
- return '<div class="v3-reading" aria-label="Κείμενα προς μελέτη"><p class="source"><strong>Κείμενα προς μελέτη</strong></p>'+cards+'</div>';
+ const guide=!excerpts.length&&canonical.text?'<div class="note v3-reading-guide"><strong>Οδηγός ανάγνωσης</strong><p>'+esc(canonical.text)+'</p><p class="source">Ο οδηγός δεν είναι αυτούσιο απόσπασμα. Άνοιξε το σχολικό κείμενο από τον σύνδεσμο.</p></div>':'';
+ return '<div class="v3-reading" aria-label="Κείμενα προς μελέτη"><p class="source"><strong>Κείμενα προς μελέτη</strong></p>'+guide+cards+'</div>';
 };
 const v3OldMenu=menu;
 menu=function(){

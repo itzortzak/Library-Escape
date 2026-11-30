@@ -1,0 +1,6932 @@
+{
+  "total_questions": 1414,
+  "literary_questions": 1314,
+  "questions_with_excerpts": 1170,
+  "excerpt_records": 1723,
+  "comparative_with_excerpts": 80,
+  "reviewed_indicators_questions": 637,
+  "status_counts": {
+    "literal_match": 1723
+  },
+  "date": "2026-11-30",
+  "version": "3.0.0-rc.5",
+  "base_commit": "d5127a317a67155c875392ba3880b912feb58b05",
+  "coverage": {
+    "catalogue_entries": 115,
+    "covered_entries": 115,
+    "standalone_questions": 1214,
+    "comparative_participations": 200,
+    "standalone_skill_cells": 1082,
+    "combined_skill_cells": 1082,
+    "full_standalone_entries": 69,
+    "full_combined_entries": 69,
+    "missing_by_room": [
+      0,
+      42,
+      0,
+      0,
+      21,
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "missing_combined_by_room": [
+      0,
+      42,
+      0,
+      0,
+      21,
+      0,
+      0,
+      0,
+      5,
+      0
+    ],
+    "catalogue_drift": [],
+    "by_period": {
+      "Πρώτη περίοδος (10ος αι.–1453)": {
+        "entries": 21,
+        "questions": 215,
+        "standalone_skill_cells": 207,
+        "combined_skill_cells": 207
+      },
+      "Δεύτερη περίοδος (1453–1669)": {
+        "entries": 9,
+        "questions": 93,
+        "standalone_skill_cells": 86,
+        "combined_skill_cells": 86
+      },
+      "Τρίτη περίοδος (1669–1830)": {
+        "entries": 19,
+        "questions": 215,
+        "standalone_skill_cells": 182,
+        "combined_skill_cells": 182
+      },
+      "Επτανησιακή Σχολή": {
+        "entries": 14,
+        "questions": 149,
+        "standalone_skill_cells": 126,
+        "combined_skill_cells": 126
+      },
+      "Φαναριώτες και Ρομαντική Σχολή των Αθηνών": {
+        "entries": 12,
+        "questions": 125,
+        "standalone_skill_cells": 115,
+        "combined_skill_cells": 115
+      },
+      "Ξένη λογοτεχνία": {
+        "entries": 7,
+        "questions": 75,
+        "standalone_skill_cells": 69,
+        "combined_skill_cells": 69
+      },
+      "Νέα Αθηναϊκή Σχολή": {
+        "entries": 33,
+        "questions": 342,
+        "standalone_skill_cells": 297,
+        "combined_skill_cells": 297
+      }
+    },
+    "entries": [
+      {
+        "id": "1-01",
+        "work": "Του νεκρού αδελφού",
+        "author": "Δημοτικό τραγούδι",
+        "period": "Πρώτη περίοδος (10ος αι.–1453)",
+        "standalone": 10,
+        "comparative": 6,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          2,
+          1,
+          1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          6,
+          4,
+          0
+        ],
+        "genres": [
+          "παραλογή"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "1-02",
+        "work": "Της νύφης που κακοπάθησε",
+        "author": "Δημοτικό τραγούδι",
+        "period": "Πρώτη περίοδος (10ος αι.–1453)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          4,
+          4
+        ],
+        "genres": [
+          "παραλογή"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "1-03",
+        "work": "Η αρπαγή της γυναίκας του Διγενή",
+        "author": "Δημοτικό τραγούδι",
+        "period": "Πρώτη περίοδος (10ος αι.–1453)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          5,
+          3
+        ],
+        "genres": [
+          "ακριτικό τραγούδι"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "1-04",
+        "work": "Ο γιος της χήρας",
+        "author": "Δημοτικό τραγούδι",
+        "period": "Πρώτη περίοδος (10ος αι.–1453)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          5,
+          3
+        ],
+        "genres": [
+          "ακριτικό τραγούδι"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "1-05",
+        "work": "Ο αιχμάλωτον",
+        "author": "Δημοτικό τραγούδι",
+        "period": "Πρώτη περίοδος (10ος αι.–1453)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          4,
+          5
+        ],
+        "genres": [
+          "ακριτικό τραγούδι"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "1-06",
+        "work": "Γιατί είναι μαύρα τα βουνά",
+        "author": "Δημοτικό τραγούδι",
+        "period": "Πρώτη περίοδος (10ος αι.–1453)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          5,
+          3
+        ],
+        "genres": [
+          "τραγούδι του Κάτω Κόσμου"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "1-07",
+        "work": "Ήλιε μου και τρισήλιε μου",
+        "author": "Δημοτικό τραγούδι",
+        "period": "Πρώτη περίοδος (10ος αι.–1453)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          5,
+          3
+        ],
+        "genres": [
+          "τραγούδι του Κάτω Κόσμου"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "1-08",
+        "work": "Η λυγερή στον Άδη",
+        "author": "Δημοτικό τραγούδι",
+        "period": "Πρώτη περίοδος (10ος αι.–1453)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          5,
+          3
+        ],
+        "genres": [
+          "τραγούδι του Κάτω Κόσμου"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "1-09",
+        "work": "Το κρούσος της Αντριανούπολης",
+        "author": "Δημοτικό τραγούδι",
+        "period": "Πρώτη περίοδος (10ος αι.–1453)",
+        "standalone": 12,
+        "comparative": 2,
+        "skills": [
+          1,
+          0,
+          2,
+          2,
+          0,
+          2,
+          1,
+          1,
+          1,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          2,
+          2,
+          0,
+          2,
+          1,
+          1,
+          1,
+          2
+        ],
+        "comparative_skills": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          4,
+          6,
+          2
+        ],
+        "genres": [
+          "ιστορικό τραγούδι",
+          "ιστορικό δημοτικό τραγούδι"
+        ],
+        "missing_standalone_skills": [
+          1,
+          4
+        ],
+        "missing_including_comparative": [
+          1,
+          4
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "1-10",
+        "work": "Πάρθεν η Ρωμανία",
+        "author": "Δημοτικό τραγούδι",
+        "period": "Πρώτη περίοδος (10ος αι.–1453)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          6,
+          2
+        ],
+        "genres": [
+          "ιστορικό τραγούδι"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "1-11",
+        "work": "Οι σκλάβοι των Μπαρμπαρέσων",
+        "author": "Δημοτικό τραγούδι",
+        "period": "Πρώτη περίοδος (10ος αι.–1453)",
+        "standalone": 13,
+        "comparative": 4,
+        "skills": [
+          1,
+          0,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          2
+        ],
+        "comparative_skills": [
+          2,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          4,
+          8,
+          1
+        ],
+        "genres": [
+          "ιστορικό δημοτικό τραγούδι"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "1-12",
+        "work": "Της Δέσπως",
+        "author": "Δημοτικό τραγούδι",
+        "period": "Πρώτη περίοδος (10ος αι.–1453)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          5,
+          3
+        ],
+        "genres": [
+          "ιστορικό τραγούδι"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "1-13",
+        "work": "Της Πάργας",
+        "author": "Δημοτικό τραγούδι",
+        "period": "Πρώτη περίοδος (10ος αι.–1453)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          5,
+          3
+        ],
+        "genres": [
+          "ιστορικό τραγούδι",
+          "ιστορικό δημοτικό τραγούδι"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "1-14",
+        "work": "Της νύχτας οι αρματολοί",
+        "author": "Δημοτικό τραγούδι",
+        "period": "Πρώτη περίοδος (10ος αι.–1453)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          5,
+          3
+        ],
+        "genres": [
+          "κλέφτικο τραγούδι",
+          "κλέφτικο δημοτικό τραγούδι"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "1-15",
+        "work": "Των Κολοκοτρωναίων",
+        "author": "Δημοτικό τραγούδι",
+        "period": "Πρώτη περίοδος (10ος αι.–1453)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          3,
+          5,
+          2
+        ],
+        "genres": [
+          "κλέφτικο τραγούδι",
+          "κλέφτικο δημοτικό τραγούδι"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "1-16",
+        "work": "Των Κοντογιανναίων",
+        "author": "Δημοτικό τραγούδι",
+        "period": "Πρώτη περίοδος (10ος αι.–1453)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          3,
+          5,
+          2
+        ],
+        "genres": [
+          "κλέφτικο τραγούδι – θρήνος"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "1-17",
+        "work": "Το έπος του Διγενή Ακρίτα – Ο θάνατος τον πολεμά",
+        "author": "Ανώνυμος",
+        "period": "Πρώτη περίοδος (10ος αι.–1453)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          3,
+          5,
+          2
+        ],
+        "genres": [
+          "ακριτικό έπος",
+          "επικό ποίημα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "1-18",
+        "work": "Πτωχοπροδρομικά – μάθε το τσαγκάρην το παιδίν σου",
+        "author": "Ανώνυμος",
+        "period": "Πρώτη περίοδος (10ος αι.–1453)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          6,
+          2
+        ],
+        "genres": [
+          "σατιρικό ποίημα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "1-19",
+        "work": "Λίβιστρος και Ροδάμνη – Άγουρος ποθοφλόγιστος",
+        "author": "Ανώνυμος",
+        "period": "Πρώτη περίοδος (10ος αι.–1453)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          5,
+          4
+        ],
+        "genres": [
+          "έμμετρο ιπποτικό μυθιστόρημα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "1-20",
+        "work": "Χρονικό",
+        "author": "Γεώργιος Φραντζής",
+        "period": "Πρώτη περίοδος (10ος αι.–1453)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          3,
+          4,
+          3
+        ],
+        "genres": [
+          "ιστοριογραφικός λόγος",
+          "ιστοριογραφική δημηγορία"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "1-21",
+        "work": "Το ανακάλημα της Κωνσταντινόπολης",
+        "author": "Ανώνυμος",
+        "period": "Πρώτη περίοδος (10ος αι.–1453)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          6,
+          2
+        ],
+        "genres": [
+          "λόγιος θρήνος"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "2-01",
+        "work": "Καταλόγια – Αν ήξευρα, κυράτσα μου",
+        "author": "Ανώνυμος",
+        "period": "Δεύτερη περίοδος (1453–1669)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          6,
+          2
+        ],
+        "genres": [
+          "ερωτική ποίηση"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "2-02",
+        "work": "Κυπριακά – Πάγω",
+        "author": "Ανώνυμος",
+        "period": "Δεύτερη περίοδος (1453–1669)",
+        "standalone": 9,
+        "comparative": 0,
+        "skills": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          4,
+          3
+        ],
+        "genres": [
+          "σονέτο"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "2-03",
+        "work": "Απόκοπος – Ειπέ μας αν κρατεί ουρανός",
+        "author": "Μπεργαδής",
+        "period": "Δεύτερη περίοδος (1453–1669)",
+        "standalone": 10,
+        "comparative": 4,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          5,
+          3
+        ],
+        "genres": [
+          "έμμετρη ονειρική αφήγηση"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "2-04",
+        "work": "Ροδολίνος – Χορικό της Γ΄ πράξης",
+        "author": "Ιωάννης Ανδρέας Τρώιλος",
+        "period": "Δεύτερη περίοδος (1453–1669)",
+        "standalone": 12,
+        "comparative": 0,
+        "skills": [
+          1,
+          0,
+          2,
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          2,
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          3,
+          6,
+          3
+        ],
+        "genres": [
+          "τραγικό χορικό – σονέτο"
+        ],
+        "missing_standalone_skills": [
+          1,
+          4
+        ],
+        "missing_including_comparative": [
+          1,
+          4
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "2-05",
+        "work": "Κατζούρμπος",
+        "author": "Γεώργιος Χορτάτσης",
+        "period": "Δεύτερη περίοδος (1453–1669)",
+        "standalone": 10,
+        "comparative": 4,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          3,
+          5,
+          2
+        ],
+        "genres": [
+          "κωμωδία"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "2-06",
+        "work": "Ερωφίλη – Πράξη Γ΄, σκηνή Ε΄",
+        "author": "Γεώργιος Χορτάτσης",
+        "period": "Δεύτερη περίοδος (1453–1669)",
+        "standalone": 12,
+        "comparative": 4,
+        "skills": [
+          1,
+          0,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "comparative_skills": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        "levels": [
+          5,
+          5,
+          2
+        ],
+        "genres": [
+          "τραγωδία – χορικό",
+          "δράμα"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "2-07",
+        "work": "Η θυσία του Αβραάμ",
+        "author": "Βιτσέντζος Κορνάρος (αποδιδόμενο έργο)",
+        "period": "Δεύτερη περίοδος (1453–1669)",
+        "standalone": 10,
+        "comparative": 6,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "levels": [
+          3,
+          6,
+          1
+        ],
+        "genres": [
+          "θρησκευτικό δράμα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "2-08",
+        "work": "Ερωτόκριτος – Μονομαχία Κρητικού και Καραμανίτη",
+        "author": "Βιτσέντζος Κορνάρος",
+        "period": "Δεύτερη περίοδος (1453–1669)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          5,
+          3
+        ],
+        "genres": [
+          "έμμετρο μυθιστόρημα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "2-09",
+        "work": "Ερωτόκριτος – Ήρθεν η ώρα κι ο καιρός",
+        "author": "Βιτσέντζος Κορνάρος",
+        "period": "Δεύτερη περίοδος (1453–1669)",
+        "standalone": 10,
+        "comparative": 6,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          1,
+          1,
+          1,
+          2,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "levels": [
+          2,
+          4,
+          4
+        ],
+        "genres": [
+          "έμμετρο μυθιστόρημα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "3-01",
+        "work": "Φυλλάδα του Μεγαλέξανδρου – Περί των τόπων του σκότους",
+        "author": "Ανώνυμος",
+        "period": "Τρίτη περίοδος (1669–1830)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          5,
+          3
+        ],
+        "genres": [
+          "λαϊκή αφήγηση"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "3-02",
+        "work": "Χρονικό του Γαλαξιδιού",
+        "author": "Ευθύμιος (ιερομόναχος)",
+        "period": "Τρίτη περίοδος (1669–1830)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          6,
+          3
+        ],
+        "genres": [
+          "χρονικό"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "3-03",
+        "work": "Περί φθόνου",
+        "author": "Ηλίας Μηνιάτης",
+        "period": "Τρίτη περίοδος (1669–1830)",
+        "standalone": 13,
+        "comparative": 0,
+        "skills": [
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "excerpt_skills": [
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          9,
+          3
+        ],
+        "genres": [
+          "εκκλησιαστική ρητορική"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "3-04",
+        "work": "Από τις Διδαχές",
+        "author": "Κοσμάς Αιτωλός",
+        "period": "Τρίτη περίοδος (1669–1830)",
+        "standalone": 12,
+        "comparative": 4,
+        "skills": [
+          1,
+          0,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1
+        ],
+        "levels": [
+          4,
+          6,
+          2
+        ],
+        "genres": [
+          "εκκλησιαστική ρητορική"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "3-05",
+        "work": "Από τη χρεία να οδηγούμαστε εις τα αναγκαία",
+        "author": "Δημήτριος Καταρτζής",
+        "period": "Τρίτη περίοδος (1669–1830)",
+        "standalone": 12,
+        "comparative": 4,
+        "skills": [
+          1,
+          0,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "levels": [
+          2,
+          7,
+          3
+        ],
+        "genres": [
+          "παιδαγωγικό δοκίμιο"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "3-06",
+        "work": "Η επαναστατική προκήρυξη",
+        "author": "Ρήγας Βελεστινλής",
+        "period": "Τρίτη περίοδος (1669–1830)",
+        "standalone": 12,
+        "comparative": 0,
+        "skills": [
+          1,
+          0,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          6,
+          4
+        ],
+        "genres": [
+          "πολιτική προκήρυξη"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "3-07",
+        "work": "Ελληνική Νομαρχία – Η εφεύρεσις των χρημάτων",
+        "author": "Ανώνυμος",
+        "period": "Τρίτη περίοδος (1669–1830)",
+        "standalone": 9,
+        "comparative": 0,
+        "skills": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          4,
+          3
+        ],
+        "genres": [
+          "πολιτικό δοκίμιο"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "3-08",
+        "work": "Η κηδεία του Βολταίρου",
+        "author": "Αδαμάντιος Κοραής",
+        "period": "Τρίτη περίοδος (1669–1830)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          5,
+          4
+        ],
+        "genres": [
+          "επιστολή"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "3-09",
+        "work": "Αδελφική διδασκαλία – Όσοι προΐστασθε των Γραικών",
+        "author": "Αδαμάντιος Κοραής",
+        "period": "Τρίτη περίοδος (1669–1830)",
+        "standalone": 12,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          7,
+          3
+        ],
+        "genres": [
+          "πολεμικό δοκίμιο"
+        ],
+        "missing_standalone_skills": [
+          4
+        ],
+        "missing_including_comparative": [
+          4
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "3-10",
+        "work": "Επιστολή στον Αθανάσιο Ψαλίδα",
+        "author": "Ιωάννης Βηλαράς",
+        "period": "Τρίτη περίοδος (1669–1830)",
+        "standalone": 12,
+        "comparative": 6,
+        "skills": [
+          1,
+          0,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "comparative_skills": [
+          1,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "levels": [
+          1,
+          7,
+          4
+        ],
+        "genres": [
+          "επιστολή – γλωσσικό δοκίμιο"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "3-11",
+        "work": "Έρωτος αποτελέσματα – Η Ελενίτσα",
+        "author": "Ανώνυμος",
+        "period": "Τρίτη περίοδος (1669–1830)",
+        "standalone": 13,
+        "comparative": 0,
+        "skills": [
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "excerpt_skills": [
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          3,
+          5,
+          5
+        ],
+        "genres": [
+          "ηθικοερωτική πεζογραφία",
+          "πεζογραφία"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "3-12",
+        "work": "Σαν πεταλούδα στη φωτιά",
+        "author": "Ιωάννης Βηλαράς",
+        "period": "Τρίτη περίοδος (1669–1830)",
+        "standalone": 12,
+        "comparative": 0,
+        "skills": [
+          2,
+          0,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          2,
+          0,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          3,
+          7,
+          2
+        ],
+        "genres": [
+          "ερωτικό ποίημα"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "3-13",
+        "work": "Γιατρική παρηγορία",
+        "author": "Ιωάννης Βηλαράς",
+        "period": "Τρίτη περίοδος (1669–1830)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          3,
+          5,
+          2
+        ],
+        "genres": [
+          "σατιρικό αφηγηματικό ποίημα",
+          "σατιρικό ποίημα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "3-14",
+        "work": "Φαγοπότι",
+        "author": "Αθανάσιος Χριστόπουλος",
+        "period": "Τρίτη περίοδος (1669–1830)",
+        "standalone": 13,
+        "comparative": 0,
+        "skills": [
+          1,
+          0,
+          1,
+          3,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          1,
+          3,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          4,
+          7,
+          2
+        ],
+        "genres": [
+          "ανακρεοντικό ποίημα"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "3-15",
+        "work": "Οι φυλακές",
+        "author": "Παναγής Σκουζές",
+        "period": "Τρίτη περίοδος (1669–1830)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          3,
+          5,
+          2
+        ],
+        "genres": [
+          "απομνημονεύματα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "3-16",
+        "work": "Στη Χαλκίδα πρόσφυγες",
+        "author": "Παναγής Σκουζές",
+        "period": "Τρίτη περίοδος (1669–1830)",
+        "standalone": 10,
+        "comparative": 2,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "levels": [
+          3,
+          4,
+          3
+        ],
+        "genres": [
+          "απομνημονεύματα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "3-17",
+        "work": "Σκηνές από την έξοδο",
+        "author": "Νικόλαος Κασομούλης",
+        "period": "Τρίτη περίοδος (1669–1830)",
+        "standalone": 12,
+        "comparative": 4,
+        "skills": [
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "levels": [
+          1,
+          5,
+          6
+        ],
+        "genres": [
+          "απομνημονεύματα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "3-18",
+        "work": "Η μάχη στο Βαλτέτσι",
+        "author": "Θεόδωρος Κολοκοτρώνης",
+        "period": "Τρίτη περίοδος (1669–1830)",
+        "standalone": 13,
+        "comparative": 4,
+        "skills": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "comparative_skills": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "levels": [
+          1,
+          9,
+          3
+        ],
+        "genres": [
+          "προφορικά απομνημονεύματα",
+          "απομνημονεύματα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "3-19",
+        "work": "Τέτοι’ αρετή έχουν, τέτοια φώτα μάς δίνουν",
+        "author": "Μακρυγιάννης",
+        "period": "Τρίτη περίοδος (1669–1830)",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          5,
+          3
+        ],
+        "genres": [
+          "απομνημονεύματα – πολιτικός σχολιασμός"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "4-01",
+        "work": "Ο φιλόπατρις",
+        "author": "Ανδρέας Κάλβος",
+        "period": "Επτανησιακή Σχολή",
+        "standalone": 13,
+        "comparative": 4,
+        "skills": [
+          1,
+          0,
+          1,
+          3,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          1,
+          3,
+          1,
+          1,
+          1,
+          2,
+          1,
+          2
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "levels": [
+          3,
+          8,
+          2
+        ],
+        "genres": [
+          "ωδή"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "4-02",
+        "work": "Εις Αγαρηνούς",
+        "author": "Ανδρέας Κάλβος",
+        "period": "Επτανησιακή Σχολή",
+        "standalone": 9,
+        "comparative": 0,
+        "skills": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          5,
+          3
+        ],
+        "genres": [
+          "ωδή"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "4-03",
+        "work": "Τα ηφαίστεια",
+        "author": "Ανδρέας Κάλβος",
+        "period": "Επτανησιακή Σχολή",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          6,
+          3
+        ],
+        "genres": [
+          "ωδή"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "4-04",
+        "work": "Ελεύθεροι Πολιορκημένοι",
+        "author": "Διονύσιος Σολωμός",
+        "period": "Επτανησιακή Σχολή",
+        "standalone": 13,
+        "comparative": 4,
+        "skills": [
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          2
+        ],
+        "levels": [
+          2,
+          5,
+          6
+        ],
+        "genres": [
+          "ποιητική σύνθεση",
+          "ποίηση"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "4-05",
+        "work": "Στοχασμοί του ποιητή",
+        "author": "Διονύσιος Σολωμός",
+        "period": "Επτανησιακή Σχολή",
+        "standalone": 8,
+        "comparative": 0,
+        "skills": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          4,
+          3
+        ],
+        "genres": [
+          "ποιητολογικές σημειώσεις"
+        ],
+        "missing_standalone_skills": [
+          1,
+          4
+        ],
+        "missing_including_comparative": [
+          1,
+          4
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "4-06",
+        "work": "Ο Πόρφυρας",
+        "author": "Διονύσιος Σολωμός",
+        "period": "Επτανησιακή Σχολή",
+        "standalone": 14,
+        "comparative": 8,
+        "skills": [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "excerpt_skills": [
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "comparative_skills": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          1,
+          0,
+          3
+        ],
+        "levels": [
+          1,
+          8,
+          5
+        ],
+        "genres": [
+          "αποσπασματική ποιητική σύνθεση",
+          "ποίηση",
+          "αποσπασματικό ποίημα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "4-07",
+        "work": "Η γυναίκα της Ζάκυθος",
+        "author": "Διονύσιος Σολωμός",
+        "period": "Επτανησιακή Σχολή",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          4,
+          4
+        ],
+        "genres": [
+          "σατιρικό πεζό"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "4-08",
+        "work": "Ερασιτέχνης",
+        "author": "Ιάκωβος Πολυλάς",
+        "period": "Επτανησιακή Σχολή",
+        "standalone": 10,
+        "comparative": 8,
+        "skills": [
+          1,
+          0,
+          2,
+          2,
+          0,
+          1,
+          1,
+          1,
+          0,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          2,
+          2,
+          0,
+          1,
+          1,
+          1,
+          0,
+          2
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          2,
+          1,
+          0,
+          3
+        ],
+        "levels": [
+          4,
+          3,
+          3
+        ],
+        "genres": [
+          "λυρικό ποίημα",
+          "ποίηση"
+        ],
+        "missing_standalone_skills": [
+          1,
+          4,
+          8
+        ],
+        "missing_including_comparative": [
+          1,
+          4,
+          8
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "4-09",
+        "work": "Πατρική ευτυχία",
+        "author": "Γεράσιμος Μαρκοράς",
+        "period": "Επτανησιακή Σχολή",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          6,
+          2
+        ],
+        "genres": [
+          "σονέτο"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "4-10",
+        "work": "Προβόδισμα",
+        "author": "Ανδρέας Λασκαράτος",
+        "period": "Επτανησιακή Σχολή",
+        "standalone": 9,
+        "comparative": 0,
+        "skills": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          4,
+          3
+        ],
+        "genres": [
+          "σατιρικό και ποιητολογικό σονέτο",
+          "σατιρική ποίηση"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "4-11",
+        "work": "Τα μυστήρια της Κεφαλονιάς – Η προίκα",
+        "author": "Ανδρέας Λασκαράτος",
+        "period": "Επτανησιακή Σχολή",
+        "standalone": 12,
+        "comparative": 4,
+        "skills": [
+          1,
+          0,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "comparative_skills": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        "levels": [
+          0,
+          6,
+          6
+        ],
+        "genres": [
+          "κοινωνικό δοκίμιο",
+          "δοκίμιο"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "4-12",
+        "work": "Λήθη",
+        "author": "Λορέντζος Μαβίλης",
+        "period": "Επτανησιακή Σχολή",
+        "standalone": 11,
+        "comparative": 8,
+        "skills": [
+          1,
+          0,
+          2,
+          2,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          2,
+          2,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "comparative_skills": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          2,
+          2,
+          0,
+          1
+        ],
+        "levels": [
+          3,
+          6,
+          2
+        ],
+        "genres": [
+          "σονέτο",
+          "ποίηση"
+        ],
+        "missing_standalone_skills": [
+          1,
+          4
+        ],
+        "missing_including_comparative": [
+          1,
+          4
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "4-13",
+        "work": "Μούχρωμα",
+        "author": "Λορέντζος Μαβίλης",
+        "period": "Επτανησιακή Σχολή",
+        "standalone": 10,
+        "comparative": 8,
+        "skills": [
+          1,
+          0,
+          2,
+          2,
+          0,
+          1,
+          1,
+          1,
+          0,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          2,
+          2,
+          0,
+          1,
+          1,
+          1,
+          0,
+          2
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          2,
+          1,
+          0,
+          2
+        ],
+        "levels": [
+          2,
+          4,
+          4
+        ],
+        "genres": [
+          "σονέτο",
+          "ποίηση"
+        ],
+        "missing_standalone_skills": [
+          1,
+          4,
+          8
+        ],
+        "missing_including_comparative": [
+          1,
+          4,
+          8
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "4-14",
+        "work": "Φωτεινός",
+        "author": "Αριστοτέλης Βαλαωρίτης",
+        "period": "Επτανησιακή Σχολή",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          4,
+          4
+        ],
+        "genres": [
+          "αφηγηματικό ποίημα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "5-01",
+        "work": "Επιστολή προς τον βασιλέα της Ελλάδος Όθωνα",
+        "author": "Αλέξανδρος Σούτσος",
+        "period": "Φαναριώτες και Ρομαντική Σχολή των Αθηνών",
+        "standalone": 9,
+        "comparative": 0,
+        "skills": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          5,
+          2
+        ],
+        "genres": [
+          "έμμετρη επιστολή"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "5-02",
+        "work": "Η αναχώρησίς της",
+        "author": "Γεώργιος Ζαλοκώστας",
+        "period": "Φαναριώτες και Ρομαντική Σχολή των Αθηνών",
+        "standalone": 11,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          6,
+          3
+        ],
+        "genres": [
+          "λυρικό ποίημα",
+          "ποίηση"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "5-03",
+        "work": "Διονύσου πλους",
+        "author": "Αλέξανδρος Ρίζος Ραγκαβής",
+        "period": "Φαναριώτες και Ρομαντική Σχολή των Αθηνών",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          6,
+          2
+        ],
+        "genres": [
+          "νεοκλασικό αφηγηματικό ποίημα",
+          "αφηγηματικό ποίημα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "5-04",
+        "work": "Ασμάτιον",
+        "author": "Δημήτριος Παπαρρηγόπουλος",
+        "period": "Φαναριώτες και Ρομαντική Σχολή των Αθηνών",
+        "standalone": 10,
+        "comparative": 6,
+        "skills": [
+          2,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "excerpt_skills": [
+          2,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "comparative_skills": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0
+        ],
+        "levels": [
+          2,
+          5,
+          3
+        ],
+        "genres": [
+          "λυρικό ποίημα",
+          "ποίηση"
+        ],
+        "missing_standalone_skills": [
+          1,
+          4
+        ],
+        "missing_including_comparative": [
+          1,
+          4
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "5-05",
+        "work": "Το άσμα του Ορφέως",
+        "author": "Σπυρίδων Βασιλειάδης",
+        "period": "Φαναριώτες και Ρομαντική Σχολή των Αθηνών",
+        "standalone": 8,
+        "comparative": 0,
+        "skills": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          6,
+          1
+        ],
+        "genres": [
+          "λυρικό ποίημα"
+        ],
+        "missing_standalone_skills": [
+          1,
+          4
+        ],
+        "missing_including_comparative": [
+          1,
+          4
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "5-06",
+        "work": "Ο Πολυπαθής",
+        "author": "Γρηγόριος Παλαιολόγος",
+        "period": "Φαναριώτες και Ρομαντική Σχολή των Αθηνών",
+        "standalone": 13,
+        "comparative": 0,
+        "skills": [
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "excerpt_skills": [
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          6,
+          5
+        ],
+        "genres": [
+          "σατιρικό μυθιστόρημα",
+          "πεζογραφία"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "5-07",
+        "work": "Ο πίθηκος Ξουθ ή Τα ήθη του αιώνος",
+        "author": "Ιάκωβος Πιτσιπίος",
+        "period": "Φαναριώτες και Ρομαντική Σχολή των Αθηνών",
+        "standalone": 10,
+        "comparative": 4,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "levels": [
+          1,
+          5,
+          4
+        ],
+        "genres": [
+          "σατιρικό μυθιστόρημα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "5-08",
+        "work": "Λουκής Λάρας",
+        "author": "Δημήτριος Βικέλας",
+        "period": "Φαναριώτες και Ρομαντική Σχολή των Αθηνών",
+        "standalone": 10,
+        "comparative": 6,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "levels": [
+          2,
+          7,
+          1
+        ],
+        "genres": [
+          "μυθιστόρημα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "5-09",
+        "work": "Ο παπα-Νάρκισσος",
+        "author": "Δημήτριος Βικέλας",
+        "period": "Φαναριώτες και Ρομαντική Σχολή των Αθηνών",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          3,
+          6,
+          1
+        ],
+        "genres": [
+          "διήγημα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "5-10",
+        "work": "Αθηναϊκοί περίπατοι",
+        "author": "Εμμανουήλ Ροΐδης",
+        "period": "Φαναριώτες και Ρομαντική Σχολή των Αθηνών",
+        "standalone": 14,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          8,
+          4
+        ],
+        "genres": [
+          "σατιρικό χρονογράφημα",
+          "χρονογράφημα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "5-11",
+        "work": "Μονόλογος ευαισθήτου",
+        "author": "Εμμανουήλ Ροΐδης",
+        "period": "Φαναριώτες και Ρομαντική Σχολή των Αθηνών",
+        "standalone": 10,
+        "comparative": 6,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          2,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "levels": [
+          1,
+          5,
+          4
+        ],
+        "genres": [
+          "σατιρικό πεζογράφημα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "5-12",
+        "work": "Η μπογάτσα",
+        "author": "Άγγελος Βλάχος",
+        "period": "Φαναριώτες και Ρομαντική Σχολή των Αθηνών",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          7,
+          1
+        ],
+        "genres": [
+          "σατιρικός μύθος",
+          "σατιρικό αφήγημα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "6-01",
+        "work": "Το εσωτερικό διάγραμμα της Θείας Κωμωδίας",
+        "author": "Νίκος Καζαντζάκης",
+        "period": "Ξένη λογοτεχνία",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          6,
+          3
+        ],
+        "genres": [
+          "ερμηνευτικό δοκίμιο",
+          "δοκίμιο"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "id": "6-02",
+        "work": "Θεία Κωμωδία – Το τέλος του Οδυσσέα",
+        "author": "Δάντης Αλιγκέρι",
+        "period": "Ξένη λογοτεχνία",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          4,
+          3,
+          3
+        ],
+        "genres": [
+          "επικό ποίημα – μετάφραση"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "id": "6-03",
+        "work": "Σονέτο",
+        "author": "Φραγκίσκος Πετράρχης",
+        "period": "Ξένη λογοτεχνία",
+        "standalone": 9,
+        "comparative": 0,
+        "skills": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          5,
+          2
+        ],
+        "genres": [
+          "σονέτο – μετάφραση",
+          "λυρική ποίηση – σονέτο"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "id": "6-04",
+        "work": "Ο Δον Κιχώτης – κεφάλαιο 21",
+        "author": "Μιχαήλ Θερβάντες",
+        "period": "Ξένη λογοτεχνία",
+        "standalone": 10,
+        "comparative": 6,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparative_skills": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          3,
+          4,
+          3
+        ],
+        "genres": [
+          "μυθιστόρημα – μετάφραση"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "id": "6-05",
+        "work": "Περί φιλίας",
+        "author": "Μισέλ ντε Μονταίν",
+        "period": "Ξένη λογοτεχνία",
+        "standalone": 12,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "excerpt_skills": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          7,
+          4
+        ],
+        "genres": [
+          "δοκίμιο"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "id": "6-06",
+        "work": "Ο Αρχοντοχωριάτης",
+        "author": "Μολιέρος",
+        "period": "Ξένη λογοτεχνία",
+        "standalone": 10,
+        "comparative": 10,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          2,
+          0,
+          5,
+          0,
+          0,
+          0,
+          2,
+          1
+        ],
+        "levels": [
+          1,
+          6,
+          3
+        ],
+        "genres": [
+          "κωμωδία – μετάφραση"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "id": "6-07",
+        "work": "Βασιλιάς Ληρ",
+        "author": "Ουίλλιαμ Σαίξπηρ",
+        "period": "Ξένη λογοτεχνία",
+        "standalone": 14,
+        "comparative": 4,
+        "skills": [
+          1,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "excerpt_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        "levels": [
+          1,
+          8,
+          5
+        ],
+        "genres": [
+          "τραγωδία – μετάφραση",
+          "δράμα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "id": "7-01",
+        "work": "Το πανηγύρι στα σπάρτα",
+        "author": "Κωστής Παλαμάς",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          6,
+          2
+        ],
+        "genres": [
+          "λυρικό ποίημα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-02",
+        "work": "Ο δωδεκάλογος του γύφτου",
+        "author": "Κωστής Παλαμάς",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 8,
+        "comparative": 0,
+        "skills": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          4,
+          3
+        ],
+        "genres": [
+          "συνθετικό ποίημα"
+        ],
+        "missing_standalone_skills": [
+          1,
+          4
+        ],
+        "missing_including_comparative": [
+          1,
+          4
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-03",
+        "work": "Σατιρικά γυμνάσματα",
+        "author": "Κωστής Παλαμάς",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 9,
+        "comparative": 0,
+        "skills": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          0,
+          5,
+          4
+        ],
+        "genres": [
+          "σατιρικά ποιήματα",
+          "σατιρική ποίηση"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-04",
+        "work": "Πατρίδες – Σαν των Φαιάκων το καράβι",
+        "author": "Κωστής Παλαμάς",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 12,
+        "comparative": 4,
+        "skills": [
+          1,
+          0,
+          1,
+          3,
+          0,
+          2,
+          1,
+          1,
+          1,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          1,
+          3,
+          0,
+          2,
+          1,
+          1,
+          1,
+          2
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          7,
+          4
+        ],
+        "genres": [
+          "σονέτο"
+        ],
+        "missing_standalone_skills": [
+          1,
+          4
+        ],
+        "missing_including_comparative": [
+          1,
+          4
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-05",
+        "work": "Πατρίδες – Πατρίδες! αέρας, γη",
+        "author": "Κωστής Παλαμάς",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 11,
+        "comparative": 2,
+        "skills": [
+          2,
+          0,
+          2,
+          2,
+          0,
+          1,
+          1,
+          1,
+          0,
+          2
+        ],
+        "excerpt_skills": [
+          2,
+          0,
+          2,
+          2,
+          0,
+          1,
+          1,
+          1,
+          0,
+          2
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          6,
+          4
+        ],
+        "genres": [
+          "σονέτο"
+        ],
+        "missing_standalone_skills": [
+          1,
+          4,
+          8
+        ],
+        "missing_including_comparative": [
+          1,
+          4,
+          8
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-06",
+        "work": "Αγορά",
+        "author": "Κωστής Παλαμάς",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 8,
+        "comparative": 0,
+        "skills": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          0,
+          5,
+          3
+        ],
+        "genres": [
+          "σονέτο"
+        ],
+        "missing_standalone_skills": [
+          1,
+          4
+        ],
+        "missing_including_comparative": [
+          1,
+          4
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-07",
+        "work": "Τα πρωτοβρόχια",
+        "author": "Γεώργιος Δροσίνης",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 12,
+        "comparative": 0,
+        "skills": [
+          1,
+          0,
+          2,
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          2,
+          3,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          3,
+          6,
+          3
+        ],
+        "genres": [
+          "λυρικό ποίημα"
+        ],
+        "missing_standalone_skills": [
+          1,
+          4
+        ],
+        "missing_including_comparative": [
+          1,
+          4
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-08",
+        "work": "Περιμένοντας τους βαρβάρους",
+        "author": "Κ. Π. Καβάφης",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          4,
+          4
+        ],
+        "genres": [
+          "ποίημα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-09",
+        "work": "Ιθάκη",
+        "author": "Κ. Π. Καβάφης",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 9,
+        "comparative": 0,
+        "skills": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          5,
+          2
+        ],
+        "genres": [
+          "ποίημα"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-10",
+        "work": "Η σατραπεία",
+        "author": "Κ. Π. Καβάφης",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 9,
+        "comparative": 4,
+        "skills": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          4,
+          3
+        ],
+        "genres": [
+          "ποίημα"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-11",
+        "work": "Απολείπειν ο Θεός Αντώνιον",
+        "author": "Κ. Π. Καβάφης",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 9,
+        "comparative": 4,
+        "skills": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "levels": [
+          2,
+          5,
+          2
+        ],
+        "genres": [
+          "ποίημα",
+          "ιστορικό ποίημα"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-12",
+        "work": "Αλεξανδρινοί βασιλείς",
+        "author": "Κ. Π. Καβάφης",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 10,
+        "comparative": 4,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "levels": [
+          2,
+          5,
+          3
+        ],
+        "genres": [
+          "ποίημα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-13",
+        "work": "Ηγεμών εκ Δυτικής Λιβύης",
+        "author": "Κ. Π. Καβάφης",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 10,
+        "comparative": 4,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          1,
+          0,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          4,
+          4
+        ],
+        "genres": [
+          "ποίημα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-14",
+        "work": "Νέοι της Σιδώνος 400 μ.Χ.",
+        "author": "Κ. Π. Καβάφης",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          5,
+          3
+        ],
+        "genres": [
+          "ποίημα",
+          "ιστορικό ποίημα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-15",
+        "work": "Στο Σταυραΐτό",
+        "author": "Κώστας Κρυστάλλης",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 12,
+        "comparative": 4,
+        "skills": [
+          1,
+          0,
+          2,
+          2,
+          0,
+          2,
+          1,
+          1,
+          1,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          2,
+          2,
+          0,
+          2,
+          1,
+          1,
+          1,
+          2
+        ],
+        "comparative_skills": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          5,
+          5
+        ],
+        "genres": [
+          "ποίηση",
+          "λυρικό ποίημα"
+        ],
+        "missing_standalone_skills": [
+          1,
+          4
+        ],
+        "missing_including_comparative": [
+          1,
+          4
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-16",
+        "work": "Δε γυρεύω ξένο",
+        "author": "Κωνσταντίνος Χατζόπουλος",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 10,
+        "comparative": 2,
+        "skills": [
+          1,
+          1,
+          1,
+          2,
+          0,
+          1,
+          1,
+          1,
+          0,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          2,
+          0,
+          1,
+          1,
+          1,
+          0,
+          2
+        ],
+        "comparative_skills": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          5,
+          4
+        ],
+        "genres": [
+          "ποίηση"
+        ],
+        "missing_standalone_skills": [
+          4,
+          8
+        ],
+        "missing_including_comparative": [
+          4,
+          8
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-17",
+        "work": "Ήρθες",
+        "author": "Κωνσταντίνος Χατζόπουλος",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 10,
+        "comparative": 4,
+        "skills": [
+          1,
+          1,
+          2,
+          2,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          2,
+          2,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          5,
+          4
+        ],
+        "genres": [
+          "ποίηση"
+        ],
+        "missing_standalone_skills": [
+          4,
+          8
+        ],
+        "missing_including_comparative": [
+          4,
+          8
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-18",
+        "work": "Ο Μπαταριάς",
+        "author": "Μιλτιάδης Μαλακάσης",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          7,
+          2
+        ],
+        "genres": [
+          "ποίηση",
+          "αφηγηματικό ποίημα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-19",
+        "work": "Εστιάδες",
+        "author": "Ιωάννης Γρυπάρης",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          6,
+          3
+        ],
+        "genres": [
+          "ποίηση"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-20",
+        "work": "Το θέατρο",
+        "author": "Λάμπρος Πορφύρας",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 11,
+        "comparative": 4,
+        "skills": [
+          1,
+          1,
+          1,
+          2,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          2,
+          0,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "comparative_skills": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "levels": [
+          1,
+          7,
+          3
+        ],
+        "genres": [
+          "ποίηση",
+          "λυρικό ποίημα"
+        ],
+        "missing_standalone_skills": [
+          4
+        ],
+        "missing_including_comparative": [
+          4
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-21",
+        "work": "Άγραφον",
+        "author": "Άγγελος Σικελιανός",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          7,
+          2
+        ],
+        "genres": [
+          "ποίηση",
+          "αφηγηματικό και λυρικό ποίημα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-22",
+        "work": "Πνευματικό εμβατήριο",
+        "author": "Άγγελος Σικελιανός",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 9,
+        "comparative": 0,
+        "skills": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          5,
+          3
+        ],
+        "genres": [
+          "ποίηση",
+          "λυρική ποίηση – εμβατήριο"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-23",
+        "work": "Δείπνος",
+        "author": "Άγγελος Σικελιανός",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 13,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          3,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          8,
+          3
+        ],
+        "genres": [
+          "ποίηση",
+          "λυρικό ποίημα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-24",
+        "work": "Ιερά Οδός",
+        "author": "Άγγελος Σικελιανός",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 14,
+        "comparative": 0,
+        "skills": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          6,
+          7
+        ],
+        "genres": [
+          "ποίηση"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-25",
+        "work": "Στ’ όσιου Λουκά το μοναστήρι",
+        "author": "Άγγελος Σικελιανός",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          6,
+          3
+        ],
+        "genres": [
+          "ποίηση"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-26",
+        "work": "Οι μοιραίοι",
+        "author": "Κώστας Βάρναλης",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 10,
+        "comparative": 0,
+        "skills": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          2,
+          5,
+          3
+        ],
+        "genres": [
+          "ποίημα"
+        ],
+        "missing_standalone_skills": [],
+        "missing_including_comparative": [],
+        "comparative_fills": [],
+        "skills_without_excerpt": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "id": "7-27",
+        "work": "Πάλι μεθυσμένος είσαι",
+        "author": "Κώστας Βάρναλης",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 9,
+        "comparative": 0,
+        "skills": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          6,
+          2
+        ],
+        "genres": [
+          "ποίημα",
+          "λυρικό ποίημα"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "id": "7-28",
+        "work": "Το πέρασμά σου",
+        "author": "Κώστας Βάρναλης",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 12,
+        "comparative": 0,
+        "skills": [
+          1,
+          0,
+          2,
+          3,
+          0,
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          7,
+          4
+        ],
+        "genres": [
+          "ποίηση",
+          "λυρικό ποίημα"
+        ],
+        "missing_standalone_skills": [
+          1,
+          4
+        ],
+        "missing_including_comparative": [
+          1,
+          4
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": [
+          0,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "id": "7-29",
+        "work": "Οι πόνοι της Παναγιάς",
+        "author": "Κώστας Βάρναλης",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 9,
+        "comparative": 0,
+        "skills": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "excerpt_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "levels": [
+          1,
+          5,
+          3
+        ],
+        "genres": [
+          "ποίημα"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "id": "7-30",
+        "work": "Δυο λόγια",
+        "author": "Γιάννης Ψυχάρης",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 12,
+        "comparative": 4,
+        "skills": [
+          1,
+          0,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "comparative_skills": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "levels": [
+          2,
+          6,
+          4
+        ],
+        "genres": [
+          "δοκίμιο",
+          "δοκιμιακός πρόλογος"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-31",
+        "work": "Το γλωσσικό ζήτημα κι η εκπαιδευτική μας αναγέννησις",
+        "author": "Φώτος Φωτιάδης",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 12,
+        "comparative": 6,
+        "skills": [
+          1,
+          0,
+          1,
+          3,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          1,
+          3,
+          0,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1
+        ],
+        "levels": [
+          2,
+          5,
+          5
+        ],
+        "genres": [
+          "δοκίμιο"
+        ],
+        "missing_standalone_skills": [
+          1,
+          4
+        ],
+        "missing_including_comparative": [
+          1,
+          4
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      },
+      {
+        "id": "7-32",
+        "work": "Το Ανθρωπιστικό Ιδανικό",
+        "author": "Αλέξανδρος Δελμούζος",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 11,
+        "comparative": 4,
+        "skills": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "excerpt_skills": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1
+        ],
+        "levels": [
+          1,
+          5,
+          5
+        ],
+        "genres": [
+          "δοκίμιο"
+        ],
+        "missing_standalone_skills": [
+          1
+        ],
+        "missing_including_comparative": [
+          1
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "id": "7-33",
+        "work": "Δημιουργικός Ιστορισμός",
+        "author": "Δημήτρης Γληνός",
+        "period": "Νέα Αθηναϊκή Σχολή",
+        "standalone": 11,
+        "comparative": 4,
+        "skills": [
+          1,
+          0,
+          2,
+          1,
+          0,
+          2,
+          1,
+          1,
+          1,
+          2
+        ],
+        "excerpt_skills": [
+          1,
+          0,
+          2,
+          1,
+          0,
+          2,
+          1,
+          1,
+          1,
+          2
+        ],
+        "comparative_skills": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "levels": [
+          1,
+          4,
+          6
+        ],
+        "genres": [
+          "δοκίμιο"
+        ],
+        "missing_standalone_skills": [
+          1,
+          4
+        ],
+        "missing_including_comparative": [
+          1,
+          4
+        ],
+        "comparative_fills": [],
+        "skills_without_excerpt": []
+      }
+    ],
+    "limitations": "Room assignments are editorial metadata, not a validated skill measurement. Missing room-entry combinations require genre-specific review; comparative questions do not necessarily cover a skill independently for both works. The internal catalogue is not independently checked against the official contents by this function."
+  },
+  "no_excerpt_routes": {
+    "translation_rights_pending": 80,
+    "author_rights_pending": 64
+  },
+  "limitations": "Literal matches are preliminary; manual philological and rights review remains required. Unavailable is not a mismatch. No automatic approval."
+}
