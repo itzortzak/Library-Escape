@@ -914,7 +914,7 @@
       "author": "Ιωάννης Βηλαράς",
       "work": "Γιατρική παρηγορία",
       "legacyQuestions": 0,
-      "draftQuestions": 9,
+      "draftQuestions": 10,
       "draftTopics": [
         0,
         1,
@@ -923,6 +923,7 @@
         4,
         5,
         6,
+        7,
         8,
         9
       ],
@@ -1228,7 +1229,7 @@
       "author": "Γεράσιμος Μαρκοράς",
       "work": "Πατρική ευτυχία",
       "legacyQuestions": 0,
-      "draftQuestions": 8,
+      "draftQuestions": 9,
       "draftTopics": [
         0,
         1,
@@ -1236,6 +1237,7 @@
         3,
         5,
         6,
+        7,
         8,
         9
       ],
@@ -1542,13 +1544,14 @@
       "author": "Εμμανουήλ Ροΐδης",
       "work": "Αθηναϊκοί περίπατοι",
       "legacyQuestions": 0,
-      "draftQuestions": 11,
+      "draftQuestions": 12,
       "draftTopics": [
         0,
         2,
         3,
         5,
         6,
+        7,
         8,
         9
       ],
@@ -2020,7 +2023,7 @@
       "author": "Κ. Π. Καβάφης",
       "work": "Νέοι της Σιδώνος 400 μ.Χ.",
       "legacyQuestions": 0,
-      "draftQuestions": 9,
+      "draftQuestions": 10,
       "draftTopics": [
         0,
         1,
@@ -2029,6 +2032,7 @@
         4,
         5,
         6,
+        7,
         8,
         9
       ],
@@ -2366,13 +2370,14 @@
       "author": "Φώτος Φωτιάδης",
       "work": "Το γλωσσικό ζήτημα κι η εκπαιδευτική μας αναγέννησις",
       "legacyQuestions": 0,
-      "draftQuestions": 11,
+      "draftQuestions": 12,
       "draftTopics": [
         0,
         2,
         3,
         5,
         6,
+        7,
         8,
         9
       ],
