@@ -3389,6 +3389,97 @@
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
       "note": "Η περιορισμένη ορατότητα στηρίζει τη διάκριση της παρατήρησης από τη συμβολική μεταμόρφωση."
+    },
+    {
+      "question": "v3-enrich23-1-09-3",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι ώρες της ημέρας διαφοροποιούνται από τον ετήσιο εορτολογικό κύκλο."
+    },
+    {
+      "question": "v3-enrich23-1-09-4",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η χρονολόγηση απαιτεί ανεξάρτητες ιστορικές πηγές· η σχολική εισαγωγή διατυπώνει πιθανότητα."
+    },
+    {
+      "question": "v3-enrich23-1-11-1",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η καταφατική προστακτική αντιπαραβάλλεται με την απαγορευτική υποτακτική."
+    },
+    {
+      "question": "v3-enrich23-2-04-2",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ζήλια προσωποποιεί τον ήλιο και εντείνει τον έπαινο της Γνώσης."
+    },
+    {
+      "question": "v3-enrich23-2-04-3",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι αντίθετες μεταφορικές κινήσεις δηλώνουν τις συνέπειες γνώσης και άγνοιας."
+    },
+    {
+      "question": "v3-enrich23-3-04-2",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ερώτηση προετοιμάζει την αναλογία του ποιμένα και την πρόταση σχολείου."
+    },
+    {
+      "question": "v3-enrich23-3-06-4",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δύο υποτακτικές διακρίνουν τον έλεγχο της διοίκησης από τη γνώση του δικαστικού καθήκοντος."
+    },
+    {
+      "question": "v3-enrich24-3-09-2",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο διπλός τροπικός δείκτης δηλώνει υπόθεση, όχι βεβαιωμένη γνώση της τύχης των κρατουμένων."
+    },
+    {
+      "question": "v3-enrich24-3-10-1",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η γλωσσική ευγένεια συνδέεται με την επικοινωνιακή αποτελεσματικότητα και τη ρυθμική αρμονία."
+    },
+    {
+      "question": "v3-enrich24-3-12-3",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η τοξευτική μεταφορά αποδίδει την επίδραση της ομορφιάς."
+    },
+    {
+      "question": "v3-enrich24-3-17-1",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η μετάβαση από τη γενική εικόνα στον εξατομικευμένο ευθύ λόγο απαιτεί την πλήρη ενότητα."
+    },
+    {
+      "question": "v3-enrich24-4-01-3",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η επαναφορά του φυσικού στοιχείου συνδέει τη μυθολογική εικόνα με τις γυναίκες της Ζακύνθου."
+    },
+    {
+      "question": "v3-enrich24-4-01-4",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι αξιολογήσεις της ποιητικής φωνής δεν συνιστούν αυτόνομη ιστορική απόδειξη."
     }
   ]
 }
