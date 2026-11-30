@@ -3353,7 +3353,7 @@
       "philological_review": "indicators_reviewed",
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
-      "note": "Οι δύο ζητούμενοι τύποι απαντούν στον ίδιο στίχο."
+      "note": "Ο αναθεωρημένος γρίφος ζητεί συγχρόνως λόγια κατάληξη ονομαστικής πληθυντικού και λόγιο τύπο παθητικής υποτακτικής. Όλα τα ζεύγη προέρχονται από το ίδιο σχολικό ποίημα, αλλά μόνο ένα ανταποκρίνεται και στα δύο κριτήρια."
     },
     {
       "question": "v3-chatz-loss-advanced-02",
@@ -3480,6 +3480,20 @@
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
       "note": "Οι αξιολογήσεις της ποιητικής φωνής δεν συνιστούν αυτόνομη ιστορική απόδειξη."
+    },
+    {
+      "question": "v3-erofili-deep-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η νέα αναφορά στους άδικους πολέμους αποτελεί άμεσο δείκτη της απάντησης· το χωρίο για την εκδίωξη της δικαιοσύνης συμπληρώνει τη γενίκευση. Πλήρη συμφραζόμενα: στ. 5–25."
+    },
+    {
+      "question": "v3-zalokostas-deep-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η σιωπή του τρίτου κύματος δεν επιβεβαιώνει συγκεκριμένο κίνητρο της κόρης. Η ερώτηση ζητεί ασφαλές συμπέρασμα για την πρόθεση και όχι γενικό χαρακτηρισμό του προσώπου."
     }
   ]
 }
