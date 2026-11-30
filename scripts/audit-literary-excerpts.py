@@ -111,6 +111,103 @@ def pedagogical_screen(questions):
                                                        key=lambda item: (-item[1], item[0]))],
             "limitations": "Assigned levels are editorial labels. Answer-length differences are triage flags, not defects. Empirical difficulty, discrimination and distractor functioning require student response data."}
 
+
+# These labels record editorial decisions, not legal clearance.
+FULL_WORK = {"v3-barbary-08", "v3-rodolinos-08", "v3-theatre-advanced-03",
+             "v3-compare-dusk-theatre-02", "v3-free-advanced-01"}
+PARATEXT = {"v3-sphrantzes-01", "v3-katalogia-09", "v3-rodolinos-01",
+            "v3-kolokotronis-memoir-08", "v3-solomos-thoughts-08",
+            "v3-soutsos-01", "v3-vasileiadis-08", "v3-sikelianos-agrafon-08",
+            "v3-porfyras-deep-03", "v3-enrich24-3-14-4", "v3-enrich24-3-18-4",
+            "v3-compare-04-02-1"}
+HISTORICAL = {"v3-sphrantzes-09"}
+TRANSLATIONS = {"Θεία Κωμωδία – Το τέλος του Οδυσσέα", "Ο Δον Κιχώτης – κεφάλαιο 21",
+                "Ο Αρχοντοχωριάτης", "Βασιλιάς Ληρ", "Περί φιλίας", "Σονέτο"}
+PROTECTED = {"Οι μοιραίοι", "Πάλι μεθυσμένος είσαι", "Οι πόνοι της Παναγιάς",
+             "Το πέρασμά σου", "Το Ανθρωπιστικό Ιδανικό",
+             "Το εσωτερικό διάγραμμα της Θείας Κωμωδίας"}
+
+def reading_route(q):
+    ident = q["id"]
+    works = set(q["work"].split(" / "))
+    if ident in HISTORICAL:
+        return "historical_source_required"
+    if ident in FULL_WORK:
+        return "whole_work_or_form"
+    if ident in PARATEXT:
+        return "school_paratext"
+    if works & TRANSLATIONS:
+        return "translation_rights_pending"
+    if works & PROTECTED:
+        return "author_rights_pending"
+    return "unclassified"
+
+def lexical_key(s):
+    # Ignore accents, punctuation, case and final sigma for screening only.
+    decomposed = unicodedata.normalize("NFD", s.casefold())
+    stripped = "".join(c for c in decomposed if not unicodedata.combining(c))
+    return " ".join(re.findall(r"\w+", stripped, flags=re.UNICODE))
+
+def quality_screen(questions):
+    """Generate a reproducible triage report, not automatic semantic judgments."""
+    from collections import defaultdict
+    prompts = defaultdict(list)
+    sets = defaultdict(list)
+    distractors = defaultdict(list)
+    by_work = defaultdict(list)
+    normalized_option_collisions = []
+    missing_routes = []
+    correct_positions = Counter()
+    for q in questions:
+        ident = q["id"]
+        work = q["work"]
+        key = lexical_key(q["prompt"])
+        prompts[(work, key)].append(ident)
+        opts = [lexical_key(o) for o in q["options"]]
+        correct_key = lexical_key(q["correct"])
+        if len(opts) != len(set(opts)):
+            normalized_option_collisions.append(ident)
+        if q["correct"] in q["options"]:
+            correct_positions[str(q["options"].index(q["correct"]) + 1)] += 1
+        sets[(work, tuple(sorted(opts)))].append((ident, correct_key))
+        for o in q["options"]:
+            if o != q["correct"]:
+                distractors[lexical_key(o)].append({"id":ident,"work":work})
+        tokens = set(key.split())
+        by_work[work].append((ident, tokens, key))
+        if q.get("category") != "theory" and not q.get("excerpts"):
+            missing_routes.append({"id":ident,"work":work,"route":reading_route(q),
+                                   "source_locator":q["sourceLocator"],"source_url":q["sourceUrl"]})
+    repeated_prompts = [{"work":w,"ids":ids} for (w,k),ids in prompts.items() if len(ids)>1]
+    repeated_sets = [{"work":w,"ids":[i for i,c in ids],
+                      "different_correct_keys":len({c for i,c in ids})>1}
+                     for (w,k),ids in sets.items() if len(ids)>1]
+    repeated_distractors = [{"normalized_text":k,"count":len(items),
+                            "works":len({x["work"] for x in items}),"occurrences":items}
+                           for k,items in distractors.items() if len(items)>1]
+    repeated_distractors.sort(key=lambda x:(-x["works"],-x["count"],x["normalized_text"]))
+    near_prompts = []
+    for work,items in by_work.items():
+        for i,(a,at,ak) in enumerate(items):
+            for b,bt,bk in items[i+1:]:
+                if ak==bk or min(len(at),len(bt))<5:
+                    continue
+                score = len(at & bt)/len(at | bt)
+                if score>=0.72:
+                    near_prompts.append({"work":work,"ids":[a,b],"jaccard":round(score,3)})
+    near_prompts.sort(key=lambda x:(-x["jaccard"],x["ids"]))
+    return {"questions_screened":len(questions),
+            "no_excerpt_routes":dict(Counter(x["route"] for x in missing_routes)),
+            "no_excerpt_items":missing_routes,
+            "normalized_option_collisions":normalized_option_collisions,
+            "exact_prompt_groups":repeated_prompts,
+            "repeated_option_set_groups":repeated_sets,
+            "repeated_distractor_groups":repeated_distractors,
+            "cross_work_distractor_groups":sum(x["works"]>1 for x in repeated_distractors),
+            "near_prompt_pairs":near_prompts,
+            "stored_correct_positions":dict(correct_positions),
+            "limitations":"Lexical similarity is not semantic equivalence. Repeated options may be justified by a shared technical term. Stored answer positions do not establish runtime presentation order. Rights routes are cautious editorial categories, not legal determinations. No changes are made to questions by this audit."}
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--check-source", action="store_true", help="Opt in to network retrieval of official school pages")
@@ -186,6 +283,7 @@ def main():
                              "review_note":pilot_by_id.get(q["id"], {}).get("note","")})
     report = {"total_questions":len(questions),
               "pedagogical_screen":pedagogical_screen(questions),
+              "quality_screen":quality_screen(questions),
               "review_queue":review_queue,
               "reviewed_indicators_questions":len(pilot_by_id),
               "literary_questions":sum(q.get("category")!="theory" for q in questions),
