@@ -2696,6 +2696,139 @@
       "context_review": "selected_indicators",
       "rights_review": "public_domain_original_edition_pending",
       "note": "Η κοινωνική προέλευση και η σχέση των αξιών με τα συμφέροντα δηλώνονται ρητά."
+    },
+    {
+      "question": "v3-compare-solomos-nature-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η πρώτη εικόνα συνδέει την άνθηση με τον πειρασμό, η δεύτερη την ομορφιά του ίδιου φυσικού κόσμου με την αιφνίδια απειλή. Χρειάζεται και η αρχή του αποσπάσματος 7."
+    },
+    {
+      "question": "v3-compare-solomos-nature-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η υπομονή στη σκηνή του παραθύρου συγκρίνεται με την αυτοαναγνώριση· η σωματική απειλή προκύπτει από τα ευρύτερα συμφραζόμενα."
+    },
+    {
+      "question": "v3-compare-gender-voice-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ανάπτυξη της κρίσης αντιπαραβάλλεται με τη γενίκευση για το φύλο. Τα πλήρη χωρία χρειάζονται για την αξιολόγηση των ιστορικών αντιλήψεων."
+    },
+    {
+      "question": "v3-compare-mavilis-memory-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η επάνοδος των αναμνήσεων στους νεκρούς αντιπαραβάλλεται με τα αγαπητά αλλά φθαρτά βιώματα της ψυχής."
+    },
+    {
+      "question": "v3-compare-mavilis-memory-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ώρα της πόσης και η εικόνα της φθοράς συγκρίνονται με συνεξέταση των δύο αρχικών τετραστίχων."
+    },
+    {
+      "question": "v3-compare-polylas-solomos-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ειρήνη στον Πολυλά και η πείνα στη σκηνή του Σολωμού διαφοροποιούν τη λειτουργία της σιωπής. Η λεκτική αντιστοιχία ελέγχεται στους αρχικούς στίχους."
+    },
+    {
+      "question": "v3-compare-polylas-solomos-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η προσδοκία του τραγουδιού συγκρίνεται με την επίκληση της θεάς· η εντολή για την πολιορκία περιγράφεται στην εκδοτική διευκρίνιση του Πολυλά, όχι στον στίχο."
+    },
+    {
+      "question": "v3-compare-chatz-porfyras-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Το επανερχόμενο πλοίο αντιπαραβάλλεται με τη θεατρική μεταμόρφωση. Η χλωμάδα και η αυλαία τεκμηριώνονται στα συμφραζόμενα."
+    },
+    {
+      "question": "v3-compare-polylas-mavilis-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ψυχική ευφροσύνη αντιδιαστέλλεται προς την αδυναμία λησμονιάς των ζωντανών."
+    },
+    {
+      "question": "v3-compare-polylas-mavilis-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η διάκριση των δύο κόσμων και η αρχαία εικόνα του ασφοδελού λειμώνα εξετάζονται μαζί με τη λαϊκή βρύση της λησμονιάς και τις σχολικές σημειώσεις."
+    },
+    {
+      "question": "v3-compare-porfyras-eras-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αυτογνωσία κατά τη δοκιμασία συγκρίνεται με την ανανέωση του πνεύματος στη νυχτερινή ειρήνη."
+    },
+    {
+      "question": "v3-compare-porfyras-eras-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η απειλή στον αισθητό κόσμο συγκρίνεται με την ακαθρέφτιστη θέαση· η ομορφιά του φυσικού κόσμου τεκμηριώνεται στην αρχή του αποσπάσματος 7."
+    },
+    {
+      "question": "v3-compare-porfyras-lithi-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η έσχατη αυτογνωσία και η μακαριότητα της λησμονιάς διακρίνονται ως δύο διαφορετικές ποιητικές συλλήψεις."
+    },
+    {
+      "question": "v3-compare-porfyras-lithi-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δύο προσφωνήσεις διαφοροποιούν τον αποχαιρετισμό του νέου από την προτροπή προς τον πενθούντα."
+    },
+    {
+      "question": "v3-compare-porfyras-mouchroma-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αιφνίδια απειλή συγκρίνεται με τη σταδιακή φθορά, την οποία αισθητοποιεί η παρομοίωση."
+    },
+    {
+      "question": "v3-compare-porfyras-mouchroma-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η επιθυμία επιστροφής στη μητέρα αντιπαραβάλλεται με την ανάμνηση των αγαπημένων προσώπων. Η πατρίδα και οι αγάπες προσδιορίζονται στους επόμενους στίχους."
+    },
+    {
+      "question": "v3-compare-eras-mouchroma-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δύο χρονικοί δείκτες διακρίνουν άμεσα τη νύχτα από το λυκόφως."
+    },
+    {
+      "question": "v3-compare-eras-mouchroma-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ελπίδα της ποιητικής έκφρασης αντιδιαστέλλεται προς την εικόνα της φθοράς."
+    },
+    {
+      "question": "v3-compare-proika-asmation-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η κοινωνική αναπαραγωγή της καταπίεσης αντιπαραβάλλεται με την αποφθεγματική έμφυλη γενίκευση. Απαιτούνται οι πλήρεις καταληκτικές ενότητες."
     }
   ]
 }
