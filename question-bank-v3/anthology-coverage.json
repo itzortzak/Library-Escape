@@ -251,7 +251,7 @@
       "author": "Δημοτικό τραγούδι",
       "work": "Της Δέσπως",
       "legacyQuestions": 10,
-      "draftQuestions": 9,
+      "draftQuestions": 10,
       "draftTopics": [
         0,
         1,
@@ -260,6 +260,7 @@
         4,
         5,
         6,
+        7,
         8,
         9
       ],
@@ -335,7 +336,7 @@
       "author": "Δημοτικό τραγούδι",
       "work": "Των Κοντογιανναίων",
       "legacyQuestions": 0,
-      "draftQuestions": 9,
+      "draftQuestions": 10,
       "draftTopics": [
         0,
         1,
@@ -344,6 +345,7 @@
         4,
         5,
         6,
+        7,
         8,
         9
       ],
@@ -590,7 +592,7 @@
       "author": "Βιτσέντζος Κορνάρος (αποδιδόμενο έργο)",
       "work": "Η θυσία του Αβραάμ",
       "legacyQuestions": 0,
-      "draftQuestions": 9,
+      "draftQuestions": 10,
       "draftTopics": [
         0,
         1,
@@ -599,6 +601,7 @@
         4,
         5,
         6,
+        7,
         8,
         9
       ],
