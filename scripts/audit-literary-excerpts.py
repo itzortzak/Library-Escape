@@ -208,6 +208,80 @@ def quality_screen(questions):
             "stored_correct_positions":dict(correct_positions),
             "limitations":"Lexical similarity is not semantic equivalence. Repeated options may be justified by a shared technical term. Stored answer positions do not establish runtime presentation order. Rights routes are cautious editorial categories, not legal determinations. No changes are made to questions by this audit."}
 
+
+def cross_collection_screen(questions, provenance):
+    """Flag potentially redundant items without treating similarity as equivalence."""
+    from collections import defaultdict
+    exact_global = defaultdict(list)
+    same_answer = defaultdict(list)
+    option_sets = defaultdict(list)
+    contexts = defaultdict(list)
+    ids = Counter(q["id"] for q in questions)
+    invalid_correct = []
+    categories = defaultdict(Counter)
+    room_categories = defaultdict(Counter)
+    for q in questions:
+        ident = q["id"]
+        category = q.get("category", "anthology")
+        categories[category][str(q["level"])] += 1
+        room_categories[str(q["room"])][category] += 1
+        if q["options"].count(q["correct"]) != 1:
+            invalid_correct.append(ident)
+        prompt = lexical_key(q["prompt"])
+        answer = lexical_key(q["correct"])
+        exact_global[prompt].append(q)
+        same_answer[(q["work"], answer)].append(q)
+        option_sets[tuple(sorted(lexical_key(o) for o in q["options"]))].append(q)
+        # Original context is distinct from the author/work metadata.
+        context = lexical_key(q.get("text", ""))
+        if context:
+            contexts[(q["work"], context)].append(q)
+
+    def item(q):
+        return {"id": q["id"], "collection": provenance[q["id"]],
+                "work": q["work"], "level": q["level"], "prompt": q["prompt"],
+                "correct": q["correct"]}
+
+    def clusters(mapping):
+        return [list(map(item, group)) for group in mapping.values()
+                if len(group) > 1 and len({provenance[q["id"]] for q in group}) > 1]
+
+    # Same work + same answer or context can represent legitimate distinct skills.
+    answer_clusters = clusters(same_answer)
+    context_clusters = clusters(contexts)
+    prompt_clusters = clusters(exact_global)
+    option_clusters = clusters(option_sets)
+    answer_clusters.sort(key=lambda group: (-len(group), group[0]["id"]))
+    context_clusters.sort(key=lambda group: (-len(group), group[0]["id"]))
+    prompt_clusters.sort(key=lambda group: (-len(group), group[0]["id"]))
+    option_clusters.sort(key=lambda group: (-len(group), group[0]["id"]))
+    near_cross = []
+    # Screen long prompts across works/collections; short formulaic questions
+    # are handled by exact matching instead. No claim of semantic equivalence.
+    prepared = [(q, lexical_key(q["prompt"])) for q in questions]
+    prepared = [(q, k, set(k.split())) for q, k in prepared if len(set(k.split())) >= 6]
+    for i, (a, ak, at) in enumerate(prepared):
+        for b, bk, bt in prepared[i+1:]:
+            if provenance[a["id"]] == provenance[b["id"]] or ak == bk:
+                continue
+            if min(len(at), len(bt)) / max(len(at), len(bt)) < 0.85:
+                continue
+            score = len(at & bt) / len(at | bt)
+            if score >= 0.85:
+                near_cross.append({"a": item(a), "b": item(b),
+                                   "jaccard": round(score, 3)})
+    near_cross.sort(key=lambda x: (-x["jaccard"], x["a"]["id"], x["b"]["id"]))
+    return {"duplicate_ids": [k for k, n in ids.items() if n > 1],
+            "invalid_correct_occurrences": invalid_correct,
+            "category_levels": dict(categories), "room_categories": dict(room_categories),
+            "cross_collection_exact_prompts": prompt_clusters,
+            "cross_collection_same_work_answers": answer_clusters,
+            "cross_collection_same_work_contexts": context_clusters,
+            "cross_collection_option_sets": option_clusters,
+            "cross_collection_near_prompts": near_cross,
+            "limitations": "Candidate groups require manual adjudication. Reuse of the same text, correct term or question template may be pedagogically justified; do not delete automatically."}
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--check-source", action="store_true", help="Opt in to network retrieval of official school pages")
@@ -221,9 +295,12 @@ def main():
     questions = []
     collections = []
     work_counts = {}
+    provenance = {}
     for f in files:
         qs = json.loads(f.read_text(encoding="utf-8"))["questions"]
         questions.extend(qs)
+        for q in qs:
+            provenance[q['id']] = f.name
         collections.append({"file":f.name, "total":len(qs), "with_excerpts":sum(bool(q.get("excerpts")) for q in qs)})
         for q in qs:
             if q.get("category") in {"theory","comparative"}:
@@ -284,6 +361,7 @@ def main():
     report = {"total_questions":len(questions),
               "pedagogical_screen":pedagogical_screen(questions),
               "quality_screen":quality_screen(questions),
+              "cross_collection_screen":cross_collection_screen(questions, provenance),
               "review_queue":review_queue,
               "reviewed_indicators_questions":len(pilot_by_id),
               "literary_questions":sum(q.get("category")!="theory" for q in questions),
@@ -299,6 +377,17 @@ def main():
     out = json.dumps(report,ensure_ascii=False,indent=2)+"\n"
     if a.output:
         a.output.write_text(out,encoding="utf-8")
+        cross = report["cross_collection_screen"]
+        keys = ("duplicate_ids", "invalid_correct_occurrences",
+                "cross_collection_exact_prompts", "cross_collection_same_work_answers",
+                "cross_collection_same_work_contexts", "cross_collection_option_sets",
+                "cross_collection_near_prompts")
+        print("Cross-collection triage:", {k: len(cross[k]) for k in keys})
+        print("Category levels:", dict(cross["category_levels"]))
+        print("Room levels:", report["pedagogical_screen"]["room_levels"])
+        for k in ("cross_collection_exact_prompts", "cross_collection_same_work_answers",
+                  "cross_collection_option_sets", "cross_collection_near_prompts"):
+            print(k + " (first 5):", json.dumps(cross[k][:5], ensure_ascii=False))
     else:
         print(out,end="")
 
