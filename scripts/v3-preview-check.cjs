@@ -18,6 +18,24 @@ const assert=require('node:assert/strict');
   // Validate rendering of every school reference, not just a random session.
   const missingSources=await page.evaluate(()=>V3_DATA.filter(q=>{const div=document.createElement('div');div.innerHTML=passage(q);const links=[...div.querySelectorAll('a[href]')];const refs=q.sourceRefs?.length?q.sourceRefs:[{url:q.sourceUrl}];return links.length!==refs.length||links.some(a=>!v3SafeSource(a.href))}).map(q=>q.id));
   assert.deepEqual(missingSources,[]);
+  // Opening a long paired reading must not jump to the first answer button.
+  const readingPage=await context.newPage();
+  await readingPage.goto('http://127.0.0.1:8766');
+  for(const width of [1280,390]){
+   await readingPage.setViewportSize({width,height:844});
+   const opening=await readingPage.evaluate(()=>{
+    const q=V3_DATA.find(q=>q.id==='v3-compare-dusk-theatre-02');
+    show('Ανάγνωση δύο ποιημάτων',passage(q)+'<button>Απάντηση</button>');
+    const dialog=document.querySelector('.dialog');dialog.scrollTop=dialog.scrollHeight;
+    show('Ανάγνωση δύο ποιημάτων',passage(q)+'<button>Απάντηση</button>');
+    const heading=$('dialogTitle'),rect=heading.getBoundingClientRect();
+    const result={scroll:dialog.scrollTop,focused:document.activeElement===heading,visible:rect.top>=0&&rect.bottom<=innerHeight};
+    hide();return result;
+   });
+   assert.deepEqual(opening,{scroll:0,focused:true,visible:true});
+  }
+  await readingPage.close();
+
   const reading=await page.evaluate(()=>{
    let count=0,paired=0,fallback=0,failures=[];
    for(const q of V3_DATA){

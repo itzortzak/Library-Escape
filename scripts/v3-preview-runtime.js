@@ -113,3 +113,16 @@ restore=function(data){
  if(!data?.s?.rooms?.every(r=>Array.isArray(r.questions)&&r.questions.every(q=>ids.has(q.id))))throw Error('Η αποθήκευση δεν ανήκει στην τράπεζα v3.');
  return v3OldRestore(data);
 };
+
+// Long readings must open at their beginning, before the answer controls.
+const v3OldShow=show;
+show=function(title,html){
+ v3OldShow(title,html);
+ if($('dialogBody').querySelector('.v3-reading-card')){
+  const heading=$('dialogTitle');
+  heading.tabIndex=-1;
+  heading.focus({preventScroll:true});
+  heading.closest('.dialog').scrollTop=0;
+  $('overlay').scrollTop=0;
+ }
+};
