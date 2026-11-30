@@ -3277,6 +3277,118 @@
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
       "note": "Η θέση του καλύμματος και η ήρεμη στάση του ιερέα στηρίζουν την ερμηνεία της μεταβολής. Δεν δηλώνεται ότι ο φόβος εξαφανίζεται οριστικά ως ψυχολογικό δεδομένο."
+    },
+    {
+      "question": "v3-rodolinos-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δείκτες οριοθετούν τον έπαινο και τις αντίθετες συνέπειες της γνώσης και της άγνοιας."
+    },
+    {
+      "question": "v3-rodolinos-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η εξύμνηση της γνώσης επιτρέπει τη σύνδεση με την αναγεννησιακή παιδεία· η ιστορική συσχέτιση δεν αποδεικνύεται αποκλειστικά από τον στίχο."
+    },
+    {
+      "question": "v3-zalokostas-deep-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ομιλία του άνδρα αντιπαραβάλλεται με την έμμεση παρουσίαση της κόρης· η δική της φωνή δεν ακούγεται."
+    },
+    {
+      "question": "v3-iera-deep-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η επανάληψη της ναυτικής αναλογίας συνδέει την αρχική και την καταληκτική εμπειρία. Ο ακριβής συσχετισμός απαιτεί τα πλήρη χωρία."
+    },
+    {
+      "question": "v3-iera-deep-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η πράξη και το αίτημα κοινής λύτρωσης διακρίνονται από την εθνοτική καταγωγή του προσώπου."
+    },
+    {
+      "question": "v3-free-advanced-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αναγνώριση της παλαιάς δόξας αντιπαραβάλλεται με την τωρινή αναγκαιότητα του καθήκοντος."
+    },
+    {
+      "question": "v3-polylas-advanced-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δύο μεταφορές αποδίδουν αντίθετες ψυχικές καταστάσεις."
+    },
+    {
+      "question": "v3-dusk-advanced-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η απαρίθμηση βιωματικών εικόνων δεν συγκροτεί διαδοχή αφηγηματικών επεισοδίων."
+    },
+    {
+      "question": "v3-asma-advanced-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αναλογία συνδέει το φυσικό φαινόμενο με αξιολογική κρίση του ομιλητή, χωρίς να την αποδεικνύει εμπειρικά."
+    },
+    {
+      "question": "v3-asma-advanced-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η γενικευτική αναφορική διατύπωση διαφοροποιείται από την άμεση παραίνεση."
+    },
+    {
+      "question": "v3-asma-advanced-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δύο ζητούμενοι τύποι απαντούν στον ίδιο στίχο."
+    },
+    {
+      "question": "v3-chatz-loss-advanced-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι αρνήσεις αντιπαραβάλλονται προς την επίμονη δήλωση της απώλειας."
+    },
+    {
+      "question": "v3-chatz-loss-advanced-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η κοινή λεξική ρίζα συνδέει την απώλεια με τη θαλάσσια εικόνα."
+    },
+    {
+      "question": "v3-chatz-arrival-advanced-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η λεξική επανάληψη δημιουργεί συστοιχία φύσης και ανθρώπων."
+    },
+    {
+      "question": "v3-chatz-arrival-advanced-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι αντιθετικοί σύνδεσμοι αναδεικνύουν την αμφισημία· οι προσθετικοί σύνδεσμοι της β΄ στροφής εξετάζονται στο πλήρες κείμενο."
+    },
+    {
+      "question": "v3-theatre-advanced-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η περιορισμένη ορατότητα στηρίζει τη διάκριση της παρατήρησης από τη συμβολική μεταμόρφωση."
     }
   ]
 }
