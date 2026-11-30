@@ -50,7 +50,27 @@
       "note": "Συγκριτική ανάγνωση δύο σχολικών κειμένων· εκκρεμεί τελική επιμέλεια.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "Κι όσ' άνθια βγαίνουν και καρποί τόσ' άρματα σε κλειούνε.",
+          "locator": "Β΄ Σχεδίασμα, απόσπ. 2 (HTML 95)",
+          "work": "Ελεύθεροι Πολιορκημένοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_1.html",
+          "rights": "Σύντομο απόσπασμα παλαιού έργου από τη σχολική μεταγραφή.",
+          "verification": "Επαναχρησιμοποίηση χωρίου από την ήδη ελεγμένη συλλογή· νέα συγκριτική επιλογή, 30 Νοεμβρίου 2026. Εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένο τεκμήριο· η απάντηση μπορεί να απαιτεί τα πλήρη συμφραζόμενα."
+        },
+        {
+          "text": "ο τίγρης του πελάγου",
+          "locator": "απόσπασμα 7",
+          "work": "Ο Πόρφυρας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_3.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Επαναχρησιμοποίηση χωρίου από την ήδη ελεγμένη συλλογή· νέα συγκριτική επιλογή, 30 Νοεμβρίου 2026. Εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-compare-solomos-nature-02",
@@ -98,7 +118,27 @@
       "note": "Συγκριτική ανάγνωση δύο σχολικών κειμένων· εκκρεμεί τελική επιμέλεια.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "Μεγάλο πράμα η υπομονή!",
+          "locator": "Β΄ Σχεδίασμα, απόσπ. 7",
+          "work": "Ελεύθεροι Πολιορκημένοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_1.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος.",
+          "verification": "Αντιπαραβολή με επίσημη σχολική HTML, 30 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "Άστραψε φως κι εγνώρισεν ο νιος τον εαυτό του·",
+          "locator": "απόσπασμα 8",
+          "work": "Ο Πόρφυρας",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_3.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Επαναχρησιμοποίηση χωρίου από την ήδη ελεγμένη συλλογή· νέα συγκριτική επιλογή, 30 Νοεμβρίου 2026. Εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε τον σύνδεσμο."
+        }
+      ]
     },
     {
       "id": "v3-compare-gender-voice-01",
@@ -215,7 +255,28 @@
       "note": "Συγκριτική ανάγνωση δύο σχολικών κειμένων· εκκρεμεί τελική επιμέλεια.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "υπομονή και γνώση",
+          "locator": "επιλογή συντρόφου",
+          "work": "Τα μυστήρια της Κεφαλονιάς – Η προίκα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD5_2.html",
+          "rights": "Παλαιό πρωτότυπο έργο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Επαναχρησιμοποίηση χωρίου από την ήδη ελεγμένη συλλογή· νέα συγκριτική επιλογή, 30 Νοεμβρίου 2026. Εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        },
+        {
+          "text": "την ψυχήν την γυναικείαν",
+          "locator": "καταληκτικό δίστιχο",
+          "work": "Ασμάτιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_4.html",
+          "verifiedUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexE_4.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Επαναχρησιμοποίηση χωρίου από την ήδη ελεγμένη συλλογή· νέα συγκριτική επιλογή, 30 Νοεμβρίου 2026. Εκκρεμεί επανέλεγχος.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-compare-mavilis-memory-01",
@@ -263,7 +324,26 @@
       "note": "Συγκριτική ανάγνωση δύο σχολικών κειμένων· εκκρεμεί τελική επιμέλεια.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "Κι αν πιουν θολό νερό ξαναθυμούνται,",
+          "locator": "α΄ τρίστιχο, πρώτος στίχος",
+          "work": "Λήθη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_1.html",
+          "rights": "Πρωτότυπο παλαιό έργο δημόσιου τομέα· η σχολική μεταγραφή χρειάζεται εκδοτικό έλεγχο.",
+          "verification": "Επαναχρησιμοποίηση χωρίου από την ήδη ελεγμένη συλλογή· νέα συγκριτική επιλογή, 30 Νοεμβρίου 2026. Εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        },
+        {
+          "text": "και δάκρυα· πλάνα δώρα ζηλεμένα",
+          "locator": "στ. 12",
+          "work": "Μούχρωμα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Επαναχρησιμοποίηση χωρίου από την ήδη ελεγμένη συλλογή· νέα συγκριτική επιλογή, 30 Νοεμβρίου 2026. Εκκρεμεί επανέλεγχος."
+        }
+      ]
     },
     {
       "id": "v3-compare-mavilis-memory-02",
@@ -311,7 +391,26 @@
       "note": "Συγκριτική ανάγνωση δύο σχολικών κειμένων· εκκρεμεί τελική επιμέλεια.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "Τέτοιαν ώρα οι ψυχές διψούν",
+          "locator": "στ. 5",
+          "work": "Λήθη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_1.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος.",
+          "verification": "Αντιπαραβολή με επίσημη σχολική HTML, 30 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "της ζήσης, που αχνοσβιέται και τελειώνει\nσαν το θαμπό γιουλί που ολοένα λιώνει.",
+          "locator": "στ. 13–14",
+          "work": "Μούχρωμα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_2.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Επαναχρησιμοποίηση χωρίου από την ήδη ελεγμένη συλλογή· νέα συγκριτική επιλογή, 30 Νοεμβρίου 2026. Εκκρεμεί επανέλεγχος."
+        }
+      ]
     },
     {
       "id": "v3-compare-polylas-solomos-01",
@@ -359,7 +458,26 @@
       "note": "Συγκριτική ανάγνωση δύο σχολικών κειμένων· εκκρεμεί τελική επιμέλεια.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "γης ειρήνη",
+          "locator": "στ. 2",
+          "work": "Ερασιτέχνης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD3.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Επαναχρησιμοποίηση χωρίου από την ήδη ελεγμένη συλλογή· νέα συγκριτική επιλογή, 30 Νοεμβρίου 2026. Εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        },
+        {
+          "text": "Λαλεί πουλί, παίρνει σπυρί, κι η μάνα το ζηλεύει.",
+          "locator": "Β΄ Σχεδίασμα, απόσπ. 1",
+          "work": "Ελεύθεροι Πολιορκημένοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_1.html",
+          "rights": "Παλαιό έργο ή δημοτικό τραγούδι· σύντομο αυτούσιο χωρίο της σχολικής μεταγραφής.",
+          "verification": "Επαναχρησιμοποίηση χωρίου από την ήδη ελεγμένη συλλογή· νέα συγκριτική επιλογή, 30 Νοεμβρίου 2026. Εκκρεμεί επανέλεγχος."
+        }
+      ]
     },
     {
       "id": "v3-compare-polylas-solomos-02",
@@ -407,7 +525,27 @@
       "note": "Συγκριτική ανάγνωση δύο σχολικών κειμένων· εκκρεμεί τελική επιμέλεια.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "τραγούδια θεία",
+          "locator": "κατακλείδα",
+          "work": "Ερασιτέχνης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD3.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Επαναχρησιμοποίηση χωρίου από την ήδη ελεγμένη συλλογή· νέα συγκριτική επιλογή, 30 Νοεμβρίου 2026. Εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        },
+        {
+          "text": "Αλλά, Θεά, δεν ημπορώ ν' ακούσω τη φωνή σου",
+          "locator": "Γ΄ Σχεδίασμα, απόσπ. 1, στ. 10",
+          "work": "Ελεύθεροι Πολιορκημένοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_1.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος.",
+          "verification": "Αντιπαραβολή με επίσημη σχολική HTML, 30 Νοεμβρίου 2026.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-compare-chatz-symbolism-01",
@@ -659,7 +797,27 @@
       "note": "Συγκριτική ανάγνωση δύο σχολικών κειμένων· εκκρεμεί τελική επιμέλεια.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "με απλωμένα τα πανιά\nέμενε το πλοίο.",
+          "locator": "α΄ και δ΄ στροφή",
+          "work": "Ήρθες",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG5.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα κατά την ελληνική διάρκεια προστασίας, από τη σχολική μεταγραφή.",
+          "verification": "Επαναχρησιμοποίηση χωρίου από την ήδη ελεγμένη συλλογή· νέα συγκριτική επιλογή, 30 Νοεμβρίου 2026. Εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        },
+        {
+          "text": "σα θέατρο είχε γίνει",
+          "locator": "α΄ στροφή",
+          "work": "Το θέατρο",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG8.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Επαναχρησιμοποίηση χωρίου από την ήδη ελεγμένη συλλογή· νέα συγκριτική επιλογή, 30 Νοεμβρίου 2026. Εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-compare-dusk-theatre-01",
@@ -823,7 +981,27 @@
       "note": "Συγκριτική ανάγνωση δύο σχολικών κειμένων· εκκρεμεί τελική επιμέλεια.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "απλώνετ' ευφροσύνη",
+          "locator": "στ. 6",
+          "work": "Ερασιτέχνης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD3.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Επαναχρησιμοποίηση χωρίου από την ήδη ελεγμένη συλλογή· νέα συγκριτική επιλογή, 30 Νοεμβρίου 2026. Εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        },
+        {
+          "text": "θέλουν - μα δε βολεί να λησμονήσουν.",
+          "locator": "β΄ τρίστιχο, τρίτος στίχος",
+          "work": "Λήθη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_1.html",
+          "rights": "Πρωτότυπο παλαιό έργο δημόσιου τομέα· η σχολική μεταγραφή χρειάζεται εκδοτικό έλεγχο.",
+          "verification": "Επαναχρησιμοποίηση χωρίου από την ήδη ελεγμένη συλλογή· νέα συγκριτική επιλογή, 30 Νοεμβρίου 2026. Εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-compare-polylas-mavilis-02",
@@ -871,7 +1049,27 @@
       "note": "Συγκριτική ανάγνωση δύο σχολικών κειμένων· εκκρεμεί τελική επιμέλεια.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "comparative"
+      "legacyAction": "comparative",
+      "excerpts": [
+        {
+          "text": "Και όσα πνεύματα εδώ στα πλάσματά τους είδα,\nακαθρέφτιστα εκεί θεωρεί τα η φαντασία,",
+          "locator": "στ. 9–10",
+          "work": "Ερασιτέχνης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD3.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Επαναχρησιμοποίηση χωρίου από την ήδη ελεγμένη συλλογή· νέα συγκριτική επιλογή, 30 Νοεμβρίου 2026. Εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε τον σύνδεσμο."
+        },
+        {
+          "text": "διαβαίνοντας λιβάδια από ασφοδίλι·",
+          "locator": "α΄ τρίστιχο",
+          "work": "Λήθη",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_1.html",
+          "rights": "Πρωτότυπο παλαιό έργο δημόσιου τομέα· η σχολική μεταγραφή χρειάζεται εκδοτικό έλεγχο.",
+          "verification": "Επαναχρησιμοποίηση χωρίου από την ήδη ελεγμένη συλλογή· νέα συγκριτική επιλογή, 30 Νοεμβρίου 2026. Εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     }
   ]
 }
