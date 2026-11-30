@@ -81,6 +81,9 @@ def replace_once(old, new):
     html = html.replace(old, new, 1)
 
 
+# Rename the second physical room without changing its thematic category or index.
+replace_once("['Αίθουσα καθρεφτών','#55717a','#d3d2be','#315f75']", "['Αίθουσα των Ειδώλων','#55717a','#d3d2be','#315f75']")
+
 # Enlarged gallery: preserve the legacy archive, gate and principal axis; add a
 # separate eastern stair plaza and a rear gallery. Patch only the v3 build.
 replace_once("const W=27,H=23;", "const W=35,H=29;")
