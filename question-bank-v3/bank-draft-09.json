@@ -1514,11 +1514,11 @@
       "theme": "Παράδοση και μοντερνισμός στη νεοελληνική ποίηση",
       "room": 0,
       "level": 1,
-      "locator": "Τίτλος και επιγραφή",
-      "text": "Μελέτησε στο σχολικό ανθολόγιο: Τίτλος και επιγραφή.",
+      "locator": "Επικεφαλίδα του ανθολογούμενου αποσπάσματος",
+      "text": "Ελέγξτε την επικεφαλίδα και τη δραματική μορφή του αποσπάσματος.",
       "source": "Ιωάννης Ανδρέας Τρώιλος, «Ροδολίνος – Χορικό της Γ΄ πράξης», Κείμενα Νεοελληνικής Λογοτεχνίας Α΄ Λυκείου, ηλεκτρονική έκδοση.",
       "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB4.html",
-      "sourceLocator": "Τίτλος και επιγραφή",
+      "sourceLocator": "Επικεφαλίδα του ανθολογούμενου αποσπάσματος",
       "page": null,
       "prompt": "Σε ποια δραματική φωνή ανήκει το εγκώμιο της Γνώσης;",
       "options": [
@@ -1559,7 +1559,39 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Στον Ουρανόν η Γνώση κυριεύγει",
+          "locator": "στ. 1",
+          "work": "Ροδολίνος – Χορικό της Γ΄ πράξης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB4.html",
+          "verifiedUrl": "https://users.sch.gr/ipap/Ellinikos_Politismos/logotexnia/ly1-031.htm",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με τη σχολική μεταγραφή στο ΠΣΔ· εκκρεμεί επανέλεγχος επίσημης HTML.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "Ετούτο δόξες άψευτες χαρίζει",
+          "locator": "στ. 9",
+          "work": "Ροδολίνος – Χορικό της Γ΄ πράξης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB4.html",
+          "verifiedUrl": "https://users.sch.gr/ipap/Ellinikos_Politismos/logotexnia/ly1-031.htm",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με τη σχολική μεταγραφή στο ΠΣΔ· εκκρεμεί επανέλεγχος επίσημης HTML.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "τση Αγνωσιάς το σκότος",
+          "locator": "στ. 13",
+          "work": "Ροδολίνος – Χορικό της Γ΄ πράξης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB4.html",
+          "verifiedUrl": "https://users.sch.gr/ipap/Ellinikos_Politismos/logotexnia/ly1-031.htm",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με τη σχολική μεταγραφή στο ΠΣΔ· εκκρεμεί επανέλεγχος επίσημης HTML.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-rodolinos-03",
@@ -1743,7 +1775,19 @@
       "note": "Ο οδηγός ανάγνωσης δεν αποτελεί αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "φως, απού κάμνει αθάνατη τη ζήση",
+          "locator": "στ. 7",
+          "work": "Ροδολίνος – Χορικό της Γ΄ πράξης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB4.html",
+          "verifiedUrl": "https://users.sch.gr/ipap/Ellinikos_Politismos/logotexnia/ly1-031.htm",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με τη σχολική μεταγραφή στο ΠΣΔ· εκκρεμεί επανέλεγχος επίσημης HTML.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-rodolinos-08",
@@ -1754,11 +1798,11 @@
       "theme": "Παράδοση και μοντερνισμός στη νεοελληνική ποίηση",
       "room": 9,
       "level": 2,
-      "locator": "Στ. 1–14, καταλήξεις",
-      "text": "Μελέτησε στο σχολικό ανθολόγιο: Στ. 1–14, καταλήξεις.",
+      "locator": "Πλήρες χορικό, στ. 1–14",
+      "text": "Σημειώστε τις καταλήξεις και των δεκατεσσάρων στίχων και αντιστοιχίστε τις ομοιοκαταληξίες.",
       "source": "Ιωάννης Ανδρέας Τρώιλος, «Ροδολίνος – Χορικό της Γ΄ πράξης», Κείμενα Νεοελληνικής Λογοτεχνίας Α΄ Λυκείου, ηλεκτρονική έκδοση.",
       "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexB4.html",
-      "sourceLocator": "Στ. 1–14, καταλήξεις",
+      "sourceLocator": "Πλήρες χορικό, στ. 1–14",
       "page": null,
       "prompt": "Ποιο είναι το ομοιοκαταληκτικό σχήμα του χορικού;",
       "options": [
