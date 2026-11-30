@@ -422,7 +422,7 @@
       "author": "Γεώργιος Φραντζής",
       "work": "Χρονικό",
       "legacyQuestions": 0,
-      "draftQuestions": 9,
+      "draftQuestions": 10,
       "draftTopics": [
         0,
         1,
@@ -431,6 +431,7 @@
         4,
         5,
         6,
+        7,
         8,
         9
       ],
@@ -936,7 +937,7 @@
       "author": "Αθανάσιος Χριστόπουλος",
       "work": "Φαγοπότι",
       "legacyQuestions": 0,
-      "draftQuestions": 12,
+      "draftQuestions": 13,
       "draftTopics": [
         0,
         2,
@@ -944,6 +945,7 @@
         4,
         5,
         6,
+        7,
         8,
         9
       ],
@@ -1701,6 +1703,7 @@
         4,
         5,
         6,
+        7,
         8,
         9
       ],
@@ -2104,7 +2107,7 @@
       "author": "Μιλτιάδης Μαλακάσης",
       "work": "Ο Μπαταριάς",
       "legacyQuestions": 0,
-      "draftQuestions": 8,
+      "draftQuestions": 9,
       "draftTopics": [
         0,
         2,
@@ -2112,6 +2115,7 @@
         4,
         5,
         6,
+        7,
         8,
         9
       ],
@@ -2290,7 +2294,7 @@
       "author": "Κώστας Βάρναλης",
       "work": "Πάλι μεθυσμένος είσαι",
       "legacyQuestions": 0,
-      "draftQuestions": 8,
+      "draftQuestions": 9,
       "draftTopics": [
         0,
         2,
@@ -2298,6 +2302,7 @@
         4,
         5,
         6,
+        7,
         8,
         9
       ],
@@ -2350,7 +2355,7 @@
       "author": "Γιάννης Ψυχάρης",
       "work": "Δυο λόγια",
       "legacyQuestions": 0,
-      "draftQuestions": 11,
+      "draftQuestions": 12,
       "draftTopics": [
         0,
         2,
@@ -2358,6 +2363,7 @@
         4,
         5,
         6,
+        7,
         8,
         9
       ],
