@@ -282,6 +282,81 @@ def cross_collection_screen(questions, provenance):
             "limitations": "Candidate groups require manual adjudication. Reuse of the same text, correct term or question template may be pedagogically justified; do not delete automatically."}
 
 
+
+def anthology_skill_screen(questions):
+    """Recalculate catalogue coverage from question IDs, not declared counts.
+
+    Unrepresented room/entry combinations are candidates, not proven gaps.
+    A lyric, dramatic dialogue or essay need not exhibit every narrative feature.
+    Comparative participation is reported separately, not counted as standalone.
+    """
+    catalogue = json.loads((BANK / "anthology-coverage.json").read_text(encoding="utf-8"))["entries"]
+    by_id = {e["id"]: e for e in catalogue}
+    by_title = {e.get("legacyBankTitle", e["work"]): e["id"] for e in catalogue}
+    if len(by_id) != len(catalogue) or len(by_title) != len(catalogue):
+        raise ValueError("Ambiguous catalogue entries")
+    rows = {e["id"]: {"id": e["id"], "work": e["work"], "author": e["author"],
+                       "period": e["period"], "standalone": 0, "comparative": 0,
+                       "skills": [0] * 10, "excerpt_skills": [0] * 10,
+                       "comparative_skills": [0] * 10, "levels": [0] * 3,
+                       "genres": []} for e in catalogue}
+    for q in questions:
+        if q.get("category") == "theory":
+            continue
+        room = q["room"]
+        if q.get("category") == "comparative":
+            for eid in q["comparisonEntryIds"]:
+                row = rows[eid]
+                row["comparative"] += 1
+                row["comparative_skills"][room] += 1
+            continue
+        eid = q.get("entryId") or by_title[q["work"]]
+        row = rows[eid]
+        row["standalone"] += 1
+        row["skills"][room] += 1
+        row["levels"][q["level"] - 1] += 1
+        row["excerpt_skills"][room] += bool(q.get("excerpts"))
+        if q.get("genre") and q["genre"] not in row["genres"]:
+            row["genres"].append(q["genre"])
+    by_period = {}
+    drift = []
+    for eid, row in rows.items():
+        e = by_id[eid]
+        row["missing_standalone_skills"] = [i for i, n in enumerate(row["skills"]) if n == 0]
+        row["missing_including_comparative"] = [i for i, n in enumerate(row["skills"])
+                                                 if n == 0 and row["comparative_skills"][i] == 0]
+        row["comparative_fills"] = [i for i in row["missing_standalone_skills"]
+                                     if row["comparative_skills"][i] > 0]
+        row["skills_without_excerpt"] = [i for i, n in enumerate(row["skills"])
+                                           if n > 0 and row["excerpt_skills"][i] == 0]
+        actual_topics = [i for i, n in enumerate(row["skills"]) if n]
+        if e["draftQuestions"] != row["standalone"] or sorted(e["draftTopics"]) != actual_topics:
+            drift.append({"id": eid, "declared_questions": e["draftQuestions"],
+                          "actual_questions": row["standalone"],
+                          "declared_topics": e["draftTopics"], "actual_topics": actual_topics})
+        period = by_period.setdefault(e["period"], {"entries": 0, "questions": 0,
+                                      "standalone_skill_cells": 0, "combined_skill_cells": 0})
+        period["entries"] += 1
+        period["questions"] += row["standalone"]
+        period["standalone_skill_cells"] += 10 - len(row["missing_standalone_skills"])
+        period["combined_skill_cells"] += 10 - len(row["missing_including_comparative"])
+    all_rows = list(rows.values())
+    standalone_cells = sum(10 - len(r["missing_standalone_skills"]) for r in all_rows)
+    combined_cells = sum(10 - len(r["missing_including_comparative"]) for r in all_rows)
+    return {"catalogue_entries": len(catalogue),
+            "covered_entries": sum(r["standalone"] > 0 for r in all_rows),
+            "standalone_questions": sum(r["standalone"] for r in all_rows),
+            "comparative_participations": sum(r["comparative"] for r in all_rows),
+            "standalone_skill_cells": standalone_cells,
+            "combined_skill_cells": combined_cells,
+            "full_standalone_entries": sum(not r["missing_standalone_skills"] for r in all_rows),
+            "full_combined_entries": sum(not r["missing_including_comparative"] for r in all_rows),
+            "missing_by_room": [sum(i in r["missing_standalone_skills"] for r in all_rows) for i in range(10)],
+            "missing_combined_by_room": [sum(i in r["missing_including_comparative"] for r in all_rows) for i in range(10)],
+            "catalogue_drift": drift, "by_period": by_period, "entries": all_rows,
+            "limitations": "Room assignments are editorial metadata, not a validated skill measurement. Missing room-entry combinations require genre-specific review; comparative questions do not necessarily cover a skill independently for both works. The internal catalogue is not independently checked against the official contents by this function."}
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--check-source", action="store_true", help="Opt in to network retrieval of official school pages")
@@ -362,6 +437,7 @@ def main():
               "pedagogical_screen":pedagogical_screen(questions),
               "quality_screen":quality_screen(questions),
               "cross_collection_screen":cross_collection_screen(questions, provenance),
+              "anthology_skill_screen":anthology_skill_screen(questions),
               "review_queue":review_queue,
               "reviewed_indicators_questions":len(pilot_by_id),
               "literary_questions":sum(q.get("category")!="theory" for q in questions),
@@ -385,6 +461,14 @@ def main():
         print("Cross-collection triage:", {k: len(cross[k]) for k in keys})
         print("Category levels:", dict(cross["category_levels"]))
         print("Room levels:", report["pedagogical_screen"]["room_levels"])
+        skills = report["anthology_skill_screen"]
+        print("Anthology skill coverage:", {k: v for k, v in skills.items()
+              if k not in ("entries", "by_period", "limitations")})
+        print("Anthology skill coverage by period:", json.dumps(skills["by_period"], ensure_ascii=False))
+        if skills["catalogue_drift"]:
+            raise ValueError("Catalogue coverage differs from actual bank")
+        if skills["covered_entries"] != skills["catalogue_entries"]:
+            raise ValueError("Catalogue entry missing standalone question")
         for k in ("cross_collection_exact_prompts", "cross_collection_same_work_answers",
                   "cross_collection_option_sets", "cross_collection_near_prompts"):
             print(k + " (first 5):", json.dumps(cross[k][:5], ensure_ascii=False))
