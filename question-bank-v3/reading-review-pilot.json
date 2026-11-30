@@ -3858,6 +3858,20 @@
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
       "note": "Σχολική HTML γραμμές 16–17: αντικαταστάθηκε η επικαλυπτόμενη ερώτηση εστίασης από ερώτηση για την αφηγηματική διάρκεια· δύο κυριολεκτικοί χρονικοί δείκτες."
+    },
+    {
+      "question": "v3-enrich23-3-05-4",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Σχολική HTML γραμμή 20: πρακτικό κριτήριο επιλογής γλώσσας, μεταφορά στον χώρο 6 χωρίς απώλεια κάλυψης του χώρου 9."
+    },
+    {
+      "question": "v3-enrich22-7-33-1",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Σχολική HTML γραμμή 15: αντικατάσταση επικαλυπτόμενης κοινωνικής ερώτησης από ερώτηση για τη συλλογική κινητοποίηση, χώρο 6. Δεν αποδίδονται μυθοπλαστικά συναισθήματα σε δοκιμιακό λόγο."
     }
   ]
 }
