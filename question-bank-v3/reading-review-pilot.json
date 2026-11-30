@@ -2829,6 +2829,62 @@
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
       "note": "Η κοινωνική αναπαραγωγή της καταπίεσης αντιπαραβάλλεται με την αποφθεγματική έμφυλη γενίκευση. Απαιτούνται οι πλήρεις καταληκτικές ενότητες."
+    },
+    {
+      "question": "v3-compare-03-01-2",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η μόρφωση των αγίων συγκρίνεται με την ανάγκη εκμάθησης ευρωπαϊκής γλώσσας· οι λόγοι εξειδικεύονται στα συμφραζόμενα."
+    },
+    {
+      "question": "v3-compare-03-02-1",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ιεράρχηση σπουδών αντιπαραβάλλεται με τα λειτουργικά κριτήρια γλωσσικής ευγένειας."
+    },
+    {
+      "question": "v3-compare-03-02-2",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Το γνωστικό κενό διαφοροποιείται από την αναλογία της προσαρμογής του ενδύματος."
+    },
+    {
+      "question": "v3-compare-03-03-1",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η προσωπική προσφώνηση διακρίνεται από την απεύθυνση σε ομάδα αναγνωστών. Η δεύτερη ομάδα του Ψυχάρη προσδιορίζεται στη συνέχεια."
+    },
+    {
+      "question": "v3-compare-03-04-1",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η θρησκευτική και γλωσσική διατήρηση συγκρίνεται με τη σημασία της μητρικής γλώσσας στην εθνική μόρφωση."
+    },
+    {
+      "question": "v3-compare-03-04-2",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η συγκεκριμένη προτροπή ίδρυσης σχολείου συγκρίνεται με την προοδευτική λειτουργία του εκπαιδευτικού συστήματος."
+    },
+    {
+      "question": "v3-compare-03-05-2",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η προσωπική σχέση του Ψυχάρη με τη Γαλλία και την Ελλάδα συγκρίνεται με το μοντέλο πολιτισμικής ανταλλαγής του Φωτιάδη."
+    },
+    {
+      "question": "v3-compare-03-08-2",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η γλωσσική προσαρμογή συγκρίνεται με την οργανική μεταφορά της ευρύτερης πολιτισμικής αφομοίωσης."
     }
   ]
 }
