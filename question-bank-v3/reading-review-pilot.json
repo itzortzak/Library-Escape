@@ -3914,6 +3914,27 @@
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
       "note": "Στοχευμένη επανεξέταση της χρονικής/χωρικής διάστασης στον χώρο 5 με ήδη καταχωρισμένους δείκτες. Η αντιπαραβολή φυσικών και νοερών συνόρων διευρύνει την έννοια του χώρου: πέρα από την εδαφική έκταση, ο Ψυχάρης προβάλλει την καλλιέργεια της γλώσσας και της λογοτεχνίας ως εθνικό στόχο. Πρόκειται για μεταφορική χωρικότητα, όχι για σκηνικό τόπο."
+    },
+    {
+      "question": "v3-despo-symbol-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Σχολική HTML, γραμμή 21. Η εικόνα της φωτιάς αποκτά νόημα από τη σύγκρουση και την τραγική έκβαση του τραγουδιού. Η μεταφορική διατύπωση συμπυκνώνει την καταστροφή και δεν αποτελεί προτροπή ή πρότυπο συμπεριφοράς."
+    },
+    {
+      "question": "v3-kontog-symbol-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Σχολική HTML, γραμμή 23. Η ταύτιση των δύο ανδρών με σημαίες στον χώρο των βουνών και των κάμπων προσδίδει στον θρήνο δημόσια διάσταση. Η καπετάνισσα μνημονεύει όχι μόνο τους συγγενείς της αλλά και τη σημασία τους στον κόσμο των αρματολών."
+    },
+    {
+      "question": "v3-abraham-symbol-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Σχολική HTML, γραμμή 65. Ο Ισαάκ είχε κινδυνεύσει να θυσιαστεί, αλλά σώθηκε, όπως διευκρινίζει το σχολικό εισαγωγικό σημείωμα. Ο Άδης παραπέμπει μεταφορικά στην εγγύτητα του θανάτου· δεν δηλώνει κυριολεκτική κάθοδο στον κόσμο των νεκρών."
     }
   ]
 }
