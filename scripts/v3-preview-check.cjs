@@ -12,12 +12,30 @@ const assert=require('node:assert/strict');
   assert.equal(await page.getByText('Εισαγωγή προόδου JSON',{exact:true}).filter({visible:true}).count(),0);
   assert.equal(await page.getByText(/εκκρεμούν ανεξάρτητη αξιολόγηση/).filter({visible:true}).count(),0);
   assert.equal(await page.locator('#collection').inputValue(),'v3-reviewed');
-  assert.equal(await page.evaluate(()=>V3_DATA.length),1350);
-  assert.equal(await page.evaluate(()=>V3_REVIEWED.flat().length),1350);
+  assert.equal(await page.evaluate(()=>V3_DATA.length),1399);
+  assert.equal(await page.evaluate(()=>V3_REVIEWED.flat().length),1399);
   assert.equal(await page.evaluate(()=>available().reduce((n,r)=>n+r.count,0)),30);
   // Validate rendering of every school reference, not just a random session.
   const missingSources=await page.evaluate(()=>V3_DATA.filter(q=>{const div=document.createElement('div');div.innerHTML=passage(q);const links=[...div.querySelectorAll('a[href]')];const refs=q.sourceRefs?.length?q.sourceRefs:[{url:q.sourceUrl}];return links.length!==refs.length||links.some(a=>!v3SafeSource(a.href))}).map(q=>q.id));
   assert.deepEqual(missingSources,[]);
+  // Opening a long paired reading must not jump to the first answer button.
+  const readingPage=await context.newPage();
+  await readingPage.goto('http://127.0.0.1:8766');
+  for(const width of [1280,390]){
+   await readingPage.setViewportSize({width,height:844});
+   const opening=await readingPage.evaluate(()=>{
+    const q=V3_DATA.find(q=>q.id==='v3-compare-dusk-theatre-02');
+    show('Ανάγνωση δύο ποιημάτων',passage(q)+'<button>Απάντηση</button>');
+    const dialog=document.querySelector('.dialog');dialog.scrollTop=dialog.scrollHeight;
+    show('Ανάγνωση δύο ποιημάτων',passage(q)+'<button>Απάντηση</button>');
+    const heading=$('dialogTitle'),rect=heading.getBoundingClientRect();
+    const result={scroll:dialog.scrollTop,focused:document.activeElement===heading,visible:rect.top>=0&&rect.bottom<=innerHeight};
+    hide();return result;
+   });
+   assert.deepEqual(opening,{scroll:0,focused:true,visible:true});
+  }
+  await readingPage.close();
+
   const reading=await page.evaluate(()=>{
    let count=0,paired=0,fallback=0,failures=[];
    for(const q of V3_DATA){
@@ -28,20 +46,33 @@ const assert=require('node:assert/strict');
     if(q.excerpts?.length){
      count++;if(q.category==='comparative'&&cards.every(c=>c.querySelector('.v3-excerpt')))paired++;
      if(quotes.length!==q.excerpts.length||q.excerpts.some(e=>!quotes.some(x=>x.textContent===e.text)))failures.push(q.id);
-     if(quotes.some(x=>x.style.whiteSpace!=='pre-wrap'))failures.push(q.id);
+     if(quotes.some(x=>x.style.whiteSpace!=='pre-wrap')||cards.filter(c=>c.querySelector('.v3-excerpt')).some(c=>!c.querySelector('.v3-context-note')))failures.push(q.id);
      const old={...q};delete old.excerpts;delete old.readingRefs;
      if(passage(old)!==passage(q))failures.push(q.id+' saved-game reading');
-    }else{fallback++;if(quotes.length||!div.textContent.includes('δεν έχει ενσωματωθεί αυτούσιο'))failures.push(q.id);}
+    }else{fallback++;if(quotes.length||!div.textContent.includes('Διάβασε το σχετικό χωρίο από το σχολικό ανθολόγιο.'))failures.push(q.id);}
    }
    return {count,paired,fallback,failures};
   });
   assert.deepEqual(reading.failures,[]);
-  assert(reading.count>=263&&reading.paired>=17&&reading.fallback>0,JSON.stringify(reading));
+  // Compute the exact expected coverage from the checked-in question bank.
+  // Keep a regression floor, but allow the ongoing enrichment to increase it.
+  const fs=require('node:fs'),path=require('node:path');
+  const bankDir=path.resolve(__dirname,'../question-bank-v3');
+  const bank=fs.readdirSync(bankDir).filter(f=>/^(bank|comparative|theory)-draft-\d+\.json$/.test(f))
+   .flatMap(f=>JSON.parse(fs.readFileSync(path.join(bankDir,f),'utf8')).questions);
+  const literary=bank.filter(q=>q.category!=='theory');
+  const expected={count:literary.filter(q=>q.excerpts?.length).length,
+   paired:literary.filter(q=>q.category==='comparative'&&q.excerpts?.length&&q.sourceRefs?.length===2&&q.sourceRefs.every((r,i)=>q.excerpts.some(e=>e.url===r.url&&e.work===(r.work||q.work.split(' / ')[i])))).length,
+   fallback:literary.filter(q=>!q.excerpts?.length).length};
+  assert.equal(bank.length,1399);
+  assert.equal(literary.length,1299);
+  assert(expected.count>=655&&expected.paired>=32,JSON.stringify(expected));
+  assert.deepEqual({count:reading.count,paired:reading.paired,fallback:reading.fallback},expected);
   console.log('PASS: reading cards, exact excerpt rendering, comparative pairs and saved-game references:',reading);
   assert.equal(await page.evaluate(()=>v3SafeSource('https://dev.old.ebooks.edu.gr/modules/ebook/show.php/DSGL-A111/262/1917,6376/')),true);
   assert.equal(await page.evaluate(()=>v3SafeSource('https://ebooks.edu.gr.example.org/ebooks/')),false);
   await page.selectOption('#count','all');
-  assert.equal(await page.evaluate(()=>available().reduce((n,r)=>n+r.count,0)),1350);
+  assert.equal(await page.evaluate(()=>available().reduce((n,r)=>n+r.count,0)),1399);
   const sections=await page.evaluate(()=>[...$('period').options].map(o=>o.value));
   for(const name of ['Δημοτικό τραγούδι','Παραλογές','Ακριτικά τραγούδια','Του Χάροντα – Του Κάτω Κόσμου','Ιστορικά τραγούδια','Κλέφτικα τραγούδια','Η λόγια δημιουργία','Κρητική λογοτεχνία','Νεοελληνικός Διαφωτισμός','Απομνημονεύματα','Δημοτικισμός'])assert(sections.includes(name),name);
   for(const section of sections.filter(x=>x!=='all')){
@@ -80,6 +111,29 @@ const assert=require('node:assert/strict');
   assert.equal(selection.a.length,30);assert.equal(selection.b.length,30);
   assert.equal(new Set([...selection.a,...selection.b]).size,60);
   assert.deepEqual(selection.levels,{1:10,2:10,3:10});
+  // Mixed sessions with one question per room must not favour one level.
+  await page.selectOption('#count','1');
+  const short=await page.evaluate(()=>{
+   v3Seen.clear();delStore(V3_SEEN);
+   const a=selectV3Rooms(available(),'all').flatMap(r=>r.questions);
+   const b=selectV3Rooms(available(),'all').flatMap(r=>r.questions);
+   const counts=qs=>[1,2,3].map(l=>qs.filter(q=>q.level===l).length);
+   return {a:a.map(q=>q.id),b:b.map(q=>q.id),levelsA:counts(a),levelsB:counts(b)};
+  });
+  assert.equal(short.a.length,10);assert.equal(short.b.length,10);
+  assert.equal(new Set([...short.a,...short.b]).size,20);
+  for(const counts of [short.levelsA,short.levelsB])assert(Math.max(...counts)-Math.min(...counts)<=1,JSON.stringify(counts));
+  console.log('PASS: globally balanced one-question-per-room sessions:',short.levelsA,short.levelsB);
+  // A filtered pool need not contain all levels. Never invent or repeat items
+  // inside a session just to meet an artificial quota.
+  const constrained=await page.evaluate(()=>{
+   v3Seen.clear();delStore(V3_SEEN);
+   const pool=V3_ROOMS[0].filter(q=>q.level===1).slice(0,2);
+   return selectV3Rooms([{r:0,questions:pool,count:2}],'all')[0].questions.map(q=>({id:q.id,level:q.level}));
+  });
+  assert.equal(constrained.length,2);assert.equal(new Set(constrained.map(q=>q.id)).size,2);
+  assert(constrained.every(q=>q.level===1));
+  await page.selectOption('#count','3');
   await page.evaluate(()=>{v3Seen.clear();delStore(V3_SEEN)});
   await page.click('#go');
   assert.equal(await page.evaluate(()=>s.total),30);
@@ -125,6 +179,6 @@ const assert=require('node:assert/strict');
   else{for(let i=0;i<mobile.idx;i++)await p.click('#dialNext');await p.click('#dialSelect')}
   assert.equal(await p.evaluate(()=>s.right),1);
   assert.deepEqual(errors,[]);
-  console.log('PASS: v3 menu, 1350/1350 counts, school sections, surname order, individual author and level filters, 60 unique selections, 30-answer 10-room escape, source links, save/resume, mobile visible controls. Correct positions:',positions);
+  console.log('PASS: v3 menu, 1399/1399 counts, school sections, surname order, individual author and level filters, 60 unique selections, 30-answer 10-room escape, source links, save/resume, mobile visible controls. Correct positions:',positions);
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exit(1)});

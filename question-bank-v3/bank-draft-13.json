@@ -12,11 +12,11 @@
       "theme": "Παράδοση και μοντερνισμός στη νεοελληνική ποίηση",
       "room": 0,
       "level": 1,
-      "locator": "Εισαγωγικό σημείωμα και καταληκτικοί στίχοι",
+      "locator": "Εισαγωγικό σημείωμα του σχολικού ανθολογίου και τίτλος",
       "text": "Μελέτησε στο σχολικό ανθολόγιο: Εισαγωγικό σημείωμα και καταληκτικοί στίχοι.",
       "source": "Αλέξανδρος Σούτσος, «Επιστολή προς τον βασιλέα της Ελλάδος Όθωνα», Κείμενα Νεοελληνικής Λογοτεχνίας Α΄ Λυκείου, ηλεκτρονική έκδοση.",
       "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_1.html",
-      "sourceLocator": "Εισαγωγικό σημείωμα και καταληκτικοί στίχοι",
+      "sourceLocator": "Εισαγωγικό σημείωμα του σχολικού ανθολογίου και τίτλος",
       "page": null,
       "prompt": "Ποια επικοινωνιακή περίσταση διαμορφώνει η επιστολή του Σούτσου;",
       "options": [
@@ -57,7 +57,27 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "ωδοποιοί μεγάλοι",
+          "locator": "κρίση Κάλβου και Σολωμού",
+          "work": "Επιστολή προς τον βασιλέα της Ελλάδος Όθωνα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_1.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "στο τόξον της Σατύρας",
+          "locator": "αυτοαποτίμηση",
+          "work": "Επιστολή προς τον βασιλέα της Ελλάδος Όθωνα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_1.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-soutsos-03",
@@ -85,7 +105,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "ιδέαι όμως πλούσιαι, πτωχά ενδεδυμέναι,",
+          "locator": "κρίση για Κάλβο και Σολωμό",
+          "work": "Επιστολή προς τον βασιλέα της Ελλάδος Όθωνα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_1.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 60.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-soutsos-04",
@@ -113,7 +144,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Ο Ρήγας, μάρτυς πρόδρομος της ιεράς μας πάλης,",
+          "locator": "αναφορά στον Ρήγα",
+          "work": "Επιστολή προς τον βασιλέα της Ελλάδος Όθωνα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_1.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 47.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-soutsos-05",
@@ -141,7 +183,27 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "μας πυρπολούν ακόμα",
+          "locator": "επίδραση θουρίων",
+          "work": "Επιστολή προς τον βασιλέα της Ελλάδος Όθωνα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_1.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "με δάκρυα",
+          "locator": "αναφορά στον τάφο",
+          "work": "Επιστολή προς τον βασιλέα της Ελλάδος Όθωνα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_1.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-soutsos-06",
@@ -169,7 +231,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "εάν περί την δύσιν μου ιδώ πολλούς αστέρας",
+          "locator": "προτελευταίος στίχος",
+          "work": "Επιστολή προς τον βασιλέα της Ελλάδος Όθωνα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_1.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 74.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-soutsos-07",
@@ -197,7 +270,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Ο Ρήγας, μάρτυς πρόδρομος της ιεράς μας πάλης,",
+          "locator": "αναφορά στον Ρήγα",
+          "work": "Επιστολή προς τον βασιλέα της Ελλάδος Όθωνα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_1.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 47.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-soutsos-08",
@@ -225,7 +309,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "ιδέαι όμως πλούσιαι, πτωχά ενδεδυμέναι,",
+          "locator": "κρίση για Κάλβο και Σολωμό",
+          "work": "Επιστολή προς τον βασιλέα της Ελλάδος Όθωνα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_1.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 60.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-zalokostas-01",
@@ -253,7 +348,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Ξυπνώ και μου είπαν, έφυγεν η κόρη που αγαπούσα,\nκαι κατεβαίνω στο γιαλό,",
+          "locator": "α΄ στροφή, στ. 1–2",
+          "work": "Η αναχώρησίς της",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_2.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 23–24.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-zalokostas-02",
@@ -281,7 +387,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Σαν το χαρούμενο πουλί\nεπήγαινε στα ξένα.",
+          "locator": "γ΄ στροφή, στ. 11–12",
+          "work": "Η αναχώρησίς της",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_2.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 35–36.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-zalokostas-03",
@@ -309,7 +426,36 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "ένα κύμα",
+          "locator": "δεύτερη στροφή",
+          "work": "Η αναχώρησίς της",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_2.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "Ένα άλλο κύμα",
+          "locator": "τρίτη στροφή",
+          "work": "Η αναχώρησίς της",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_2.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "χωρίς να μου μιλήση",
+          "locator": "τέταρτη στροφή",
+          "work": "Η αναχώρησίς της",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_2.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-zalokostas-04",
@@ -337,7 +483,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Σαν το χαρούμενο πουλί\nεπήγαινε στα ξένα.",
+          "locator": "γ΄ στροφή, στ. 11–12",
+          "work": "Η αναχώρησίς της",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_2.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 35–36.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-zalokostas-05",
@@ -365,7 +522,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Ξυπνώ και μου είπαν, έφυγεν η κόρη που αγαπούσα,\nκαι κατεβαίνω στο γιαλό,",
+          "locator": "α΄ στροφή, στ. 1–2",
+          "work": "Η αναχώρησίς της",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_2.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 23–24.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-zalokostas-06",
@@ -393,7 +561,27 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "μην ήταν δακρυσμένα;",
+          "locator": "τρίτη στροφή",
+          "work": "Η αναχώρησίς της",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_2.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "Εμέ γιατί ν' αφήση",
+          "locator": "τέταρτη στροφή",
+          "work": "Η αναχώρησίς της",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_2.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-zalokostas-07",
@@ -421,7 +609,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "χωρίς να μου μιλήση.",
+          "locator": "δ΄ στροφή, στ. 16",
+          "work": "Η αναχώρησίς της",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_2.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 40.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-zalokostas-08",
@@ -449,7 +648,45 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "αγαπούσα",
+          "locator": "στ. 1",
+          "work": "Η αναχώρησίς της",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_2.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "γιαλό",
+          "locator": "στ. 2",
+          "work": "Η αναχώρησίς της",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_2.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "παρακαλώ",
+          "locator": "στ. 3",
+          "work": "Η αναχώρησίς της",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_2.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "πικροκυματούσα",
+          "locator": "στ. 4",
+          "work": "Η αναχώρησίς της",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_2.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-ragkavis-01",
@@ -477,7 +714,27 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Αιγαίου εκοιμάτο",
+          "locator": "αρχική στροφή",
+          "work": "Διονύσου πλους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_3.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "νέος κατέκειτο καλός",
+          "locator": "περιγραφή πρώρας",
+          "work": "Διονύσου πλους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_3.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-ragkavis-02",
@@ -505,7 +762,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "τι ήτον; όρνις ή ολκάς,",
+          "locator": "δ΄ στροφή, ερώτηση για το σκάφος",
+          "work": "Διονύσου πλους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_3.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 48.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-ragkavis-03",
@@ -525,15 +793,44 @@
       "prompt": "Πώς οργανώνεται η περιγραφή στον Διονύσου πλου;",
       "options": [
         "Ευρεία θαλασσογραφία, περιγραφή πλοίου και λεπτομέρειες των μορφών.",
-        "Περιγραφή των μορφών, ευρεία θαλασσογραφία και αναγνώριση πλοίου.",
-        "Περιγραφή πλοίου, αναδρομή στη γέννηση του θεού και περιγραφή τοπίου."
+        "Η προσωπογραφία του νέου προηγείται της θαλασσογραφίας, η οποία συμπληρώνει αναδρομικά την εικόνα του.",
+        "Η περιγραφή περιορίζεται στην εναλλαγή θάλασσας και ουρανού, ενώ τα πρόσωπα παρουσιάζονται μόνο μέσα από τον διάλογο."
       ],
       "correct": "Ευρεία θαλασσογραφία, περιγραφή πλοίου και λεπτομέρειες των μορφών.",
       "why": "Η προοδευτική εστίαση σε μικρότερες οπτικές ενότητες οργανώνει τη σύνθεση.",
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Αιγαίου εκοιμάτο",
+          "locator": "αρχή",
+          "work": "Διονύσου πλους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_3.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "Ην το κατάστρωμα ευρύ",
+          "locator": "περιγραφή πλοίου",
+          "work": "Διονύσου πλους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_3.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "Χιτώνα είχε κροκωτόν",
+          "locator": "περιγραφή νέου",
+          "work": "Διονύσου πλους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_3.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-ragkavis-04",
@@ -561,7 +858,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Η δύσις, πύλη φλογερά,",
+          "locator": "γ΄ στροφή, αρχή",
+          "work": "Διονύσου πλους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_3.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 40.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-ragkavis-05",
@@ -589,7 +897,27 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "αντήχουν άγριοι χοροί",
+          "locator": "πρύμνη",
+          "work": "Διονύσου πλους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_3.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "ωραία τίγρις ταπεινώς",
+          "locator": "πρώρα",
+          "work": "Διονύσου πλους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_3.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-ragkavis-06",
@@ -617,7 +945,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Η δύσις, πύλη φλογερά,",
+          "locator": "γ΄ στροφή, αρχή",
+          "work": "Διονύσου πλους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_3.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 40.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-ragkavis-07",
@@ -645,7 +984,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Εις σε προσπλέκει η Κλωθώ\nτου βίου μου το νήμα.",
+          "locator": "τελευταία στροφή, αρχή",
+          "work": "Διονύσου πλους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_3.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 101–102.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-ragkavis-08",
@@ -673,7 +1023,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Εικών\nεφαίνετο μαρμάρου,",
+          "locator": "προτελευταία στροφή",
+          "work": "Διονύσου πλους",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_3.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 95–96.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-paparrigopoulos-01",
@@ -701,7 +1062,19 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Όπως βλέπεις",
+          "locator": "πρώτη στροφή",
+          "work": "Ασμάτιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_4.html",
+          "verifiedUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexE_4.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-paparrigopoulos-02",
@@ -729,7 +1102,29 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "η λίμνη διαγράφει",
+          "locator": "πρώτη στροφή",
+          "work": "Ασμάτιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_4.html",
+          "verifiedUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexE_4.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "Ούτω και",
+          "locator": "δεύτερη στροφή",
+          "work": "Ασμάτιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_4.html",
+          "verifiedUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexE_4.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-paparrigopoulos-03",
@@ -757,7 +1152,19 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Όπως βλέπεις εις την λίμνην την εικόνα σου πιστήν,",
+          "locator": "στ. 1",
+          "work": "Ασμάτιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_4.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 24.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή.",
+          "verifiedUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_4.html"
+        }
+      ]
     },
     {
       "id": "v3-paparrigopoulos-04",
@@ -785,7 +1192,19 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Εις τον άνεμον μη λέγε τα δεινά σου· δεν σ' ακούει.\nΕις την άμμον μη χαράσσης τ' όνομά σου· θα χαθή.",
+          "locator": "στ. 9–10",
+          "work": "Ασμάτιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_4.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 33–34.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή.",
+          "verifiedUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_4.html"
+        }
+      ]
     },
     {
       "id": "v3-paparrigopoulos-05",
@@ -813,7 +1232,19 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Εις τον άνεμον μη λέγε τα δεινά σου· δεν σ' ακούει.\nΕις την άμμον μη χαράσσης τ' όνομά σου· θα χαθή.",
+          "locator": "στ. 9–10",
+          "work": "Ασμάτιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_4.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 33–34.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή.",
+          "verifiedUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_4.html"
+        }
+      ]
     },
     {
       "id": "v3-paparrigopoulos-06",
@@ -833,15 +1264,27 @@
       "prompt": "Πώς πρέπει να προσεγγιστεί η καταληκτική γενίκευση του Ασματίου;",
       "options": [
         "Ως ιστορικά προσδιορισμένο έμφυλο στερεότυπο της ποιητικής φωνής.",
-        "Ως εμπειρικά επαληθευμένο συμπέρασμα για τη συμπεριφορά των γυναικών.",
-        "Ως διατύπωση που αναιρεί το έμφυλο στερεότυπο των προηγούμενων στίχων."
+        "Ως τεκμηριωμένη παρατήρηση για μια συγκεκριμένη ηρωίδα που παρουσιάζεται στο ποίημα με εξατομικευμένα γνωρίσματα.",
+        "Ως ουδέτερη περιγραφή μιας αμοιβαίας συναισθηματικής απομάκρυνσης, χωρίς γενικευτική αξιολόγηση του φύλου."
       ],
       "correct": "Ως ιστορικά προσδιορισμένο έμφυλο στερεότυπο της ποιητικής φωνής.",
       "why": "Η διατύπωση γενικεύει μια αρνητική κρίση και δεν συνιστά πραγματολογική απόδειξη.",
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "την ψυχήν την γυναικείαν",
+          "locator": "καταληκτικό δίστιχο",
+          "work": "Ασμάτιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_4.html",
+          "verifiedUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexE_4.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-paparrigopoulos-07",
@@ -869,7 +1312,29 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "μη λέγε τα δεινά σου",
+          "locator": "προτελευταία ενότητα",
+          "work": "Ασμάτιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_4.html",
+          "verifiedUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexE_4.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "μάτην κρούει",
+          "locator": "καταληκτικό δίστιχο",
+          "work": "Ασμάτιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_4.html",
+          "verifiedUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexE_4.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-vasileiadis-01",
@@ -897,7 +1362,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "της ξένης η άλμη μας ζει",
+          "locator": "πρώτη στροφή",
+          "work": "Το άσμα του Ορφέως",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_5.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-vasileiadis-02",
@@ -917,15 +1393,44 @@
       "prompt": "Πώς αναπτύσσεται το θέμα του νόστου στο άσμα του Ορφέως;",
       "options": [
         "Σημάδια απουσίας, δοκιμασίες του ταξιδιού και προσδοκία επανένωσης.",
-        "Σημάδια απουσίας, πραγματοποιημένη επανένωση και νέα αναχώρηση.",
-        "Δοκιμασίες του ταξιδιού, αναχώρηση από την πατρίδα και λήθη της οικογένειας."
+        "Η χαρά της επιστροφής παρουσιάζεται ως ήδη πραγματοποιημένο γεγονός, και έπειτα ανακαλούνται οι περιπέτειες του ταξιδιού.",
+        "Η περιγραφή των κινδύνων οδηγεί στην αποδοχή της μόνιμης ξενιτιάς και στην εγκατάλειψη της επιθυμίας του νόστου."
       ],
       "correct": "Σημάδια απουσίας, δοκιμασίες του ταξιδιού και προσδοκία επανένωσης.",
       "why": "Οι διαδοχικές ενότητες αντιπαραβάλλουν απουσία και επιθυμητή επιστροφή.",
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "χρόνοι μεγάλοι",
+          "locator": "πρώτη στροφή",
+          "work": "Το άσμα του Ορφέως",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_5.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "εν μέσω λαιλάπων",
+          "locator": "δεύτερη στροφή",
+          "work": "Το άσμα του Ορφέως",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_5.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "τις εορτή και φιλήματα",
+          "locator": "καταληκτική στροφή",
+          "work": "Το άσμα του Ορφέως",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_5.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-vasileiadis-03",
@@ -953,7 +1458,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Ω! πότε θα ρίψει αγκύρας το πλοίον\nεν μέσω λιμένος φιλτάτης πατρίδος;",
+          "locator": "γ΄ στροφή, στ. 11–12",
+          "work": "Το άσμα του Ορφέως",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_5.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 34–35.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-vasileiadis-04",
@@ -981,7 +1497,27 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "εν μέσω λαιλάπων",
+          "locator": "δεύτερη στροφή",
+          "work": "Το άσμα του Ορφέως",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_5.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "καλύβην πατρώαν",
+          "locator": "τέταρτη στροφή",
+          "work": "Το άσμα του Ορφέως",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_5.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-vasileiadis-05",
@@ -1009,7 +1545,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "η κόμη γονέων σεπτών ελευκάνθη\nκαι μείρακες ήδη τα βρέφη",
+          "locator": "α΄ στροφή, στ. 3–4",
+          "work": "Το άσμα του Ορφέως",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_5.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 25–26.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-vasileiadis-06",
@@ -1037,7 +1584,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Βοήθει τους άνδρας ναυτίλους, Βορρά!",
+          "locator": "τρίτη στροφή, κατακλείδα",
+          "work": "Το άσμα του Ορφέως",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_5.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-vasileiadis-07",
@@ -1065,7 +1623,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "συνέρχεται άπας ο οίκος ευχέτης",
+          "locator": "δ΄ στροφή",
+          "work": "Το άσμα του Ορφέως",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_5.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 43.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-vasileiadis-08",
@@ -1076,11 +1645,11 @@
       "theme": "Παράδοση και μοντερνισμός στη νεοελληνική ποίηση",
       "room": 9,
       "level": 3,
-      "locator": "Ο τίτλος, η ναυτική περιπλάνηση και η επίκληση στον άνεμο",
+      "locator": "Τίτλος, ποίημα και σχολική άσκηση 1 (μυθολογικό πλαίσιο)",
       "text": "Μελέτησε στο σχολικό ανθολόγιο: Ο τίτλος, η ναυτική περιπλάνηση και η επίκληση στον άνεμο.",
       "source": "Σπυρίδων Βασιλειάδης, «Το άσμα του Ορφέως», Κείμενα Νεοελληνικής Λογοτεχνίας Α΄ Λυκείου, ηλεκτρονική έκδοση.",
       "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_5.html",
-      "sourceLocator": "Ο τίτλος, η ναυτική περιπλάνηση και η επίκληση στον άνεμο",
+      "sourceLocator": "Τίτλος, ποίημα και σχολική άσκηση 1 (μυθολογικό πλαίσιο)",
       "page": null,
       "prompt": "Πώς μπορεί να συσχετιστεί ο Ορφέας του τίτλου με το περιεχόμενο του ποιήματος;",
       "options": [
@@ -1121,7 +1690,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "με εμίσθωσε δια να τον διδάξω την αριθμητικήν.",
+          "locator": "αρχική παράγραφος",
+          "work": "Ο Πολυπαθής",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE7.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 27.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-palaiologos-02",
@@ -1141,15 +1721,35 @@
       "prompt": "Πώς πρέπει να διαβαστούν οι φαινομενικά επιδοκιμαστικές κρίσεις του Φαβίνη;",
       "options": [
         "Οι έπαινοι υπονομεύονται από τις πράξεις που περιγράφει ο ίδιος ο αφηγητής.",
-        "Οι έπαινοι επιβεβαιώνονται από την άσκηση των θρησκευτικών καθηκόντων του εμπόρου.",
-        "Οι επικρίσεις του αφηγητή ανασκευάζονται από τις αγαθοεργίες του εμπόρου."
+        "Η θρησκευτική ευλάβεια παρουσιάζεται ως πραγματική αντιστάθμιση των εμπορικών παραβάσεων, χωρίς ειρωνική απόσταση.",
+        "Η κριτική στρέφεται κυρίως κατά της επαιτείας, ενώ ο έμπορος παραμένει πρότυπο ηθικής συμπεριφοράς."
       ],
       "correct": "Οι έπαινοι υπονομεύονται από τις πράξεις που περιγράφει ο ίδιος ο αφηγητής.",
       "why": "Οι δικαιολογίες για ηθικά προβληματικές ενέργειες αποδομούν την κυριολεκτική επιδοκιμασία.",
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "ευλαβής εις άκρον",
+          "locator": "χαρακτηρισμός κυρίου",
+          "work": "Ο Πολυπαθής",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE7.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "πολλά λαθρεμπόρια",
+          "locator": "περιγραφή πράξεων",
+          "work": "Ο Πολυπαθής",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE7.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-palaiologos-03",
@@ -1173,11 +1773,31 @@
         "Ο έμπορος εξηγεί άμεσα στη σύζυγο τους λόγους της συμπεριφοράς του."
       ],
       "correct": "Η σύζυγος εκφράζει άμεσα τις δικές της αντιλήψεις για τη συζυγική σχέση.",
-      "why": "Ο ευθύς λόγος εισάγει ιδιαίτερη φωνή μέσα στην πρωτοπρόσωπη αφήγηση.",
+      "why": "Ο ευθύς λόγος εισάγει τη φωνή της συζύγου, η οποία εκλαμβάνει τη ζηλοτυπία και τη βία ως ενδείξεις αγάπης. Η αντίληψη αυτή αποτελεί αντικείμενο κριτικής ανάγνωσης του σατιρικού κειμένου και όχι αποδεκτό πρότυπο σχέσης.",
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Εάν με ηγάπα",
+          "locator": "ευθύς λόγος συζύγου",
+          "work": "Ο Πολυπαθής",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE7.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "Διατί λοιπόν τόση ψυχρότης",
+          "locator": "ευθύς λόγος συζύγου",
+          "work": "Ο Πολυπαθής",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE7.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-palaiologos-04",
@@ -1205,7 +1825,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "ανά εκατόν μεγαλοούρους μετανοίας.",
+          "locator": "περιγραφή της θρησκευτικής συμπεριφοράς",
+          "work": "Ο Πολυπαθής",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE7.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 29.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-palaiologos-05",
@@ -1233,7 +1864,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "δια να έχη δούλον μιλλιονάριον.",
+          "locator": "δεύτερη παράγραφος",
+          "work": "Ο Πολυπαθής",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE7.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 28.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-palaiologos-06",
@@ -1261,7 +1903,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "όστις αγαπά ζηλεύει.",
+          "locator": "λόγος της συζύγου (στερεότυπο του προσώπου, όχι θέση της εφαρμογής)",
+          "work": "Ο Πολυπαθής",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE7.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 31.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-palaiologos-07",
@@ -1289,7 +1942,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "όστις αγαπά ζηλεύει.",
+          "locator": "λόγος της συζύγου (στερεότυπο του προσώπου, όχι θέση της εφαρμογής)",
+          "work": "Ο Πολυπαθής",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE7.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 31.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-palaiologos-08",
@@ -1317,7 +1981,27 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Δεν ελεούσε μεν ποτέ πτωχόν",
+          "locator": "περιγραφή πράξεων",
+          "work": "Ο Πολυπαθής",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE7.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "πολλά λαθρεμπόρια",
+          "locator": "ίδια παράγραφος",
+          "work": "Ο Πολυπαθής",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE7.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-pitsipios-01",
@@ -1345,7 +2029,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "εσφυρηλάτησε θαυμασίως",
+          "locator": "δεύτερη παράγραφος",
+          "work": "Ο πίθηκος Ξουθ ή Τα ήθη του αιώνος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE8.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-pitsipios-02",
@@ -1373,7 +2068,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "το βαρόμετρον τούτο του δυτικού συρμού",
+          "locator": "περιγραφή της δημόσιας παρουσίας",
+          "work": "Ο πίθηκος Ξουθ ή Τα ήθη του αιώνος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE8.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 27.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-pitsipios-03",
@@ -1393,15 +2099,35 @@
       "prompt": "Τι επιτυγχάνει η μετάβαση προς το εσωτερικό του σπιτιού του Καλλιστράτου;",
       "options": [
         "Επεκτείνει τη σάτιρα της επίδειξης από τη δημόσια στην ιδιωτική ζωή.",
-        "Περιορίζει τη σάτιρα στη δημόσια ζωή και εξαιρεί την ιδιωτική διακόσμηση.",
-        "Επεκτείνει τη σάτιρα της φτώχειας από την ιδιωτική στη δημόσια ζωή."
+        "Η περιγραφή της κατοικίας αντιστρέφει την εικόνα της δημόσιας επίδειξης, αποκαλύπτοντας την απλότητα της ιδιωτικής ζωής.",
+        "Η διακόσμηση λειτουργεί ως ανεξάρτητη περιγραφή του χώρου χωρίς σχέση με την κοινωνική αυτοπαρουσίαση του Καλλιστράτου."
       ],
       "correct": "Επεκτείνει τη σάτιρα της επίδειξης από τη δημόσια στην ιδιωτική ζωή.",
       "why": "Η κατοικία επαναλαμβάνει με υλικά μέσα την επιδεικτική κοινωνική στάση.",
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Αλλά και το εσωτερικόν",
+          "locator": "μετάβαση στην κατοικία",
+          "work": "Ο πίθηκος Ξουθ ή Τα ήθη του αιώνος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE8.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "λεπτομερεστέρας απομιμήσεως",
+          "locator": "ίδια παράγραφος",
+          "work": "Ο πίθηκος Ξουθ ή Τα ήθη του αιώνος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE8.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-pitsipios-04",
@@ -1429,7 +2155,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "το βαρόμετρον τούτο του δυτικού συρμού",
+          "locator": "περιγραφή της δημόσιας παρουσίας",
+          "work": "Ο πίθηκος Ξουθ ή Τα ήθη του αιώνος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE8.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 27.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-pitsipios-05",
@@ -1457,7 +2194,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "το βαρόμετρον τούτο του δυτικού συρμού",
+          "locator": "δημόσια εικόνα",
+          "work": "Ο πίθηκος Ξουθ ή Τα ήθη του αιώνος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE8.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-pitsipios-06",
@@ -1485,7 +2233,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "γαλλικά ανακλιντήρια εκ μεταξοχνόων υφασμάτων, αμερικανικάς αιώρας, αγγλικούς καθρέπτας, μαροκινούς τάπητας,",
+          "locator": "περιγραφή αίθουσας υποδοχής",
+          "work": "Ο πίθηκος Ξουθ ή Τα ήθη του αιώνος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE8.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 28.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-pitsipios-07",
@@ -1513,7 +2272,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "ο ήρως πατήρ μου",
+          "locator": "επιγραφή πατρικής προσωπογραφίας",
+          "work": "Ο πίθηκος Ξουθ ή Τα ήθη του αιώνος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE8.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 28.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-pitsipios-08",
@@ -1541,7 +2311,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "το βαρόμετρον τούτο του δυτικού συρμού",
+          "locator": "περιγραφή της δημόσιας παρουσίας",
+          "work": "Ο πίθηκος Ξουθ ή Τα ήθη του αιώνος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE8.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 27.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-pitsipios-09",
@@ -1569,7 +2350,27 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "προστάτης του θεάτρου",
+          "locator": "δημόσιοι ρόλοι",
+          "work": "Ο πίθηκος Ξουθ ή Τα ήθη του αιώνος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE8.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "το ανατολικόν τούτο μαυσωλείον",
+          "locator": "περιγραφή διακόσμησης",
+          "work": "Ο πίθηκος Ξουθ ή Τα ήθη του αιώνος",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE8.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-roidis-walks-01",
@@ -1597,7 +2398,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Η Πλάκα, προ πάντων, όπου κατοικώ, έγινεν όλη ένα είδος Σταδίου.",
+          "locator": "παράγραφος για την Πλάκα",
+          "work": "Αθηναϊκοί περίπατοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE10_1.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 28.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-roidis-walks-02",
@@ -1617,15 +2429,35 @@
       "prompt": "Πώς συνδέει ο Ροΐδης τους Ολυμπιακούς Αγώνες με το πρόβλημα της ρύπανσης;",
       "options": [
         "Αντιπαραθέτει την έκτακτη καθαριότητα στη μόνιμη ανάγκη δημόσιας υγιεινής.",
-        "Αντιπαραθέτει τη μόνιμη καθαριότητα στην έκτακτη ανάγκη των Αγώνων.",
-        "Παρουσιάζει την έκτακτη καθαριότητα ως επαρκή αντιμετώπιση της ρύπανσης."
+        "Η έκτακτη καθαριότητα προβάλλεται ως επαρκές μέτρο για όσο διαρκεί η αθλητική δραστηριότητα.",
+        "Η κριτική περιορίζεται στην κυκλοφοριακή όχληση των αθλητών, χωρίς να συνδέεται με τη δημόσια υγεία."
       ],
       "correct": "Αντιπαραθέτει την έκτακτη καθαριότητα στη μόνιμη ανάγκη δημόσιας υγιεινής.",
       "why": "Η καταληκτική επιχειρηματολογία συνδέει την άθληση με τον καθαρό αέρα.",
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "ως μέτρα έκτακτα",
+          "locator": "αρχική ενότητα",
+          "work": "Αθηναϊκοί περίπατοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE10_1.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "χωρίς πνεύμονας υγιείς",
+          "locator": "καταληκτική επιχειρηματολογία",
+          "work": "Αθηναϊκοί περίπατοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE10_1.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-roidis-walks-03",
@@ -1653,7 +2485,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "το γένος των αναμασητικών ζώων",
+          "locator": "παράγραφος μετά την κριτική της έκτακτης καθαριότητας",
+          "work": "Αθηναϊκοί περίπατοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE10_1.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 27.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-roidis-walks-04",
@@ -1681,7 +2524,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Η Πλάκα, προ πάντων, όπου κατοικώ, έγινεν όλη ένα είδος Σταδίου.",
+          "locator": "παράγραφος για την Πλάκα",
+          "work": "Αθηναϊκοί περίπατοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE10_1.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 28.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-roidis-walks-05",
@@ -1709,7 +2563,27 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "μ' έκαμαν να εντρέπωμαι",
+          "locator": "αρχική παράγραφος",
+          "work": "Αθηναϊκοί περίπατοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE10_1.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "προς χάριν των ξένων",
+          "locator": "ίδια παράγραφος",
+          "work": "Αθηναϊκοί περίπατοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE10_1.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-roidis-walks-06",
@@ -1737,7 +2611,27 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "το χρώμα της καλτσοδέτας των",
+          "locator": "περιγραφή γυναικείας άθλησης",
+          "work": "Αθηναϊκοί περίπατοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE10_1.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "Εφημερίδας των Κυριών",
+          "locator": "ίδια παράγραφος",
+          "work": "Αθηναϊκοί περίπατοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE10_1.html",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στην επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-roidis-walks-07",
@@ -1765,7 +2659,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "χωρίς πνεύμονας υγιείς αδύνατον είναι να υπάρξουν μυώνες ισχυροί",
+          "locator": "παράγραφος με την πρόταση προς τους φιλάθλους",
+          "work": "Αθηναϊκοί περίπατοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE10_1.html",
+          "rights": "Σύντομο χωρίο έργου δημόσιου τομέα, από τη σχολική μεταγραφή.",
+          "verification": "Αντιπαραβολή με ανακτηθέν κείμενο σχολικής HTML, 29 Νοεμβρίου 2026, γραμμές 31.",
+          "scope": "Επιλεγμένο κειμενικό τεκμήριο· για πλήρη συμφραζόμενα ακολουθήστε την παραπομπή."
+        }
+      ]
     },
     {
       "id": "v3-vlachos-01",
@@ -1789,11 +2694,31 @@
         "Πρωτοπρόσωπη αφήγηση του αστυνόμου για τον αχθοφόρο."
       ],
       "correct": "Τριτοπρόσωπη αφήγηση με πρόσβαση στη φαντασία του αχθοφόρου.",
-      "why": "Ο αφηγητής παρουσιάζει όχι μόνο τις κινήσεις αλλά και τις φαντασιώσεις του πεινασμένου προσώπου.",
+      "why": "Η τριτοπρόσωπη αφήγηση περιγράφει εξωτερικές αντιδράσεις αλλά και τις αισθήσεις, τις προσδοκίες και την πείνα του αχθοφόρου. Η τοπική πρόσβαση στο βίωμά του δεν αρκεί από μόνη της για τον συνολικό χαρακτηρισμό της εστίασης.",
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "μειδίαμα ονείρων και προσδοκίας",
+          "locator": "αρχική θέα της μπογάτσας",
+          "work": "Η μπογάτσα",
+          "url": "https://dev.old.ebooks.edu.gr/modules/ebook/show.php/DSGL-A111/262/1917,6376/",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ευρετηριασμένο κείμενο της επίσημης σχολικής σελίδας και πλήρη μεταγραφή στο Πανελλήνιο Σχολικό Δίκτυο (users.sch.gr/ipap/Ellinikos_Politismos/logotexnia/ly1-084.htm), 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "εν ευφροσύνω παραισθησία",
+          "locator": "περιγραφή του βιώματος",
+          "work": "Η μπογάτσα",
+          "url": "https://dev.old.ebooks.edu.gr/modules/ebook/show.php/DSGL-A111/262/1917,6376/",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ευρετηριασμένο κείμενο της επίσημης σχολικής σελίδας και πλήρη μεταγραφή στο Πανελλήνιο Σχολικό Δίκτυο (users.sch.gr/ipap/Ellinikos_Politismos/logotexnia/ly1-084.htm), 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-vlachos-02",
@@ -1821,7 +2746,27 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "Την τρώγω, αφέντη μου",
+          "locator": "διάλογος πριν από τη δοκιμασία",
+          "work": "Η μπογάτσα",
+          "url": "https://dev.old.ebooks.edu.gr/modules/ebook/show.php/DSGL-A111/262/1917,6376/",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στο ευρετηριασμένο κείμενο της επίσημης σχολικής σελίδας· εκκρεμεί ανάκτηση πλήρους HTML και αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "η καταβρόχθισις εφάνη πως ανακοπείσα",
+          "locator": "εξέλιξη δοκιμασίας",
+          "work": "Η μπογάτσα",
+          "url": "https://dev.old.ebooks.edu.gr/modules/ebook/show.php/DSGL-A111/262/1917,6376/",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στο ευρετηριασμένο κείμενο της επίσημης σχολικής σελίδας· εκκρεμεί ανάκτηση πλήρους HTML και αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-vlachos-03",
@@ -1841,15 +2786,26 @@
       "prompt": "Τι πετυχαίνει η ηρωικοκωμική γλώσσα της Μπογάτσας;",
       "options": [
         "Παρουσιάζει κωμικά την κατανάλωση ως μεγαλειώδη αναμέτρηση.",
-        "Παρουσιάζει τη μονομαχία ως ιστορική εξήγηση της πείνας.",
-        "Παρουσιάζει την κατανάλωση με ουδέτερους όρους οικονομικής συναλλαγής."
+        "Η υψηλή γλώσσα προσδίδει σοβαρό ιστορικό χαρακτήρα στη σύγκρουση του αχθοφόρου με τον αστυνόμο.",
+        "Η πολεμική ορολογία χαρακτηρίζει την αρχική περιγραφή του χειμώνα, χωρίς να επανέρχεται στην κατανάλωση."
       ],
       "correct": "Παρουσιάζει κωμικά την κατανάλωση ως μεγαλειώδη αναμέτρηση.",
       "why": "Η υψηλή μεταφορική διατύπωση αντιτίθεται στο καθημερινό αντικείμενο.",
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "γιγάντιον εκείνην μονομαχίαν",
+          "locator": "περιγραφή κατανάλωσης",
+          "work": "Η μπογάτσα",
+          "url": "https://dev.old.ebooks.edu.gr/modules/ebook/show.php/DSGL-A111/262/1917,6376/",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στο ευρετηριασμένο κείμενο της επίσημης σχολικής σελίδας· εκκρεμεί ανάκτηση πλήρους HTML και αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-vlachos-04",
@@ -1868,16 +2824,36 @@
       "page": null,
       "prompt": "Πώς μεταβάλλεται η στάση του αστυνόμου κατά τη δοκιμασία;",
       "options": [
-        "Από τον οίκτο και την περιέργεια περνά στην ανησυχία για το κόστος.",
-        "Από την ανησυχία για το κόστος περνά στην πρόθεση να αγοράσει κι άλλο φαγητό.",
-        "Από τον οίκτο περνά στην απόφαση να διακόψει τη δοκιμασία πριν αρχίσει."
+        "Από τη διάθεση βοήθειας και τη δοκιμή της υπόσχεσης περνά στην ανησυχία για το κόστος.",
+        "Από την πρόθεση να προσφέρει τροφή περνά στην απόφαση να την αφαιρέσει πριν ολοκληρωθεί η δοκιμασία.",
+        "Από την ανησυχία για τη δαπάνη περνά στην πρόθεση να αυξήσει την ποσότητα τροφής που θα αγοράσει."
       ],
-      "correct": "Από τον οίκτο και την περιέργεια περνά στην ανησυχία για το κόστος.",
-      "why": "Το σχόλιο για το βαλάντιο αποκαλύπτει τη μεταβολή της διάθεσης.",
+      "correct": "Από τη διάθεση βοήθειας και τη δοκιμή της υπόσχεσης περνά στην ανησυχία για το κόστος.",
+      "why": "Ο αφηγητής παρουσιάζει τον οίκτο ως πιθανό κίνητρο της αρχικής παρέμβασης, ενώ η ανησυχία για το κόστος δηλώνεται ρητά κατά την κατανάλωση.",
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "τον εκίνησεν εις οίκτον",
+          "locator": "πιθανό κίνητρο της αρχικής στάσης",
+          "work": "Η μπογάτσα",
+          "url": "https://dev.old.ebooks.edu.gr/modules/ebook/show.php/DSGL-A111/262/1917,6376/",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ευρετηριασμένο κείμενο της επίσημης σχολικής σελίδας και πλήρη μεταγραφή στο Πανελλήνιο Σχολικό Δίκτυο (users.sch.gr/ipap/Ellinikos_Politismos/logotexnia/ly1-084.htm), 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "του βαλαντίου του τραγωδία",
+          "locator": "εξέλιξη της δοκιμασίας",
+          "work": "Η μπογάτσα",
+          "url": "https://dev.old.ebooks.edu.gr/modules/ebook/show.php/DSGL-A111/262/1917,6376/",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με ευρετηριασμένο κείμενο της επίσημης σχολικής σελίδας και πλήρη μεταγραφή στο Πανελλήνιο Σχολικό Δίκτυο (users.sch.gr/ipap/Ellinikos_Politismos/logotexnia/ly1-084.htm), 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-vlachos-05",
@@ -1905,7 +2881,27 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "αχνιζούσης έτι από του πυρός",
+          "locator": "προθήκη φούρνου",
+          "work": "Η μπογάτσα",
+          "url": "https://dev.old.ebooks.edu.gr/modules/ebook/show.php/DSGL-A111/262/1917,6376/",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στο ευρετηριασμένο κείμενο της επίσημης σχολικής σελίδας· εκκρεμεί ανάκτηση πλήρους HTML και αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "του ψύχους",
+          "locator": "αρχική περιγραφή",
+          "work": "Η μπογάτσα",
+          "url": "https://dev.old.ebooks.edu.gr/modules/ebook/show.php/DSGL-A111/262/1917,6376/",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στο ευρετηριασμένο κείμενο της επίσημης σχολικής σελίδας· εκκρεμεί ανάκτηση πλήρους HTML και αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-vlachos-06",
@@ -1933,7 +2929,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "η καταβρόχθισις εφάνη πως ανακοπείσα",
+          "locator": "εξέλιξη δοκιμασίας",
+          "work": "Η μπογάτσα",
+          "url": "https://dev.old.ebooks.edu.gr/modules/ebook/show.php/DSGL-A111/262/1917,6376/",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στο ευρετηριασμένο κείμενο της επίσημης σχολικής σελίδας· εκκρεμεί ανάκτηση πλήρους HTML και αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-vlachos-07",
@@ -1961,7 +2968,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "επαγγελίας δημοσίων αρχόντων",
+          "locator": "επιμύθιο",
+          "work": "Η μπογάτσα",
+          "url": "https://dev.old.ebooks.edu.gr/modules/ebook/show.php/DSGL-A111/262/1917,6376/",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στο ευρετηριασμένο κείμενο της επίσημης σχολικής σελίδας· εκκρεμεί ανάκτηση πλήρους HTML και αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-vlachos-08",
@@ -1989,7 +3007,18 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "προγράμματα υποψηφίων βουληφόρων",
+          "locator": "επιμύθιο",
+          "work": "Η μπογάτσα",
+          "url": "https://dev.old.ebooks.edu.gr/modules/ebook/show.php/DSGL-A111/262/1917,6376/",
+          "rights": "Σύντομος δείκτης παλαιού πρωτοτύπου· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Εντοπίστηκε στο ευρετηριασμένο κείμενο της επίσημης σχολικής σελίδας· εκκρεμεί ανάκτηση πλήρους HTML και αυτοματοποιημένη αντιπαραβολή.",
+          "scope": "Σύντομος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     }
   ]
 }

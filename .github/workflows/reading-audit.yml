@@ -1,0 +1,85 @@
+name: Reading inventory and source audit
+on:
+  pull_request:
+    paths:
+      - 'question-bank-v3/**'
+      - 'scripts/audit-literary-excerpts.py'
+      - '.github/workflows/reading-audit.yml'
+  workflow_dispatch:
+    inputs:
+      check_sources:
+        description: 'Retrieve official pages to compare excerpts (preliminary only)'
+        type: boolean
+        default: false
+      max_sources:
+        description: 'Maximum pages to retrieve (0 = all)'
+        type: number
+        default: 20
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Inventory and self-test
+        run: |
+          python3 -m py_compile scripts/audit-literary-excerpts.py
+          python3 scripts/audit-literary-excerpts.py --output reading-audit.json
+          python3 - <<'PY'
+          import json
+          r=json.load(open('reading-audit.json'))
+          assert len(r['collections'])==31
+          assert r['total_questions']==1399
+          assert r['literary_questions']==1299
+          assert r['questions_with_excerpts']+len(r['unfilled_question_ids'])==1299
+          print({k:r[k] for k in ('total_questions','questions_with_excerpts','comparative_with_excerpts','excerpt_records','status_counts')})
+          p=r['pedagogical_screen']
+          assert sum(p['levels'].values())==1399
+          assert sum(sum(x.values()) for x in p['room_levels'].values())==1399
+          assert sum(p['excerpt_questions_by_level'].values())==r['questions_with_excerpts']
+          assert sum(x['missing'] for x in p['pending_by_work'])==len(r['unfilled_question_ids'])
+          assert p['strong_length_gap_count']<=p['strict_longest_count']
+          print("Pedagogical screen:", {k:p[k] for k in ('levels','excerpt_questions_by_level','strict_longest_count','strong_length_gap_count')})
+          q=r['quality_screen']
+          assert q['questions_screened']==r['total_questions']
+          assert sum(q['no_excerpt_routes'].values())==len(r['unfilled_question_ids'])
+          assert {x['id'] for x in q['no_excerpt_items']}==set(r['unfilled_question_ids'])
+          assert not q['no_excerpt_routes'].get('unclassified'), 'Unclassified reading route requires review'
+          assert sum(q['stored_correct_positions'].values())==r['total_questions']
+          print("Reading routes:", q['no_excerpt_routes'])
+          print("Lexical triage:", {k:len(q[k]) for k in ('normalized_option_collisions','exact_prompt_groups','repeated_option_set_groups','repeated_distractor_groups','near_prompt_pairs')})
+          print("Cross-work distractor groups:", q['cross_work_distractor_groups'])
+          print("Top cross-work distractors:", [x for x in q['repeated_distractor_groups'] if x['works']>1][:8])
+          print("Exact prompt groups:", q['exact_prompt_groups'][:15])
+          print("Near prompt pairs:", q['near_prompt_pairs'][:15])
+          PY
+      - name: Optional preliminary literal comparison
+        if: github.event_name == 'workflow_dispatch' && inputs.check_sources
+        env:
+          MAX_SOURCES: ${{ inputs.max_sources }}
+        run: python3 scripts/audit-literary-excerpts.py --check-source --max-sources "$MAX_SOURCES" --output reading-audit.json
+      - name: Full source comparison on review branch
+        if: github.event_name == 'pull_request'
+        run: |
+          python3 scripts/audit-literary-excerpts.py --check-source --max-sources 0 --timeout 8 --output reading-audit.json
+          python3 - <<'PY'
+          import json
+          r=json.load(open('reading-audit.json'))
+          print("Preliminary source status:",r["status_counts"])
+          assert not r['status_counts'].get('not_checked'), 'Incomplete source audit'
+          for x in r["checks"]:
+              if x["status"] in ("not_found","unavailable"):
+                  print(x["question"], x["status"], x["source"])
+          assert not r['status_counts'].get('not_found'), 'Unmatched excerpt requires review'
+          assert not r['status_counts'].get('unavailable'), 'Source unavailable; literal verification incomplete'
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reading-audit
+          path: reading-audit.json
