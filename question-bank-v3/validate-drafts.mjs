@@ -51,11 +51,11 @@ for(const entry of coverage.entries){
  check(entry.draftQuestions===qs.length,entry.id+' stale coverage');
 }
 check(files.length===31,'Expected 31 draft collections');
-check(questions.length===1353,'Expected 1353 questions');
+check(questions.length===1362,'Expected 1362 questions');
 check(coverage.entries.length===115,'Expected 115 catalogue entries');
 check(questions.filter(q=>q.category==='theory').length===100,'Expected 100 theory questions');
 check(questions.filter(q=>q.category==='comparative').length===100,'Expected 100 comparative questions');
-check(questions.filter(q=>q.category!=='comparative'&&q.category!=='theory').length===1153,'Expected 1153 anthology questions');
+check(questions.filter(q=>q.category!=='comparative'&&q.category!=='theory').length===1162,'Expected 1162 anthology questions');
 for(const room of Array.from({length:10},(_,i)=>i))for(const level of [1,2,3]){
  const pool=questions.filter(q=>q.room===room&&q.level===level);
  check(pool.length>=6,'Room '+room+' level '+level+' needs at least 6 questions for two complete sessions');
