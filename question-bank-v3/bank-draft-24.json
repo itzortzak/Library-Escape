@@ -70,7 +70,27 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Παρίστανται ίσως ταύτην την ώραν",
+          "locator": "παράγραφος για τους οκτώ κρατουμένους",
+          "work": "Αδελφική διδασκαλία – Όσοι προΐστασθε των Γραικών",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC4_5.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος σχολικής μεταγραφής.",
+          "verification": "Επιλογή από την επίσημη σχολική HTML ή προηγουμένως επικυρωμένο δείκτη· εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "Ίσως, ταύτην την ώραν",
+          "locator": "επόμενη πρόταση",
+          "work": "Αδελφική διδασκαλία – Όσοι προΐστασθε των Γραικών",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC4_5.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος σχολικής μεταγραφής.",
+          "verification": "Επιλογή από την επίσημη σχολική HTML ή προηγουμένως επικυρωμένο δείκτη· εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-enrich24-3-09-3",
@@ -179,7 +199,27 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "συντομότερα, φανερότερα και νοστιμότερα",
+          "locator": "δεύτερη παράγραφος",
+          "work": "Επιστολή στον Αθανάσιο Ψαλίδα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC4_6.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος σχολικής μεταγραφής.",
+          "verification": "Επιλογή από την επίσημη σχολική HTML ή προηγουμένως επικυρωμένο δείκτη· εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "τη γλυκή αρμονία του ρυθμού της",
+          "locator": "ίδια παράγραφος",
+          "work": "Επιστολή στον Αθανάσιο Ψαλίδα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC4_6.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος σχολικής μεταγραφής.",
+          "verification": "Επιλογή από την επίσημη σχολική HTML ή προηγουμένως επικυρωμένο δείκτη· εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-enrich24-3-10-2",
@@ -408,7 +448,27 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Δοξάρια είναι τα φρύδια σου",
+          "locator": "στ. 17",
+          "work": "Σαν πεταλούδα στη φωτιά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC5_1.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος σχολικής μεταγραφής.",
+          "verification": "Επιλογή από την επίσημη σχολική HTML ή προηγουμένως επικυρωμένο δείκτη· εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "πληγώνουν τις καρδιές",
+          "locator": "στ. 18",
+          "work": "Σαν πεταλούδα στη φωτιά",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC5_1.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος σχολικής μεταγραφής.",
+          "verification": "Επιλογή από την επίσημη σχολική HTML ή προηγουμένως επικυρωμένο δείκτη· εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-enrich24-3-12-4",
@@ -580,7 +640,7 @@
       "room": 9,
       "level": 3,
       "locator": "Εισαγωγικό σχολικό σημείωμα και εικόνες του συμποσίου",
-      "text": "Μελέτησε στο σχολικό ανθολόγιο: Εισαγωγικό σχολικό σημείωμα και εικόνες του συμποσίου.",
+      "text": "Συγκρίνετε τις πληροφορίες του σχολικού εισαγωγικού σημειώματος για τον Χριστόπουλο με τις εικόνες του συμποσίου.",
       "source": "Αθανάσιος Χριστόπουλος, «Φαγοπότι», Κείμενα Νεοελληνικής Λογοτεχνίας Α΄ Λυκείου, ηλεκτρονική έκδοση.",
       "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexC5_2.html",
       "sourceLocator": "Εισαγωγικό σχολικό σημείωμα και εικόνες του συμποσίου",
@@ -626,7 +686,27 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "ωσάν αρνάκια με άκραν σιωπήν",
+          "locator": "γενική περιγραφή οικογενειών",
+          "work": "Σκηνές από την έξοδο",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexC6_2.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος σχολικής μεταγραφής.",
+          "verification": "Επιλογή από την επίσημη σχολική HTML ή προηγουμένως επικυρωμένο δείκτη· εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "σε τα δίδω με την ευχήν μου",
+          "locator": "λόγος Τζαλαχά",
+          "work": "Σκηνές από την έξοδο",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-NeoellinikisLogotechnias_A-Lykeiou_htmlempl/indexC6_2.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος σχολικής μεταγραφής.",
+          "verification": "Επιλογή από την επίσημη σχολική HTML ή προηγουμένως επικυρωμένο δείκτη· εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-enrich24-3-17-2",
@@ -878,7 +958,7 @@
       "room": 9,
       "level": 3,
       "locator": "Εισαγωγικό σχολικό σημείωμα και χρήση ευθέος λόγου στο απόσπασμα",
-      "text": "Μελέτησε στο σχολικό ανθολόγιο: Εισαγωγικό σχολικό σημείωμα και χρήση ευθέος λόγου στο απόσπασμα.",
+      "text": "Εξετάστε την πληροφορία της σχολικής εισαγωγής για την υπαγόρευση στον Τερτσέτη και τις περιπτώσεις ευθέος λόγου.",
       "source": "Θεόδωρος Κολοκοτρώνης, «Η μάχη στο Βαλτέτσι», Κείμενα Νεοελληνικής Λογοτεχνίας Α΄ Λυκείου, ηλεκτρονική έκδοση.",
       "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexC6_3.html",
       "sourceLocator": "Εισαγωγικό σχολικό σημείωμα και χρήση ευθέος λόγου στο απόσπασμα",
@@ -1004,7 +1084,27 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Το κύμα ιόνιον πρώτον",
+          "locator": "στροφή ιε΄",
+          "work": "Ο φιλόπατρις",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD1_1.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος σχολικής μεταγραφής.",
+          "verification": "Επιλογή από την επίσημη σχολική HTML ή προηγουμένως επικυρωμένο δείκτη· εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "Φιλεί το ίδιον κύμα",
+          "locator": "στροφή ιζ΄",
+          "work": "Ο φιλόπατρις",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD1_1.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος σχολικής μεταγραφής.",
+          "verification": "Επιλογή από την επίσημη σχολική HTML ή προηγουμένως επικυρωμένο δείκτη· εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-enrich24-4-01-4",
@@ -1033,7 +1133,27 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "ωραία και μόνη η Ζάκυνθος",
+          "locator": "στροφή ιβ΄",
+          "work": "Ο φιλόπατρις",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD1_1.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος σχολικής μεταγραφής.",
+          "verification": "Επιλογή από την επίσημη σχολική HTML ή προηγουμένως επικυρωμένο δείκτη· εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "ποτέ την σκληράν μάστιγα",
+          "locator": "στροφή κβ΄",
+          "work": "Ο φιλόπατρις",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD1_1.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος σχολικής μεταγραφής.",
+          "verification": "Επιλογή από την επίσημη σχολική HTML ή προηγουμένως επικυρωμένο δείκτη· εκκρεμεί επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     }
   ]
 }
