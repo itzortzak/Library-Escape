@@ -3465,7 +3465,7 @@
       "philological_review": "indicators_reviewed",
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
-      "note": "Σχολική HTML, γραμμές 9–11: αντικαταστάθηκε ο δείκτης της μεταγενέστερης γενικής περιγραφής (γραμμή 15) με δείκτη από την αρχική παράγραφο που προηγείται της σκηνής Τζαλαχά."
+      "note": "Σχολική HTML γραμμές 9–11: διατηρείται η ερώτηση αφηγηματικής ταχύτητας και μεταφέρεται στον χώρο 5 (τόπος/χρόνος)."
     },
     {
       "question": "v3-enrich24-4-01-3",
@@ -3844,6 +3844,20 @@
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
       "note": "Παραλογή 28–40 / Ερωτόκριτος 5–10, 41–59: διαφορετική κατανομή γνώσης ανάμεσα στον αναγνώστη και στις ηρωίδες."
+    },
+    {
+      "question": "v3-kasomoulis-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Σχολική HTML γραμμή 24: επανεξετάστηκε ο υπάρχων δείκτης του φιλήματος του χώματος· νέα εστίαση στη συμβολική χειρονομία, χώρος 7."
+    },
+    {
+      "question": "v3-enrich24-3-18-2",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Σχολική HTML γραμμές 16–17: αντικαταστάθηκε η επικαλυπτόμενη ερώτηση εστίασης από ερώτηση για την αφηγηματική διάρκεια· δύο κυριολεκτικοί χρονικοί δείκτες."
     }
   ]
 }
