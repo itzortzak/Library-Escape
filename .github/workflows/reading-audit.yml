@@ -45,6 +45,18 @@ jobs:
           assert sum(x['missing'] for x in p['pending_by_work'])==len(r['unfilled_question_ids'])
           assert p['strong_length_gap_count']<=p['strict_longest_count']
           print("Pedagogical screen:", {k:p[k] for k in ('levels','excerpt_questions_by_level','strict_longest_count','strong_length_gap_count')})
+          q=r['quality_screen']
+          assert q['questions_screened']==r['total_questions']
+          assert sum(q['no_excerpt_routes'].values())==len(r['unfilled_question_ids'])
+          assert {x['id'] for x in q['no_excerpt_items']}==set(r['unfilled_question_ids'])
+          assert not q['no_excerpt_routes'].get('unclassified'), 'Unclassified reading route requires review'
+          assert sum(q['stored_correct_positions'].values())==r['total_questions']
+          print("Reading routes:", q['no_excerpt_routes'])
+          print("Lexical triage:", {k:len(q[k]) for k in ('normalized_option_collisions','exact_prompt_groups','repeated_option_set_groups','repeated_distractor_groups','near_prompt_pairs')})
+          print("Cross-work distractor groups:", q['cross_work_distractor_groups'])
+          print("Top cross-work distractors:", [x for x in q['repeated_distractor_groups'] if x['works']>1][:8])
+          print("Exact prompt groups:", q['exact_prompt_groups'][:15])
+          print("Near prompt pairs:", q['near_prompt_pairs'][:15])
           PY
       - name: Optional preliminary literal comparison
         if: github.event_name == 'workflow_dispatch' && inputs.check_sources
