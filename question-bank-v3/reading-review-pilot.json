@@ -3458,28 +3458,28 @@
       "philological_review": "indicators_reviewed",
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
-      "note": "Η τοξευτική μεταφορά αποδίδει την επίδραση της ομορφιάς."
+      "note": "Σχολική HTML, γραμμές 21–22: η τοξευτική μεταφορά αποδίδει τη συναισθηματική οδύνη της ερωτικής έλξης· αναθεωρήθηκε η εκφώνηση."
     },
     {
       "question": "v3-enrich24-3-17-1",
       "philological_review": "indicators_reviewed",
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
-      "note": "Η μετάβαση από τη γενική εικόνα στον εξατομικευμένο ευθύ λόγο απαιτεί την πλήρη ενότητα."
+      "note": "Σχολική HTML, γραμμές 9–11: αντικαταστάθηκε ο δείκτης της μεταγενέστερης γενικής περιγραφής (γραμμή 15) με δείκτη από την αρχική παράγραφο που προηγείται της σκηνής Τζαλαχά."
     },
     {
       "question": "v3-enrich24-4-01-3",
       "philological_review": "indicators_reviewed",
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
-      "note": "Η επαναφορά του φυσικού στοιχείου συνδέει τη μυθολογική εικόνα με τις γυναίκες της Ζακύνθου."
+      "note": "Σχολική HTML, γραμμές 45–49 και 66–70: ελέγχθηκαν οι δύο στροφές και η επανάληψη κύματος και Ζεφύρων. Η ερώτηση διατηρήθηκε."
     },
     {
       "question": "v3-enrich24-4-01-4",
       "philological_review": "indicators_reviewed",
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
-      "note": "Οι αξιολογήσεις της ποιητικής φωνής δεν συνιστούν αυτόνομη ιστορική απόδειξη."
+      "note": "Σχολική HTML, γραμμές 14–18 και 121–125: διακρίνεται η ποιητική εξιδανίκευση από τη διασταύρωση ιστορικών ισχυρισμών. Η εκφώνηση εστιάζει στην τυραννία."
     },
     {
       "question": "v3-erofili-deep-03",
@@ -3585,6 +3585,55 @@
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
       "note": "Η επαναφορά του υποκειμένου και το ρήμα της απόφασης ελέγχθηκαν στην προτελευταία παράγραφο. Προστέθηκε δείκτης και αναθεωρήθηκαν οι παραπλανητές."
+    },
+    {
+      "question": "v3-enrich24-3-09-4",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Σχολική HTML, γραμμή 12: η τριμερής αξιολόγηση συνδέεται με την αμφισβήτηση της πατριαρχικής πατρότητας. Συμπληρώθηκε ο τρίτος δείκτης της απαρίθμησης."
+    },
+    {
+      "question": "v3-enrich24-3-10-3",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Σχολική HTML, γραμμή 17: η ειρωνική προτροπή, ο χρόνος εκμάθησης και η διάκριση πραγματικής από φαινομενική προκοπή τεκμηριώνουν την κριτική στην εκπαίδευση."
+    },
+    {
+      "question": "v3-enrich24-3-10-4",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Σχολική HTML, γραμμή 15: προστέθηκε ο δεύτερος δείκτης της αντίφασης μεταξύ προφορικής, γραπτής και φανταζόμενης γλώσσας."
+    },
+    {
+      "question": "v3-enrich24-3-14-4",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Σχολική HTML, γραμμές 6–7, 9–34: η σχολική εισαγωγή διακρίνει τη βιογραφία από την ανακρεοντική σύμβαση· δεν προστέθηκε χωρίο της νεότερης σχολικής εισαγωγής."
+    },
+    {
+      "question": "v3-enrich24-3-17-3",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Σχολική HTML, γραμμές 16–17: προστέθηκε η αιτιολόγηση του αφηγητή· ο φόβος προδοσίας δεν συνιστά γνώση της πρόθεσης της γυναίκας."
+    },
+    {
+      "question": "v3-enrich24-3-17-4",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Σχολική HTML, γραμμές 16–17: η συγκίνηση δεν αποδεικνύει ρητή μεταμέλεια ή αποδοχή της αιτιολόγησης από τον γιο."
+    },
+    {
+      "question": "v3-enrich24-3-18-4",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Σχολική HTML, γραμμές 8–10: η προφορική υπαγόρευση στον Τερτσέτη διακρίνεται από την αυτολεξεί σύγχρονη καταγραφή· δεν προστέθηκε χωρίο της νεότερης σχολικής εισαγωγής."
     }
   ]
 }
