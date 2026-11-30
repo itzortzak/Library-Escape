@@ -359,11 +359,14 @@ def anthology_skill_screen(questions):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--strict", action="store_true", help="Fail on incomplete source comparison or exact lexical collisions; requires --check-source")
     p.add_argument("--check-source", action="store_true", help="Opt in to network retrieval of official school pages")
     p.add_argument("--max-sources", type=int, default=0, help="Limit unique sources; 0 means all")
     p.add_argument("--timeout", type=float, default=8)
     p.add_argument("--output", type=Path)
     a = p.parse_args()
+    if a.strict and (not a.check_source or a.max_sources):
+        p.error("--strict requires --check-source and --max-sources 0")
     if a.max_sources < 0 or a.timeout <= 0:
         p.error("invalid source limit or timeout")
     files = sorted(f for f in BANK.glob("*-draft-*.json") if re.fullmatch(r"(bank|comparative|theory)-draft-\d+\.json", f.name))
@@ -474,6 +477,15 @@ def main():
             print(k + " (first 5):", json.dumps(cross[k][:5], ensure_ascii=False))
     else:
         print(out,end="")
+    if a.strict:
+        quality = report["quality_screen"]
+        failures = {k: len(quality[k]) for k in ("normalized_option_collisions", "exact_prompt_groups", "repeated_option_set_groups", "repeated_distractor_groups") if quality[k]}
+        failures.update({k: v for k, v in report["status_counts"].items() if k != "literal_match" and v})
+        if report["excerpt_records"] == 0:
+            failures["empty_excerpt_bank"] = 1
+        if failures:
+            raise ValueError("Publication audit failed: " + json.dumps(failures))
+        print("PASS: complete literal source comparison and no exact lexical collisions; not independent philological approval.")
 
 if __name__ == "__main__":
     main()

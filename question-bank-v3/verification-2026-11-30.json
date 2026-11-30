@@ -1,0 +1,114 @@
+{
+  "total_questions": 1399,
+  "literary_questions": 1299,
+  "questions_with_excerpts": 1143,
+  "excerpt_records": 1689,
+  "comparative_with_excerpts": 79,
+  "reviewed_indicators_questions": 610,
+  "status_counts": {
+    "literal_match": 1689
+  },
+  "date": "2026-11-30",
+  "base_commit": "9afd2a50779896f5154430350d9b53e1f4324d51",
+  "no_excerpt_routes": {
+    "translation_rights_pending": 80,
+    "author_rights_pending": 64,
+    "school_paratext": 12
+  },
+  "exact_lexical_collisions": {
+    "normalized_option_collisions": 0,
+    "exact_prompt_groups": 0,
+    "repeated_option_set_groups": 0,
+    "repeated_distractor_groups": 0
+  },
+  "coverage": {
+    "catalogue_entries": 115,
+    "covered_entries": 115,
+    "standalone_questions": 1199,
+    "comparative_participations": 200,
+    "standalone_skill_cells": 1067,
+    "combined_skill_cells": 1067,
+    "full_standalone_entries": 56,
+    "full_combined_entries": 56,
+    "missing_by_room": [
+      0,
+      52,
+      0,
+      0,
+      25,
+      0,
+      0,
+      0,
+      6,
+      0
+    ],
+    "missing_combined_by_room": [
+      0,
+      52,
+      0,
+      0,
+      25,
+      0,
+      0,
+      0,
+      6,
+      0
+    ],
+    "catalogue_drift": [],
+    "by_period": {
+      "Πρώτη περίοδος (10ος αι.–1453)": {
+        "entries": 21,
+        "questions": 214,
+        "standalone_skill_cells": 206,
+        "combined_skill_cells": 206
+      },
+      "Δεύτερη περίοδος (1453–1669)": {
+        "entries": 9,
+        "questions": 92,
+        "standalone_skill_cells": 85,
+        "combined_skill_cells": 85
+      },
+      "Τρίτη περίοδος (1669–1830)": {
+        "entries": 19,
+        "questions": 213,
+        "standalone_skill_cells": 180,
+        "combined_skill_cells": 180
+      },
+      "Επτανησιακή Σχολή": {
+        "entries": 14,
+        "questions": 148,
+        "standalone_skill_cells": 125,
+        "combined_skill_cells": 125
+      },
+      "Φαναριώτες και Ρομαντική Σχολή των Αθηνών": {
+        "entries": 12,
+        "questions": 123,
+        "standalone_skill_cells": 113,
+        "combined_skill_cells": 113
+      },
+      "Ξένη λογοτεχνία": {
+        "entries": 7,
+        "questions": 74,
+        "standalone_skill_cells": 68,
+        "combined_skill_cells": 68
+      },
+      "Νέα Αθηναϊκή Σχολή": {
+        "entries": 33,
+        "questions": 335,
+        "standalone_skill_cells": 290,
+        "combined_skill_cells": 290
+      }
+    }
+  },
+  "tests": [
+    "build-v3-preview.py: pass",
+    "navigation-check.cjs: 40 layouts, 2668 reachable positions",
+    "v3-preview-check.cjs: pass, 30-answer escape, persistence, mobile controls, all reading cards"
+  ],
+  "limits": [
+    "83 unrepresented work/skill combinations require genre-sensitive adjudication",
+    "144 questions retain links pending rights review; 12 concern school paratext",
+    "Literal matching and lexical uniqueness do not establish full semantic correctness",
+    "No independent editorial review, student trial or physical-device test"
+  ]
+}

@@ -4229,6 +4229,48 @@
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
       "note": "Σχολική HTML, γραμμή 26. Η συμπεριφορά του Ιησού διακρίνεται από την αντίδραση της ομάδας. Η πράξη του και η απάντησή του στον μαθητή αποκαλύπτουν έμμεσα την ιδιαίτερη στάση του. Συμπληρωματικό τεκμήριο, γραμμή 23."
+    },
+    {
+      "question": "v3-barbary-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_anthologized_poem",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "30/11/2026: άμεση αντιπαραβολή με σχολική HTML, έλεγχος μοναδικής ορθής επιλογής και συνάφειας τεκμηρίων. Διατήρηση στίχων και στροφών για παρατήρηση της μορφής."
+    },
+    {
+      "question": "v3-rodolinos-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_anthologized_poem",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "30/11/2026: άμεση αντιπαραβολή με σχολική HTML, έλεγχος μοναδικής ορθής επιλογής και συνάφειας τεκμηρίων. Διατήρηση στίχων και στροφών για παρατήρηση της μορφής."
+    },
+    {
+      "question": "v3-theatre-advanced-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_anthologized_poem",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "30/11/2026: άμεση αντιπαραβολή με σχολική HTML, έλεγχος μοναδικής ορθής επιλογής και συνάφειας τεκμηρίων. Διατήρηση στίχων και στροφών για παρατήρηση της μορφής."
+    },
+    {
+      "question": "v3-compare-dusk-theatre-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_anthologized_poem",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "30/11/2026: άμεση αντιπαραβολή με σχολική HTML, έλεγχος μοναδικής ορθής επιλογής και συνάφειας τεκμηρίων. Διατήρηση στίχων και στροφών για παρατήρηση της μορφής."
+    },
+    {
+      "question": "v3-free-advanced-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "30/11/2026: άμεση αντιπαραβολή με σχολική HTML, έλεγχος μοναδικής ορθής επιλογής και συνάφειας τεκμηρίων. Διατήρηση στίχων και στροφών για παρατήρηση της μορφής."
+    },
+    {
+      "question": "v3-sphrantzes-09",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "30/11/2026: άμεση αντιπαραβολή με σχολική HTML, έλεγχος μοναδικής ορθής επιλογής και συνάφειας τεκμηρίων. Αντικατάσταση απαίτησης εξωτερικής ιστοριογραφικής γνώσης με κριτική ανάγνωση υποθέσεων/υποσχέσεων."
     }
   ]
 }

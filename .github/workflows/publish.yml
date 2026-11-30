@@ -22,6 +22,8 @@ jobs:
         run: |
           python3 scripts/build-v3-preview.py
           node scripts/navigation-check.cjs
+      - name: Verify all literary excerpts before publication
+        run: python3 scripts/audit-literary-excerpts.py --check-source --strict --timeout 8 --output reading-audit.json
       - name: Check complete game and persistence
         run: |
           npm install --no-save --package-lock=false playwright@1.58.2
