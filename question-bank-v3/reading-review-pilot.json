@@ -2038,6 +2038,321 @@
       "context_review": "full_text_required",
       "rights_review": "public_domain_original_edition_pending",
       "note": "Ο δείκτης του προλόγου και η προστακτική του ποιήματος συνδέουν τον κοινωνικό σκοπό με τη δημόσια έκφραση."
+    },
+    {
+      "question": "v3-palamas-sparta-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η επιθυμία, το εμπόδιο και η αναμονή οριοθετούν τη συνθετική πορεία χωρίς πραγματοποίηση του στόχου."
+    },
+    {
+      "question": "v3-palamas-sparta-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι τρεις χρονικές και φωτιστικές ενδείξεις συνοδεύουν την πορεία από την προσδοκία στην εξάντληση."
+    },
+    {
+      "question": "v3-palamas-sparta-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ατομική αδυναμία συνδέεται με τη γενικότερη ανθρώπινη κατάσταση στην πλήρη περίοδο."
+    },
+    {
+      "question": "v3-palamas-prophetic-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η πτώση της Χώρας και η λύτρωση της Ψυχής συνιστούν τους αντίθετους πόλους."
+    },
+    {
+      "question": "v3-palamas-prophetic-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η διαφορετική απεύθυνση προς τη Χώρα και την Ψυχή αποτρέπει την ταύτιση της λύτρωσης με την επανάκτηση της παλαιάς ισχύος."
+    },
+    {
+      "question": "v3-palamas-satire-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι αναφορές στη δημόσια πολιτική, στη γλωσσική διαμάχη και στις πνευματικές αξίες εξετάζονται με τις σατιρικές συμφραζόμενες διατυπώσεις."
+    },
+    {
+      "question": "v3-palamas-satire-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι απαξιωτικές εικόνες συνδέουν τις δύο σατιρικές συνθέσεις."
+    },
+    {
+      "question": "v3-palamas-satire-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι ιστορικές αναφορές χρειάζονται το σχολικό γλωσσάρι και το πλήρες κείμενο· δεν δηλώνουν κυριολεκτική ταύτιση διαφορετικών εποχών."
+    },
+    {
+      "question": "v3-palamas-phaeacians-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η κτητική αντωνυμία συνδέει τις γεωγραφικές εικόνες με την εσωτερική αυτοπαρουσίαση."
+    },
+    {
+      "question": "v3-palamas-phaeacians-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι γεωγραφικές αναλογίες αποκτούν διαφορετικά ψυχικά γνωρίσματα στο πλήρες κείμενο."
+    },
+    {
+      "question": "v3-palamas-phaeacians-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η απελπισία συνυπάρχει με την εικόνα του εξερευνητή."
+    },
+    {
+      "question": "v3-palamas-phaeacians-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η κίνηση της φαντασίας αντιπαραβάλλεται με την εικόνα της ριζωμένης ύπαρξης."
+    },
+    {
+      "question": "v3-palamas-elements-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δείκτες εντοπίζουν την αντιστοίχιση, την επιστροφή και την ποιητική διάρκεια· η θεωρία των τεσσάρων στοιχείων εξηγείται στη σχολική σημείωση."
+    },
+    {
+      "question": "v3-palamas-elements-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι μελλοντικοί τύποι δηλώνουν την προσδοκώμενη επανένωση με τα στοιχεία."
+    },
+    {
+      "question": "v3-palamas-elements-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ευτυχία της επανένωσης συνυπάρχει με τη διατήρηση του ποιητικού παραπόνου."
+    },
+    {
+      "question": "v3-palamas-agora-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δύο επιθυμητοί τρόποι ζωής αντιπαραβάλλονται προς την αναγκαστική εργασία."
+    },
+    {
+      "question": "v3-palamas-agora-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αποξένωση αφορά και τους οικείους· η ματαίωση τεκμηριώνεται στον προηγούμενο στίχο της διπλής άρνησης."
+    },
+    {
+      "question": "v3-palamas-agora-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η δουλεία αποτελεί συμβολική εικόνα ανελευθερίας· το βιογραφικό πλαίσιο του βιοπορισμού διακρίνεται από την ποιητική εκφορά."
+    },
+    {
+      "question": "v3-drosinis-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι φυσικές και οικιακές εικόνες μεταβαίνουν στην κοινή συναισθηματική αποτίμηση."
+    },
+    {
+      "question": "v3-drosinis-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Ο τελευταίος σταθμός του βίου στηρίζει τη συμβολική ανάγνωση του χειμώνα ως δυνατότητα, όχι αποκλειστική ερμηνεία."
+    },
+    {
+      "question": "v3-krystallis-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η εσωτερική επιθυμία, η αδυναμία και η παράκληση συγκροτούν διαδοχικά στάδια."
+    },
+    {
+      "question": "v3-krystallis-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η παραλληλία με την ανάπτυξη του αετού και η εικόνα της σωματικής φθοράς χρειάζονται τους ενδιάμεσους στίχους."
+    },
+    {
+      "question": "v3-krystallis-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η επανάληψη και η δημώδης έκφραση είναι εμφανείς· η μέτρηση του δεκαπεντασύλλαβου απαιτεί ολόκληρους στίχους."
+    },
+    {
+      "question": "v3-chatzopoulos-loss-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η μετάβαση από τον ατομικό στον κοινό θρήνο δηλώνεται γραμματικά και με την προσφώνηση."
+    },
+    {
+      "question": "v3-chatzopoulos-loss-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αμυδρή αστρική εικόνα δημιουργεί υποβλητική ατμόσφαιρα."
+    },
+    {
+      "question": "v3-chatzopoulos-loss-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η εικόνα της αναζήτησης παραμένει ανοιχτή, όπως δείχνει η επιστροφή της επωδού."
+    },
+    {
+      "question": "v3-chatzopoulos-loss-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αόριστη αντωνυμία, η αμυδρότητα και η επάνοδος του ίδιου στίχου στηρίζουν τη συμβολιστική ανάγνωση."
+    },
+    {
+      "question": "v3-chatzopoulos-arrival-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Το δεύτερο ενικό δηλώνει την άφιξη· η αοριστία της ταυτότητας διαπιστώνεται στο πλήρες ποίημα."
+    },
+    {
+      "question": "v3-chatzopoulos-arrival-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι εικόνες του κελαηδήματος και των μαδημένων φύλλων τεκμηριώνουν την αντίθεση."
+    },
+    {
+      "question": "v3-chatzopoulos-arrival-03",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η χλωμάδα μεταφέρεται από την ανθρώπινη όψη στο τοπίο."
+    },
+    {
+      "question": "v3-chatzopoulos-arrival-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αντιθετική ατμόσφαιρα υποβάλλει αμφίσημη διάθεση και όχι βεβαιωμένο συναίσθημα συγκεκριμένου προσώπου."
+    },
+    {
+      "question": "v3-chatzopoulos-arrival-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δύο εικόνες επιτρέπουν την ερμηνεία της υποδοχής και του ενδεχόμενου αποχωρισμού, όχι της βέβαιης αναχώρησης."
+    },
+    {
+      "question": "v3-chatzopoulos-arrival-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η επανάληψη και οι διαφορετικές φυσικές εικόνες συνδέονται με τη συναισθηματική αμφισημία."
+    },
+    {
+      "question": "v3-malakasis-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Τα τρία σημεία οριοθετούν την προετοιμασία, την κλιμάκωση και τη συγκίνηση."
+    },
+    {
+      "question": "v3-malakasis-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η μέριμνα για την υπόληψη των νέων προκύπτει από τη συνέχεια της παραίνεσης."
+    },
+    {
+      "question": "v3-malakasis-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ηλικιακή διαφοροποίηση της συμμετοχής διαβάζεται μαζί με τους διαφορετικούς τρόπους ακρόασης."
+    },
+    {
+      "question": "v3-malakasis-08",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Το κύριο όνομα, το τοπίο και η ιδιωματική λέξη στηρίζουν την εντοπιότητα."
+    },
+    {
+      "question": "v3-griparis-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Οι δείκτες οριοθετούν τις σκηνές· η έκβαση του θαύματος μένει αβέβαιη στην κατακλείδα."
+    },
+    {
+      "question": "v3-griparis-05",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η σκοτεινή ατμόσφαιρα προαναγγέλλει τη σβέση της ιερής φλόγας."
+    },
+    {
+      "question": "v3-griparis-06",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η ρητή άρνηση της ελπίδας αντιπαρατίθεται στην επιθυμία θέασης."
+    },
+    {
+      "question": "v3-griparis-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αναλογία με τη νεότητα επιτρέπει τη συμβολική ερμηνεία· δεν καθορίζει μοναδική αντιστοίχιση της φλόγας με μια συγκεκριμένη αξία."
+    },
+    {
+      "question": "v3-porfyras-01",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η πρωτοπρόσωπη δήλωση σηματοδοτεί την προσωπική και δύσκολα εκφράσιμη εντύπωση."
+    },
+    {
+      "question": "v3-porfyras-02",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η βασική παρομοίωση, τα πρόσωπα και η αυλαία συγκροτούν τη θεατρική μεταμόρφωση."
+    },
+    {
+      "question": "v3-porfyras-04",
+      "philological_review": "indicators_reviewed",
+      "context_review": "selected_indicators",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η αρχική αμυδρότητα και η τελική αυλαία συνδέουν τη μεταβολή φωτός με τη θεατρική εικόνα."
+    },
+    {
+      "question": "v3-porfyras-07",
+      "philological_review": "indicators_reviewed",
+      "context_review": "full_text_required",
+      "rights_review": "public_domain_original_edition_pending",
+      "note": "Η μεταμόρφωση και η αμφίσημη διάθεση στηρίζουν τη συμβολιστική ανάγνωση· η μουσικότητα αξιολογείται στο πλήρες ποίημα."
     }
   ]
 }
