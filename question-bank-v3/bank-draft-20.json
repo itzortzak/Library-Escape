@@ -173,7 +173,7 @@
       "room": 9,
       "level": 2,
       "locator": "Εισαγωγικό σημείωμα, Σχεδίασμα Β΄ και Γ΄",
-      "text": "Μελέτησε στο σχολικό ανθολόγιο: Εισαγωγικό σημείωμα, Σχεδίασμα Β΄ και Γ΄.",
+      "text": "Συγκρίνετε τη σχολική εισαγωγή και τις καταλήξεις των στίχων των δύο σχεδιασμάτων.",
       "source": "Διονύσιος Σολωμός, «Ελεύθεροι Πολιορκημένοι», Κείμενα Νεοελληνικής Λογοτεχνίας Α΄ Λυκείου, ηλεκτρονική έκδοση.",
       "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_1.html",
       "sourceLocator": "Εισαγωγικό σημείωμα, Σχεδίασμα Β΄ και Γ΄",
@@ -259,7 +259,27 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "εμάθαν τ' όνομά σου",
+          "locator": "Β΄ Σχεδίασμα, απόσπ. 6, ανάμνηση",
+          "work": "Ελεύθεροι Πολιορκημένοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_1.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με την επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "Εδώ 'ναι χρεία να κατεβώ",
+          "locator": "ίδιο απόσπασμα, επιστροφή στο παρόν",
+          "work": "Ελεύθεροι Πολιορκημένοι",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD2_1.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με την επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-free-advanced-04",
@@ -328,7 +348,27 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "στην ταραχήν του κόσμου σβήνει",
+          "locator": "στ. 3",
+          "work": "Ερασιτέχνης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD3.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με την επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "προς κόσμον άλλον με φτερώνει",
+          "locator": "στ. 8",
+          "work": "Ερασιτέχνης",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD3.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με την επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-polylas-advanced-02",
@@ -606,7 +646,27 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "αγάπες, γαλανά βασιλεμένα",
+          "locator": "στ. 10",
+          "work": "Μούχρωμα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_2.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με την επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "μάτια ογρά και φιλιά και ανατριχίλες",
+          "locator": "στ. 11",
+          "work": "Μούχρωμα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexD6_2.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με την επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-dusk-advanced-03",
@@ -666,8 +726,8 @@
       "prompt": "Ποιο λογικό όριο έχει η αναλογία του Ασματίου ως επιχείρημα για την ερωτική πίστη;",
       "options": [
         "Η φυσική αντανάκλαση δεν αποτελεί εμπειρική απόδειξη για την ερωτική συμπεριφορά μιας ομάδας.",
-        "Η φυσική αντανάκλαση αποτελεί εμπειρικό τεκμήριο για τη διάρκεια κάθε ερωτικής σχέσης.",
-        "Η φυσική αντανάκλαση αποτελεί συγκεκριμένη μαρτυρία για τα κίνητρα της γυναίκας."
+        "Η αναλογία επιτρέπει την απόδειξη της γενίκευσης, επειδή η φυσική αντανάκλαση έχει σταθερή συμπεριφορά.",
+        "Η αναλογία αποδεικνύει την αμοιβαία απιστία των δύο ερωτευμένων, αφού και οι δύο εμφανίζονται να αποχωρούν."
       ],
       "correct": "Η φυσική αντανάκλαση δεν αποτελεί εμπειρική απόδειξη για την ερωτική συμπεριφορά μιας ομάδας.",
       "why": "Η ρητορική αναλογία εκφράζει την άποψη της ποιητικής φωνής. Δεν προσφέρει πραγματολογική τεκμηρίωση της έμφυλης γενίκευσης.",
@@ -675,7 +735,29 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Όπως βλέπεις εις την λίμνην",
+          "locator": "στ. 1",
+          "work": "Ασμάτιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_4.html",
+          "verifiedUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_4.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με την επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "Ούτω και",
+          "locator": "στ. 5",
+          "work": "Ασμάτιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_4.html",
+          "verifiedUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_4.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με την επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-asma-advanced-02",
@@ -704,7 +786,29 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "μη λέγε τα δεινά σου",
+          "locator": "στ. 9",
+          "work": "Ασμάτιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_4.html",
+          "verifiedUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_4.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με την επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "Όστις κρούει",
+          "locator": "στ. 11",
+          "work": "Ασμάτιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_4.html",
+          "verifiedUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_4.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με την επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-asma-advanced-03",
@@ -733,7 +837,19 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "αι στιγμαί εκείναι θα διαγραφώσι πάσαι",
+          "locator": "στ. 7",
+          "work": "Ασμάτιον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_4.html",
+          "verifiedUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_4.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με την επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-chatz-loss-advanced-01",
@@ -802,7 +918,27 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Δε γυρεύω ξένο, δε ρωτώ κρυφό",
+          "locator": "α΄ στροφή",
+          "work": "Δε γυρεύω ξένο",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG5.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με την επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "κάτι μου έχουν πάρει",
+          "locator": "α΄ στροφή",
+          "work": "Δε γυρεύω ξένο",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG5.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με την επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-chatz-loss-advanced-03",
@@ -831,7 +967,27 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "χαμένο κάποιο μυστικό",
+          "locator": "γ΄ στροφή",
+          "work": "Δε γυρεύω ξένο",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG5.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με την επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "δρόμο μυστικό",
+          "locator": "δ΄ στροφή",
+          "work": "Δε γυρεύω ξένο",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG5.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με την επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-chatz-arrival-advanced-01",
@@ -900,7 +1056,36 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "η μέρα ήταν χλωμή",
+          "locator": "α΄ στροφή",
+          "work": "Ήρθες",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG5.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με την επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "η θάλασσα χλωμή",
+          "locator": "δ΄ στροφή",
+          "work": "Ήρθες",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG5.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με την επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "κι όλοι κοιτάζανε χλωμοί",
+          "locator": "δ΄ στροφή",
+          "work": "Ήρθες",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG5.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με την επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-chatz-arrival-advanced-03",
@@ -920,8 +1105,8 @@
       "prompt": "Πώς λειτουργούν οι αντιθετικοί και προσθετικοί σύνδεσμοι που ακολουθούν τη δήλωση της άφιξης στο Ήρθες;",
       "options": [
         "Συσχετίζουν την άφιξη με εικόνες υποδοχής αλλά και με εικόνες αβεβαιότητας.",
-        "Συσχετίζουν την άφιξη με εικόνες υποδοχής που καταργούν κάθε αβεβαιότητα.",
-        "Συσχετίζουν την άφιξη με εικόνες αβεβαιότητας που αναιρούν το ίδιο το γεγονός."
+        "Οι σύνδεσμοι οργανώνουν χρονική ακολουθία με σαφή κατάληξη την αναχώρηση του πλοίου.",
+        "Οι σύνδεσμοι εισάγουν αποκλειστικά ενδείξεις χαράς, ενώ οι αρνητικές εικόνες μένουν ασύνδετες με την άφιξη."
       ],
       "correct": "Συσχετίζουν την άφιξη με εικόνες υποδοχής αλλά και με εικόνες αβεβαιότητας.",
       "why": "Η προσθήκη θετικών εικόνων και η αντιθετική εισαγωγή δυσμενών εικόνων διατηρούν την αμφισημία χωρίς να ακυρώνουν τη δήλωση της άφιξης.",
@@ -929,7 +1114,27 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "ήρθες, μα με απλωμένα τα πανιά",
+          "locator": "α΄ στροφή",
+          "work": "Ήρθες",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG5.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με την επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "αλλά τα φύλλα στα κλαδιά",
+          "locator": "γ΄ στροφή",
+          "work": "Ήρθες",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG5.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με την επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-theatre-advanced-01",
@@ -958,7 +1163,27 @@
       "type": "choice",
       "status": "draft_text_checked",
       "legacyAction": "enrichment",
-      "category": "anthology_deepening"
+      "category": "anthology_deepening",
+      "excerpts": [
+        {
+          "text": "Μόλις φαινόταν η σκηνή",
+          "locator": "στ. 3",
+          "work": "Το θέατρο",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG8.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με την επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        },
+        {
+          "text": "μακριά μου οι θεατρίνοι",
+          "locator": "στ. 4",
+          "work": "Το θέατρο",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG8.html",
+          "rights": "Παλαιό πρωτότυπο· εκκρεμεί εκδοτικός έλεγχος της σχολικής μεταγραφής.",
+          "verification": "Αντιπαραβολή με την επίσημη σχολική HTML, 30 Νοεμβρίου 2026· εκκρεμεί αυτοματοποιημένος επανέλεγχος.",
+          "scope": "Επιλεγμένος δείκτης· απαιτείται ανάγνωση συμφραζομένων."
+        }
+      ]
     },
     {
       "id": "v3-theatre-advanced-02",
@@ -1010,7 +1235,7 @@
       "room": 9,
       "level": 2,
       "locator": "Στίχοι 1–4, 5–8, 9–12",
-      "text": "Μελέτησε στο σχολικό ανθολόγιο: Στίχοι 1–4, 5–8, 9–12.",
+      "text": "Ελέγξτε ανά τετράστιχο τις τέσσερις καταλήξεις των στίχων, όχι μόνο ένα απομονωμένο χωρίο.",
       "source": "Λάμπρος Πορφύρας, «Το θέατρο», Κείμενα Νεοελληνικής Λογοτεχνίας Α΄ Λυκείου, ηλεκτρονική έκδοση.",
       "sourceUrl": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG8.html",
       "sourceLocator": "Στίχοι 1–4, 5–8, 9–12",
