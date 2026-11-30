@@ -64,7 +64,7 @@ passage=function(q){
   const verified=selected.find(e=>e.verifiedUrl&&v3SafeSource(e.verifiedUrl));
   const readingUrl=verified?verified.verifiedUrl:r.url;
   const link=v3SafeSource(readingUrl)?'<a target="_blank" rel="noopener noreferrer" href="'+esc(readingUrl)+'">'+title+'</a>':title;
-  return '<section class="v3-reading-card" style="border:1px solid #8d7858;border-radius:8px;padding:.65em .8em;margin:.5em 0"><p class="source" style="margin:0 0 .35em"><strong>'+label+heading+'</strong></p>'+ (blocks||'<p class="source">Το συγκεκριμένο χωρίο δεν έχει ενσωματωθεί αυτούσιο. Μελέτησέ το από την παραπομπή.</p>')+(blocks?'<p class="source v3-context-note">Για τα πλήρη συμφραζόμενα, συμβουλεύσου το σχολικό κείμενο.</p>':'')+'<p class="source">Σχολικό ανθολόγιο: '+link+'</p></section>';
+  return '<section class="v3-reading-card" style="border:1px solid #8d7858;border-radius:8px;padding:.65em .8em;margin:.5em 0"><p class="source" style="margin:0 0 .35em"><strong>'+label+heading+'</strong></p>'+ (blocks||'<p class="source">Διάβασε το σχετικό χωρίο από το σχολικό ανθολόγιο.</p>')+(blocks?'<p class="source v3-context-note">Για τα πλήρη συμφραζόμενα, συμβουλεύσου το σχολικό κείμενο.</p>':'')+'<p class="source">Σχολικό ανθολόγιο: '+link+'</p></section>';
  }).join('');
  return '<div class="v3-reading" aria-label="Κείμενα προς μελέτη"><p class="source"><strong>Κείμενα προς μελέτη</strong></p>'+cards+'</div>';
 };
@@ -87,17 +87,19 @@ menu=function(){
  filterValues();
 };
 function selectV3Rooms(rows,level){
- const workCounts=new Map();
+ const workCounts=new Map(),sessionLevelCounts={1:0,2:0,3:0};
  const out=rows.map(({r,questions,count})=>{
   const pool=shuffle(questions),picked=[],used=new Set(),levelCounts={1:0,2:0,3:0};
   // Reset this eligible pool only when its previous cycle has ended.
   if(pool.every(q=>v3Seen.has(q.id)))for(const q of pool)v3Seen.delete(q.id);
   while(picked.length<count){
    const candidates=pool.filter(q=>!used.has(q.id));
+   // Prefer unseen questions; balance difficulty locally, then across the whole session.
    candidates.sort((a,b)=>Number(v3Seen.has(a.id))-Number(v3Seen.has(b.id))
-    +(0) || (level==='all'?levelCounts[a.level]-levelCounts[b.level]:0)
+    || (level==='all'?levelCounts[a.level]-levelCounts[b.level]:0)
+    || (level==='all'?sessionLevelCounts[a.level]-sessionLevelCounts[b.level]:0)
     || (workCounts.get(a.work)||0)-(workCounts.get(b.work)||0));
-   const q=candidates[0];if(!q)break;used.add(q.id);picked.push(q);levelCounts[q.level]++;workCounts.set(q.work,(workCounts.get(q.work)||0)+1);
+   const q=candidates[0];if(!q)break;used.add(q.id);picked.push(q);levelCounts[q.level]++;sessionLevelCounts[q.level]++;workCounts.set(q.work,(workCounts.get(q.work)||0)+1);
   }
   for(const q of picked)v3Seen.add(q.id);
   if(level==='all')picked.sort((a,b)=>a.level-b.level);
