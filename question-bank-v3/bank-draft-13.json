@@ -29,7 +29,19 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "μια δημόσια έμμετρη επιστολή που απευθύνει ο ποιητής στο νεαρό βασιλιά Όθωνα",
+          "locator": "Σχολική εισαγωγή, χαρακτηρισμός της Επιστολής",
+          "work": "Επιστολή προς τον βασιλέα της Ελλάδος Όθωνα",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexE_1.html",
+          "rights": "Σύντομο παράθεμα σχολικού παρακειμένου για τεκμηρίωση συγκεκριμένης ερώτησης.",
+          "verification": "Αντιπαραβολή με επίσημη σχολική HTML, 30/11/2026.",
+          "scope": "Σχολικό παρακείμενο· δεν είναι στίχος ή λόγος του λογοτεχνικού έργου.",
+          "kind": "school_paratext"
+        }
+      ]
     },
     {
       "id": "v3-soutsos-02",
@@ -1662,7 +1674,19 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "ο Ορφέας συνόδευσε τους Αργοναύτες στην εκστρατεία τους",
+          "locator": "Σχολική ερώτηση 1, επεξηγηματική παρένθεση",
+          "work": "Το άσμα του Ορφέως",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_htmlempl/indexE_5.html",
+          "rights": "Σύντομο παράθεμα σχολικού παρακειμένου για τεκμηρίωση συγκεκριμένης ερώτησης.",
+          "verification": "Αντιπαραβολή με επίσημη σχολική HTML, 30/11/2026.",
+          "scope": "Σχολικό παρακείμενο· δεν είναι στίχος ή λόγος του λογοτεχνικού έργου.",
+          "kind": "school_paratext"
+        }
+      ]
     },
     {
       "id": "v3-palaiologos-01",

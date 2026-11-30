@@ -338,7 +338,19 @@
       "note": "Ο οδηγός ανάγνωσης δεν είναι αυτούσιο χωρίο. Επιλέγεται η καλύτερα τεκμηριωμένη απάντηση.",
       "type": "choice",
       "status": "draft_text_checked",
-      "legacyAction": "new_work"
+      "legacyAction": "new_work",
+      "excerpts": [
+        {
+          "text": "στηρίζεται σε μια απόκρυφη ευαγγελική παράδοση",
+          "locator": "Σχολική εισαγωγή, πρώτη πρόταση",
+          "work": "Άγραφον",
+          "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2700/Keimena-Neoellinikis-Logotechnias_A-Lykeiou_html-empl/indexG9_1.html",
+          "rights": "Σύντομο παράθεμα σχολικού παρακειμένου για τεκμηρίωση συγκεκριμένης ερώτησης.",
+          "verification": "Αντιπαραβολή με επίσημη σχολική HTML, 30/11/2026.",
+          "scope": "Σχολικό παρακείμενο· δεν είναι στίχος ή λόγος του λογοτεχνικού έργου.",
+          "kind": "school_paratext"
+        }
+      ]
     },
     {
       "id": "v3-sikelianos-march-01",

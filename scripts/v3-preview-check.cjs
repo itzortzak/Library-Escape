@@ -12,8 +12,8 @@ const assert=require('node:assert/strict');
   assert.equal(await page.getByText('Εισαγωγή προόδου JSON',{exact:true}).filter({visible:true}).count(),0);
   assert.equal(await page.getByText(/εκκρεμούν ανεξάρτητη αξιολόγηση/).filter({visible:true}).count(),0);
   assert.equal(await page.locator('#collection').inputValue(),'v3-reviewed');
-  assert.equal(await page.evaluate(()=>V3_DATA.length),1399);
-  assert.equal(await page.evaluate(()=>V3_REVIEWED.flat().length),1399);
+  assert.equal(await page.evaluate(()=>V3_DATA.length),1414);
+  assert.equal(await page.evaluate(()=>V3_REVIEWED.flat().length),1414);
   assert.equal(await page.evaluate(()=>available().reduce((n,r)=>n+r.count,0)),30);
   // Validate rendering of every school reference, not just a random session.
   const missingSources=await page.evaluate(()=>V3_DATA.filter(q=>{const div=document.createElement('div');div.innerHTML=passage(q);const links=[...div.querySelectorAll('a[href]')];const refs=q.sourceRefs?.length?q.sourceRefs:[{url:q.sourceUrl}];return links.length!==refs.length||links.some(a=>!v3SafeSource(a.href))}).map(q=>q.id));
@@ -46,10 +46,12 @@ const assert=require('node:assert/strict');
     if(q.excerpts?.length){
      count++;if(q.category==='comparative'&&cards.every(c=>c.querySelector('.v3-excerpt')))paired++;
      if(quotes.length!==q.excerpts.length||q.excerpts.some(e=>!quotes.some(x=>x.textContent===e.text)))failures.push(q.id);
+     if(q.excerpts.some(e=>e.kind==='school_paratext')&&!div.textContent.includes('Σχολικό σημείωμα'))failures.push(q.id+' paratext label');
      if(quotes.some(x=>x.style.whiteSpace!=='pre-wrap')||cards.filter(c=>c.querySelector('.v3-excerpt')).some(c=>!c.querySelector('.v3-context-note')))failures.push(q.id);
      const old={...q};delete old.excerpts;delete old.readingRefs;
      if(passage(old)!==passage(q))failures.push(q.id+' saved-game reading');
-    }else{fallback++;if(quotes.length||!div.textContent.includes('Διάβασε το σχετικό χωρίο από το σχολικό ανθολόγιο.'))failures.push(q.id);}
+    }else{fallback++;if(quotes.length||!div.textContent.includes('Διάβασε το σχετικό χωρίο από το σχολικό ανθολόγιο.')||!div.querySelector('.v3-reading-guide')?.textContent.includes(q.text))failures.push(q.id);
+     const stale={...q,text:'OLD SAVED GUIDE'};if(passage(stale)!==passage(q))failures.push(q.id+' stale guide');}
    }
    return {count,paired,fallback,failures};
   });
@@ -64,15 +66,15 @@ const assert=require('node:assert/strict');
   const expected={count:literary.filter(q=>q.excerpts?.length).length,
    paired:literary.filter(q=>q.category==='comparative'&&q.excerpts?.length&&q.sourceRefs?.length===2&&q.sourceRefs.every((r,i)=>q.excerpts.some(e=>e.url===r.url&&e.work===(r.work||q.work.split(' / ')[i])))).length,
    fallback:literary.filter(q=>!q.excerpts?.length).length};
-  assert.equal(bank.length,1399);
-  assert.equal(literary.length,1299);
+  assert.equal(bank.length,1414);
+  assert.equal(literary.length,1314);
   assert(expected.count>=655&&expected.paired>=32,JSON.stringify(expected));
   assert.deepEqual({count:reading.count,paired:reading.paired,fallback:reading.fallback},expected);
   console.log('PASS: reading cards, exact excerpt rendering, comparative pairs and saved-game references:',reading);
   assert.equal(await page.evaluate(()=>v3SafeSource('https://dev.old.ebooks.edu.gr/modules/ebook/show.php/DSGL-A111/262/1917,6376/')),true);
   assert.equal(await page.evaluate(()=>v3SafeSource('https://ebooks.edu.gr.example.org/ebooks/')),false);
   await page.selectOption('#count','all');
-  assert.equal(await page.evaluate(()=>available().reduce((n,r)=>n+r.count,0)),1399);
+  assert.equal(await page.evaluate(()=>available().reduce((n,r)=>n+r.count,0)),1414);
   const sections=await page.evaluate(()=>[...$('period').options].map(o=>o.value));
   for(const name of ['Δημοτικό τραγούδι','Παραλογές','Ακριτικά τραγούδια','Του Χάροντα – Του Κάτω Κόσμου','Ιστορικά τραγούδια','Κλέφτικα τραγούδια','Η λόγια δημιουργία','Κρητική λογοτεχνία','Νεοελληνικός Διαφωτισμός','Απομνημονεύματα','Δημοτικισμός'])assert(sections.includes(name),name);
   for(const section of sections.filter(x=>x!=='all')){
@@ -179,6 +181,6 @@ const assert=require('node:assert/strict');
   else{for(let i=0;i<mobile.idx;i++)await p.click('#dialNext');await p.click('#dialSelect')}
   assert.equal(await p.evaluate(()=>s.right),1);
   assert.deepEqual(errors,[]);
-  console.log('PASS: v3 menu, 1399/1399 counts, school sections, surname order, individual author and level filters, 60 unique selections, 30-answer 10-room escape, source links, save/resume, mobile visible controls. Correct positions:',positions);
+  console.log('PASS: v3 menu, 1414/1414 counts, school sections, surname order, individual author and level filters, 60 unique selections, 30-answer 10-room escape, source links, save/resume, mobile visible controls. Correct positions:',positions);
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exit(1)});
