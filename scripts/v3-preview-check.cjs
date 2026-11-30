@@ -31,7 +31,7 @@ const assert=require('node:assert/strict');
      if(quotes.some(x=>x.style.whiteSpace!=='pre-wrap')||cards.filter(c=>c.querySelector('.v3-excerpt')).some(c=>!c.querySelector('.v3-context-note')))failures.push(q.id);
      const old={...q};delete old.excerpts;delete old.readingRefs;
      if(passage(old)!==passage(q))failures.push(q.id+' saved-game reading');
-    }else{fallback++;if(quotes.length||!div.textContent.includes('δεν έχει ενσωματωθεί αυτούσιο'))failures.push(q.id);}
+    }else{fallback++;if(quotes.length||!div.textContent.includes('Διάβασε το σχετικό χωρίο από το σχολικό ανθολόγιο.'))failures.push(q.id);}
    }
    return {count,paired,fallback,failures};
   });
@@ -93,6 +93,29 @@ const assert=require('node:assert/strict');
   assert.equal(selection.a.length,30);assert.equal(selection.b.length,30);
   assert.equal(new Set([...selection.a,...selection.b]).size,60);
   assert.deepEqual(selection.levels,{1:10,2:10,3:10});
+  // Mixed sessions with one question per room must not favour one level.
+  await page.selectOption('#count','1');
+  const short=await page.evaluate(()=>{
+   v3Seen.clear();delStore(V3_SEEN);
+   const a=selectV3Rooms(available(),'all').flatMap(r=>r.questions);
+   const b=selectV3Rooms(available(),'all').flatMap(r=>r.questions);
+   const counts=qs=>[1,2,3].map(l=>qs.filter(q=>q.level===l).length);
+   return {a:a.map(q=>q.id),b:b.map(q=>q.id),levelsA:counts(a),levelsB:counts(b)};
+  });
+  assert.equal(short.a.length,10);assert.equal(short.b.length,10);
+  assert.equal(new Set([...short.a,...short.b]).size,20);
+  for(const counts of [short.levelsA,short.levelsB])assert(Math.max(...counts)-Math.min(...counts)<=1,JSON.stringify(counts));
+  console.log('PASS: globally balanced one-question-per-room sessions:',short.levelsA,short.levelsB);
+  // A filtered pool need not contain all levels. Never invent or repeat items
+  // inside a session just to meet an artificial quota.
+  const constrained=await page.evaluate(()=>{
+   v3Seen.clear();delStore(V3_SEEN);
+   const pool=V3_ROOMS[0].filter(q=>q.level===1).slice(0,2);
+   return selectV3Rooms([{r:0,questions:pool,count:2}],'all')[0].questions.map(q=>({id:q.id,level:q.level}));
+  });
+  assert.equal(constrained.length,2);assert.equal(new Set(constrained.map(q=>q.id)).size,2);
+  assert(constrained.every(q=>q.level===1));
+  await page.selectOption('#count','3');
   await page.evaluate(()=>{v3Seen.clear();delStore(V3_SEEN)});
   await page.click('#go');
   assert.equal(await page.evaluate(()=>s.total),30);
