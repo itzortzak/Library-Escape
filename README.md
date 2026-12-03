@@ -1,6 +1,6 @@
 # Απόδραση από τη Βιβλιοθήκη 3D
 
-v3.0.0-rc.5 — Το μυστήριο του χαμένου χειρογράφου.
+v3.0.0-rc.6 — Το μυστήριο του χαμένου χειρογράφου.
 
 [Παίξτε](https://itzortzak.github.io/Library-Escape/) · [Εκδόσεις](https://github.com/itzortzak/Library-Escape/releases)
 
