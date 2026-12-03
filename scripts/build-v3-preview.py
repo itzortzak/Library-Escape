@@ -117,6 +117,12 @@ html = html[:a] + "let rooms=selectV3Rooms(rows,level);" + html[b:]
 payload = json.dumps(questions, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
 runtime = (root / "scripts/v3-preview-runtime.js").read_text(encoding="utf-8")
 replace_once("menu();requestAnimationFrame(frame);", "const V3_DATA="+payload+";\n"+runtime+"\nmenu();requestAnimationFrame(frame);")
+# Distinguish the ten thematic rooms in the menu without changing their order or data.
+room_accents = ["#d9b96d", "#8bc2cd", "#c5a5e5", "#e7a58d", "#a9c88b", "#e7c57f", "#9eb9e9", "#d7a1b4", "#b8c2a0", "#d8d1bd"]
+room_css = ".checkgrid label:has(input[data-room]){border-inline-start:3px solid var(--room-accent,#d7b87b);padding:4px 7px;border-radius:4px}.checkgrid label:has(input[data-room]:checked){background:#ffffff0b}.checkgrid input[data-room]{accent-color:var(--room-accent,#d7b87b)}"
+for i, accent in enumerate(room_accents):
+    room_css += f'.checkgrid label:has(input[data-room][value="{i}"]){{--room-accent:{accent}}}'
+replace_once("</style>", room_css + "\\n</style>")
 scripts = re.findall(r"<script[^>]*>(.*?)</script>", html, re.S)
 assert len(scripts) == 3
 with tempfile.TemporaryDirectory() as td:
