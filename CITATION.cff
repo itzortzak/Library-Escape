@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the specific archived release."
+type: software
+title: "Απόδραση από τη Βιβλιοθήκη 3D"
+authors:
+  - family-names: "Tzortzakakis"
+    given-names: "Ioannis"
+abstract: "Educational escape-room software for the Greek first-year upper-secondary literature curriculum. The current release candidate requires independent philological evaluation and review of embedded literary excerpts before permanent archiving."
+repository-code: "https://github.com/itzortzak/Library-Escape"
+keywords:
+  - "literature education"
+  - "game-based learning"
+  - "escape room"
