@@ -65,6 +65,52 @@ const assert=require('node:assert/strict');
    assert.deepEqual(opening,{scroll:0,focused:true,visible:true});
   }
   await readingPage.close();
+  // Independent practice uses actual menu, leaves 3D state intact, and resumes after reload.
+  const practiceContext=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:2});
+  const practicePage=await practiceContext.newPage(),practiceErrors=[];
+  practicePage.on('pageerror',e=>practiceErrors.push(e.message));
+  await practicePage.goto('http://127.0.0.1:8766');
+  await practicePage.locator('[data-v3-preset="1"]').click();
+  await practicePage.click('#go');
+  await practicePage.click('#menuBtn');
+  const original3D=await practicePage.evaluate(()=>({save:getStore(STORE),seen:getStore(V3_SEEN)}));
+  assert(original3D.save);
+  await practicePage.click('#toggleRooms');
+  assert(await practicePage.locator('#v3-practice-start').isDisabled());
+  await practicePage.locator('[data-room="0"]').check();
+  await practicePage.locator('[data-room="1"]').check();
+  await practicePage.locator('[data-v3-preset="1"]').click();
+  await practicePage.click('#v3-practice-start');
+  const practiceIds=await practicePage.evaluate(()=>v3Practice.ids);
+  assert.equal(practiceIds.length,2);
+  assert.equal(new Set(practiceIds).size,2);
+  assert.deepEqual(await practicePage.evaluate(()=>v3Practice.ids.map(id=>V3_BY_ID.get(id).room)),[0,1]);
+  assert(await practicePage.locator('#v3-practice-next').isDisabled());
+  assert.equal(await practicePage.evaluate(()=>document.activeElement.id),'dialogTitle');
+  const firstAnswer=await practicePage.evaluate(()=>V3_BY_ID.get(v3Practice.ids[0]).options.find(a=>a!==V3_BY_ID.get(v3Practice.ids[0]).correct));
+  await practicePage.getByRole('button',{name:firstAnswer,exact:true}).click();
+  assert.equal(await practicePage.locator('[data-practice-answer]:disabled').count(),3);
+  assert((await practicePage.locator('#v3-practice-feedback').textContent()).includes('Λανθασμένη'));
+  await practicePage.click('#v3-practice-pause');
+  await practicePage.reload();
+  await practicePage.click('#v3-practice-resume');
+  assert((await practicePage.locator('#dialogTitle').textContent()).includes('2/2'));
+  const correct=await practicePage.evaluate(()=>V3_BY_ID.get(v3Practice.ids[1]).correct);
+  await practicePage.getByRole('button',{name:correct,exact:true}).click();
+  await practicePage.click('#v3-practice-next');
+  assert.equal(await practicePage.locator('#v3-practice-score').textContent(),'1/2');
+  await practicePage.click('#v3-practice-review');
+  assert.equal(await practicePage.locator('#v3-practice-review-list details').count(),2);
+  await practicePage.click('#v3-practice-retry');
+  assert.deepEqual(await practicePage.evaluate(()=>v3Practice.ids),[practiceIds[0]]);
+  assert.equal(await practicePage.evaluate(()=>v3Practice.answers.length),0);
+  assert.deepEqual(await practicePage.evaluate(()=>({save:getStore(STORE),seen:getStore(V3_SEEN)})),original3D);
+  await practicePage.click('#v3-practice-pause');
+  assert(await practicePage.locator('#resumeGame').isVisible());
+  assert.deepEqual(practiceErrors,[]);
+  await practiceContext.close();
+  console.log('PASS: independent practice, mobile controls, scoring, review, retry, reload and separate 3D persistence');
+
 
   const reading=await page.evaluate(()=>{
    let count=0,paired=0,fallback=0,failures=[];
