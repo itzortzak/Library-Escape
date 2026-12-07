@@ -264,3 +264,97 @@ menu=function(){
  if($('v3-practice-resume'))$('v3-practice-resume').onclick=v3PracticeQuestion;
  updateMenu();
 };
+
+
+// Optional navigation guidance: route through walkable cells, never teleport or solve puzzles.
+function v3NavPath(l,from,to){
+ if(!l||!from||!to||!isClear(l,...from,.18)||!isClear(l,...to,.18))return [];
+ const sx=Math.floor(from[0]),sz=Math.floor(from[1]),tx=Math.floor(to[0]),tz=Math.floor(to[1]);
+ const key=(x,z)=>z*W+x, start=key(sx,sz),end=key(tx,tz);
+ const queue=[start],parents=new Map([[start,null]]);
+ for(let i=0;i<queue.length&&!parents.has(end);i++){
+  const n=queue[i],x=n%W,z=Math.floor(n/W);
+  for(const [dx,dz] of [[1,0],[-1,0],[0,1],[0,-1]]){
+   const nx=x+dx,nz=z+dz,k=key(nx,nz);
+   if(nx<0||nx>=W||nz<0||nz>=H||parents.has(k)||!isClear(l,nx+.5,nz+.5,.22))continue;
+   parents.set(k,n);queue.push(k);
+  }
+ }
+ if(!parents.has(end))return [];
+ const points=[];
+ for(let n=end;n!==null;n=parents.get(n))points.push([n%W+.5,Math.floor(n/W)+.5]);
+ return points.reverse();
+}
+let v3NavCache=null,v3NavEnabled=false,v3NavExpanded=false;
+function v3NavGoal(){
+ if(!s||s.done||!target)return null;
+ const stairsNeeded=s.floor!==s.targetFloor&&room()&&upperRooms.includes(room().r);
+ return {point:stairsNeeded?stairEntry():target,kind:stairsNeeded?'stairs':isGate()?'gate':'question',floor:s.targetFloor};
+}
+function v3NavRoute(goal){
+ if(!goal)return [];
+ const key=[Math.floor(cam.x),Math.floor(cam.z),...goal.point].join(',');
+ if(!v3NavCache||v3NavCache.layout!==layout||v3NavCache.key!==key){
+  v3NavCache={layout,key,path:v3NavPath(layout,[cam.x,cam.z],goal.point)};
+ }
+ return v3NavCache.path;
+}
+function v3NavWaypoint(goal,path){
+ if(!path.length)return null;
+ const first=path[0];
+ if(Math.hypot(cam.x-first[0],cam.z-first[1])>.35)return first;
+ return path[1]||goal.point;
+}
+function v3NavDirection(goal,path){
+ const point=v3NavWaypoint(goal,path);if(!point)return 'Δεν βρέθηκε βατή διαδρομή. Χρησιμοποίησε τον χάρτη ή τη λειτουργία χωρίς πλοήγηση.';
+ if(goal.kind==='stairs'&&Math.hypot(cam.x-goal.point[0],cam.z-goal.point[1])<.82)return 'Βρίσκεσαι στην κλίμακα. Άλλαξε όροφο.';
+ if(goal.kind!=='stairs'&&near())return 'Ο στόχος είναι κοντά. Πάτησε E ή Αλληλεπίδραση.';
+ const a=Math.atan2(point[1]-cam.z,point[0]-cam.x)-cam.a;
+ const d=Math.atan2(Math.sin(a),Math.cos(a));
+ return Math.abs(d)<Math.PI/8?'Κινήσου εμπρός.':Math.abs(d)>Math.PI*7/8?'Στρέψου προς τα πίσω.':d>0?'Στρέψου δεξιά.':'Στρέψου αριστερά.';
+}
+const v3MapBase=drawMap;
+drawMap=function(){
+ v3MapBase();
+ const goal=v3NavGoal(),active=!!goal,map=$('map'),bar=$('v3-nav-panel');
+ if(!bar)return;
+ bar.hidden=!active;
+ if(!active)return;
+ const path=v3NavEnabled?v3NavRoute(goal):[];
+ const floorText='Τρέχων όροφος: '+(s.floor?'άνω όροφος':'ισόγειο')+' · Στόχος: '+(goal.kind==='stairs'?'κλίμακα προς '+(goal.floor?'τον άνω όροφο':'το ισόγειο'):goal.kind==='gate'?'θύρα':'επόμενος γρίφος');
+ if($('v3-nav-status').textContent!==floorText)$('v3-nav-status').textContent=floorText;
+ $('v3-nav-direction').textContent=v3NavEnabled?v3NavDirection(goal,path):'Η διαδρομή είναι προαιρετική. Μπορείς να εξερευνήσεις ελεύθερα.';
+ $('v3-nav-turn').disabled=!v3NavEnabled||!path.length||modal||!!opening;
+ $('v3-nav-toggle').setAttribute('aria-pressed',String(v3NavEnabled));
+ $('v3-map-expand').disabled=map.hidden;
+ $('v3-map-expand').setAttribute('aria-pressed',String(v3NavExpanded&&!map.hidden));
+ $('v3-map-large').hidden=!v3NavExpanded||map.hidden;
+ if(path.length&&!map.hidden){
+  const c=map.getContext('2d'),sz=Math.min(map.width/W,map.height/H),ox=(map.width-W*sz)/2,oy=(map.height-H*sz)/2;
+  c.save();c.strokeStyle='#7ee9ff';c.lineWidth=2;c.lineJoin='round';c.lineCap='round';c.setLineDash([3,3]);
+  c.beginPath();c.moveTo(ox+cam.x*sz,oy+cam.z*sz);
+  for(const [x,z] of path)c.lineTo(ox+x*sz,oy+z*sz);
+  c.lineTo(ox+goal.point[0]*sz,oy+goal.point[1]*sz);c.stroke();c.restore();
+ }
+ if(!$('v3-map-large').hidden){
+  const large=$('v3-map-large'),ctx=large.getContext('2d');
+  ctx.clearRect(0,0,large.width,large.height);ctx.drawImage(map,0,0,large.width,large.height);
+ }
+};
+const v3NavPanel=document.createElement('section');
+v3NavPanel.id='v3-nav-panel';v3NavPanel.className='panel';v3NavPanel.hidden=true;
+v3NavPanel.setAttribute('aria-label','Προσανατολισμός στη βιβλιοθήκη');
+v3NavPanel.innerHTML='<p id="v3-nav-status" role="status" style="margin:0 0 6px;font-weight:650"></p><div class="row"><button id="v3-nav-toggle" type="button" aria-pressed="false">Εμφάνιση διαδρομής</button><button id="v3-nav-turn" type="button" disabled>Στροφή προς τον στόχο</button><button id="v3-map-expand" type="button" aria-pressed="false">Μεγάλος χάρτης</button></div><p id="v3-nav-direction" style="margin:8px 0"></p><canvas id="v3-map-large" width="380" height="300" hidden aria-label="Μεγεθυμένος χάρτης της αίθουσας" style="display:block;width:min(100%,380px);height:auto;margin:auto;border:1px solid var(--line);border-radius:8px"></canvas><p class="muted" style="margin:8px 0 0">Χρυσό: γρίφος ή θύρα · μωβ: κλίμακα · ανοιχτόχρωμο βέλος: παίκτης · διακεκομμένη γαλάζια γραμμή: βατή διαδρομή.</p>';
+$('stage').after(v3NavPanel);
+$('v3-nav-toggle').onclick=()=>{v3NavEnabled=!v3NavEnabled;drawMap();};
+$('v3-map-expand').onclick=()=>{v3NavExpanded=!v3NavExpanded;drawMap();};
+$('v3-nav-turn').onclick=()=>{
+ if(!s||s.done||modal||opening||!v3NavEnabled)return;
+ const goal=v3NavGoal(),path=v3NavRoute(goal),point=goal&&v3NavWaypoint(goal,path);
+ if(!point||Math.hypot(point[0]-cam.x,point[1]-cam.z)<.05)return;
+ cam.a=Math.atan2(point[1]-cam.z,point[0]-cam.x);keys={};frame.drawn=false;drawMap();save();
+};
+const v3NavBaseUpdate=update;
+update=function(){v3NavBaseUpdate();drawMap();};
+const v3NavBaseMenu=menu;
+menu=function(){v3NavPanel.hidden=true;v3NavBaseMenu();};
