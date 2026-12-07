@@ -87,26 +87,26 @@ menu=function(){
  }
  filterValues();
 };
-function selectV3Rooms(rows,level){
+function selectV3Rooms(rows,level,seen=v3Seen,storeKey=V3_SEEN){
  const workCounts=new Map(),sessionLevelCounts={1:0,2:0,3:0};
  const out=rows.map(({r,questions,count})=>{
   const pool=shuffle(questions),picked=[],used=new Set(),levelCounts={1:0,2:0,3:0};
   // Reset this eligible pool only when its previous cycle has ended.
-  if(pool.every(q=>v3Seen.has(q.id)))for(const q of pool)v3Seen.delete(q.id);
+  if(pool.every(q=>seen.has(q.id)))for(const q of pool)seen.delete(q.id);
   while(picked.length<count){
    const candidates=pool.filter(q=>!used.has(q.id));
    // Prefer unseen questions; balance difficulty locally, then across the whole session.
-   candidates.sort((a,b)=>Number(v3Seen.has(a.id))-Number(v3Seen.has(b.id))
+   candidates.sort((a,b)=>Number(seen.has(a.id))-Number(seen.has(b.id))
     || (level==='all'?levelCounts[a.level]-levelCounts[b.level]:0)
     || (level==='all'?sessionLevelCounts[a.level]-sessionLevelCounts[b.level]:0)
     || (workCounts.get(a.work)||0)-(workCounts.get(b.work)||0));
    const q=candidates[0];if(!q)break;used.add(q.id);picked.push(q);levelCounts[q.level]++;sessionLevelCounts[q.level]++;workCounts.set(q.work,(workCounts.get(q.work)||0)+1);
   }
-  for(const q of picked)v3Seen.add(q.id);
+  for(const q of picked)seen.add(q.id);
   if(level==='all')picked.sort((a,b)=>a.level-b.level);
   return {r,questions:picked};
  });
- putStore(V3_SEEN,JSON.stringify([...v3Seen]));return out;
+ if(storeKey)putStore(storeKey,JSON.stringify([...seen]));return out;
 }
 const v3OldRestore=restore;
 restore=function(data){
@@ -170,5 +170,97 @@ menu=function(){
  style.id='v3-session-controls-style';
  style.textContent='#v3-session-controls [aria-pressed="true"]{background:var(--gold);color:#241d13;border-color:var(--gold);font-weight:700}#v3-session-controls button{min-height:44px;white-space:normal}';
  if(!document.getElementById(style.id))document.head.append(style);
+ updateMenu();
+};
+
+
+// Independent reading practice: question IDs only, no mutation of the 3D game.
+const V3_PRACTICE_STORE='literary-room-v3-reading-practice';
+let v3Practice=null, v3PracticeStored=true;
+function v3ValidPractice(data){
+ return !!data&&data.version===1&&Array.isArray(data.ids)&&data.ids.length>0&&data.ids.length<=V3_DATA.length&&new Set(data.ids).size===data.ids.length&&data.ids.every(id=>V3_BY_ID.has(id))&&Array.isArray(data.answers)&&data.answers.length<=data.ids.length&&data.answers.every((a,i)=>typeof a==='string'&&V3_BY_ID.get(data.ids[i]).options.includes(a));
+}
+try{const data=JSON.parse(getStore(V3_PRACTICE_STORE)||'null');if(v3ValidPractice(data))v3Practice=data;}catch{}
+function v3SavePractice(){v3PracticeStored=putStore(V3_PRACTICE_STORE,JSON.stringify(v3Practice));}
+function v3PracticeShow(title,html){
+ show(title,html);
+ const heading=$('dialogTitle');
+ heading.tabIndex=-1;
+ heading.focus({preventScroll:true});
+ heading.closest('.dialog').scrollTop=0;
+ $('overlay').scrollTop=0;
+}
+function v3PracticeStorageNotice(){
+ return v3PracticeStored?'':'<p class="notice" role="status">Η πρόοδος διατηρείται μόνο όσο παραμένει ανοιχτή η σελίδα. Η αποθήκευση στη συσκευή δεν ήταν διαθέσιμη.</p>';
+}
+function v3StartPractice(ids){
+ if(!ids.length)return;
+ if(v3Practice&&v3Practice.answers.length<v3Practice.ids.length&&!confirm('Να αντικατασταθεί η προηγούμενη εξάσκηση; Η παρτίδα 3D δεν επηρεάζεται.'))return;
+ v3Practice={version:1,ids:[...ids],answers:[]};
+ v3SavePractice();
+ v3PracticeQuestion();
+}
+function v3PracticeQuestion(){
+ if(!v3ValidPractice(v3Practice)){menu();return;}
+ const index=v3Practice.answers.length,total=v3Practice.ids.length;
+ if(index===total){v3PracticeResults();return;}
+ const q=V3_BY_ID.get(v3Practice.ids[index]),opts=shuffle([...q.options]);
+ v3PracticeShow('Λογοτεχνική εξάσκηση · '+(index+1)+'/'+total,
+  '<div class="meta"><span>'+esc(ROOM_NAMES[q.room])+' · '+esc(labels[q.level-1]||'Γρίφος')+'</span><span>Απαντήθηκαν '+index+' / '+total+'</span></div>'+
+  '<progress aria-label="Πρόοδος εξάσκησης" value="'+index+'" max="'+total+'" style="width:100%;accent-color:var(--gold)"></progress>'+
+  passage(q)+'<p><strong>'+esc(q.prompt)+'</strong></p><div class="answers">'+opts.map((a,i)=>'<button type="button" data-practice-answer="'+i+'">'+esc(a)+'</button>').join('')+
+  '</div><div id="v3-practice-feedback" aria-live="polite"></div><div id="v3-practice-storage">'+v3PracticeStorageNotice()+'</div><div class="row">'+button('v3-practice-next',index+1===total?'Αποτελέσματα':'Επόμενος γρίφος','primary')+button('v3-practice-pause','Επιστροφή στο μενού')+'</div>');
+ $('v3-practice-next').disabled=true;
+ $('v3-practice-next').onclick=v3PracticeQuestion;
+ $('v3-practice-pause').onclick=menu;
+ let answered=false;
+ document.querySelectorAll('[data-practice-answer]').forEach(b=>b.onclick=()=>{
+  if(answered)return;
+  answered=true;
+  const answer=opts[+b.dataset.practiceAnswer],ok=answer===q.correct;
+  v3Practice.answers.push(answer);
+  v3SavePractice();
+  document.querySelectorAll('[data-practice-answer]').forEach(x=>{x.disabled=true;if(opts[+x.dataset.practiceAnswer]===q.correct)x.classList.add('good');});
+  if(!ok)b.classList.add('bad');
+  $('v3-practice-feedback').innerHTML='<p class="'+(ok?'good':'bad')+'"><strong>'+ (ok?'Σωστή απάντηση.':'Λανθασμένη απάντηση. Ορθή: '+esc(q.correct))+'</strong></p><p>'+esc(q.why)+'</p>';
+  $('v3-practice-storage').innerHTML=v3PracticeStorageNotice();
+  $('v3-practice-next').disabled=false;
+ });
+}
+function v3PracticeResults(){
+ const rows=v3Practice.ids.map((id,i)=>({q:V3_BY_ID.get(id),answer:v3Practice.answers[i]}));
+ const wrong=rows.filter(r=>r.answer!==r.q.correct),right=rows.length-wrong.length;
+ v3PracticeShow('Αποτελέσματα λογοτεχνικής εξάσκησης',
+ '<div class="grid"><div class="stat"><strong id="v3-practice-score">'+right+'/'+rows.length+'</strong>Σωστές απαντήσεις</div><div class="stat"><strong>'+Math.round(100*right/rows.length)+'%</strong>Ακρίβεια</div><div class="stat"><strong>'+wrong.length+'</strong>Λάθη</div></div><h3>Ανά θεματική</h3>'+
+ [...new Set(rows.map(r=>r.q.room))].map(roomId=>{const group=rows.filter(r=>r.q.room===roomId);return '<p>'+esc(ROOM_NAMES[roomId])+': '+group.filter(r=>r.answer===r.q.correct).length+'/'+group.length+'</p>';}).join('')+
+ '<div class="row">'+button('v3-practice-review','Ανασκόπηση απαντήσεων')+button('v3-practice-retry','Επανάληψη λαθών')+button('v3-practice-menu','Επιστροφή στο αρχικό μενού','primary')+'</div><div id="v3-practice-review-list" hidden></div>'+v3PracticeStorageNotice());
+ $('v3-practice-menu').onclick=menu;
+ $('v3-practice-retry').disabled=!wrong.length;
+ $('v3-practice-retry').onclick=()=>v3StartPractice(wrong.map(r=>r.q.id));
+ $('v3-practice-review').onclick=()=>{
+  const el=$('v3-practice-review-list');
+  el.hidden=!el.hidden;
+  if(!el.hidden&&!el.hasChildNodes())for(const row of rows){
+   const item=document.createElement('details');item.className='review';
+   item.innerHTML='<summary>'+esc(row.q.prompt)+' · '+(row.answer===row.q.correct?'Σωστά':'Λάθος')+'</summary>'+passage(row.q)+'<p>Απάντησή σου: '+esc(row.answer)+'</p><p>Ορθή απάντηση: '+esc(row.q.correct)+'</p><p>'+esc(row.q.why)+'</p>';
+   el.append(item);
+  }
+ };
+}
+const v3PracticeBaseUpdateMenu=updateMenu;
+updateMenu=function(){v3PracticeBaseUpdateMenu();if($('v3-practice-start'))$('v3-practice-start').disabled=$('go').disabled;};
+const v3PracticeBaseMenu=menu;
+menu=function(){
+ v3PracticeBaseMenu();
+ const go=$('go');if(!go)return;
+ const panel=document.createElement('div');panel.className='panel';panel.id='v3-practice-entry';
+ panel.innerHTML='<h3>Λογοτεχνική εξάσκηση</h3><p>Ατομική μελέτη με τα ίδια φίλτρα και τον επιλεγμένο αριθμό γρίφων, χωρίς περιήγηση ή μηχανισμούς απόδρασης. Η πρόοδος του παιχνιδιού 3D παραμένει χωριστή.</p><div class="row">'+button('v3-practice-start','Έναρξη εξάσκησης','primary')+(v3Practice?button('v3-practice-resume',v3Practice.answers.length===v3Practice.ids.length?'Προηγούμενα αποτελέσματα':'Συνέχεια εξάσκησης'):'')+'</div>';
+ go.closest('.row').after(panel);
+ $('v3-practice-start').onclick=()=>{
+  const rows=available();
+  const ids=selectV3Rooms(rows,$('level').value,new Set(),null).flatMap(r=>r.questions.map(q=>q.id));
+  v3StartPractice(ids);
+ };
+ if($('v3-practice-resume'))$('v3-practice-resume').onclick=v3PracticeQuestion;
  updateMenu();
 };
