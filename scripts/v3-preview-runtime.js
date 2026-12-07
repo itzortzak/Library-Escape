@@ -358,3 +358,79 @@ const v3NavBaseUpdate=update;
 update=function(){v3NavBaseUpdate();drawMap();};
 const v3NavBaseMenu=menu;
 menu=function(){v3NavPanel.hidden=true;v3NavBaseMenu();};
+
+
+// Teacher workspace: deterministic prepared sessions and local-only reporting.
+const V3_TEACHER_STORE='literary-room-v3-teacher-session';
+let v3Teacher=null,v3TeacherStored=true;
+function v3ValidTeacher(data){
+ return !!data&&data.version===1&&typeof data.title==='string'&&data.title.length<=120&&Array.isArray(data.ids)&&data.ids.length>0&&data.ids.length<=V3_DATA.length&&new Set(data.ids).size===data.ids.length&&data.ids.every(id=>V3_BY_ID.has(id));
+}
+try{const stored=JSON.parse(getStore(V3_TEACHER_STORE)||'null');if(v3ValidTeacher(stored))v3Teacher=stored;}catch{}
+function v3TeacherReport(){
+ if(!v3ValidPractice(v3Practice))return null;
+ const rows=v3Practice.ids.map((id,i)=>({q:V3_BY_ID.get(id),answer:i<v3Practice.answers.length?v3Practice.answers[i]:null}));
+ return {rows,answered:rows.filter(r=>r.answer!==null).length,right:rows.filter(r=>r.answer===r.q.correct).length};
+}
+function v3TeacherWorksheet(withKey=false){
+ if(!v3ValidTeacher(v3Teacher))return;
+ const qs=v3Teacher.ids.map(id=>V3_BY_ID.get(id));
+ v3PracticeShow(withKey?'Οδηγός απαντήσεων εκπαιδευτικού':'Φύλλο εργασίας',
+ '<div id="v3-print-sheet"><h3>'+esc(v3Teacher.title)+'</h3><p>Λογοτεχνία Α΄ Λυκείου · '+qs.length+' ερωτήσεις</p>'+
+ (withKey?'':'<p>Ονοματεπώνυμο: ........................................... &nbsp; Ημερομηνία: ...................</p>')+
+ qs.map((q,i)=>{
+  // Keep the worksheet order stable; avoid positioning all correct answers first.
+  const offset=i%q.options.length,opts=q.options.slice(offset).concat(q.options.slice(0,offset));
+  return '<section class="v3-print-question"><h3>'+(i+1)+'. '+esc(q.work)+'</h3>'+passage(q)+'<p><strong>'+esc(q.prompt)+'</strong></p><ol type="A">'+opts.map(a=>'<li>'+esc(a)+'</li>').join('')+'</ol>'+
+   (withKey?'<p class="v3-key"><strong>Ορθή απάντηση: '+esc(q.correct)+'</strong></p><p>'+esc(q.why)+'</p>':'<p>Απάντηση: ..........</p>')+'</section>';
+ }).join('')+'</div><div class="row">'+button('v3-teacher-print','Εκτύπωση / αποθήκευση PDF','primary')+button('v3-teacher-back','Πίνακας εκπαιδευτικού')+'</div>');
+ $('v3-teacher-print').onclick=()=>window.print();
+ $('v3-teacher-back').onclick=()=>v3TeacherDashboard();
+}
+function v3TeacherCSV(){
+ const report=v3TeacherReport();if(!report)return;
+ const rows=[['ID','Θεματική','Έργο','Δυσκολία','Ερώτηση','Απάντηση','Ορθή απάντηση','Αποτέλεσμα'],...report.rows.map(r=>[r.q.id,ROOM_NAMES[r.q.room],r.q.work,r.q.level,r.q.prompt,r.answer??'',r.q.correct,r.answer===null?'Εκκρεμεί':r.answer===r.q.correct?'Σωστή':'Λάθος'])];
+ download('library-escape-practice-results.csv','\uFEFF'+rows.map(csvRow).join('\r\n'),'text/csv;charset=utf-8');
+}
+function v3TeacherDashboard(candidate=null){
+ const report=v3TeacherReport(),prepared=v3ValidTeacher(v3Teacher);
+ const counts=prepared?Array.from({length:10},(_,i)=>v3Teacher.ids.filter(id=>V3_BY_ID.get(id).room===i).length):[];
+ v3PracticeShow('Πίνακας εκπαιδευτικού',
+ '<p>Οργάνωση διδακτικών συνεδριών με βάση τα φίλτρα του αρχικού μενού. Τα δεδομένα μένουν στη συσκευή· δεν υπάρχει λογαριασμός ή απομακρυσμένη παρακολούθηση μαθητών.</p>'+
+ (candidate?.length?'<section class="panel"><h3>Νέα διδακτική συνεδρία</h3><p>'+candidate.length+' γρίφοι από την τρέχουσα επιλογή ύλης.</p><label for="v3-teacher-title">Τίτλος συνεδρίας</label><input id="v3-teacher-title" maxlength="120" value="Λογοτεχνική εξάσκηση" style="max-width:100%"><div class="row" style="margin-top:8px">'+button('v3-teacher-create','Αποθήκευση επιλογής','primary')+'</div></section>':'<p class="muted">Για νέα συνεδρία, επίλεξε πρώτα την ύλη στο αρχικό μενού.</p>')+
+ (prepared?'<section class="panel"><h3>Προετοιμασμένη συνεδρία</h3><p><strong>'+esc(v3Teacher.title)+'</strong> · '+v3Teacher.ids.length+' γρίφοι</p>'+counts.map((n,i)=>n?'<p>'+esc(ROOM_NAMES[i])+': '+n+'</p>':'').join('')+
+ '<div class="row">'+button('v3-teacher-launch','Έναρξη ίδιας συνεδρίας','primary')+button('v3-teacher-sheet','Φύλλο εργασίας')+button('v3-teacher-key','Οδηγός απαντήσεων')+'</div>'+(!v3TeacherStored?'<p role="status">Η συνεδρία παραμένει μόνο στην ανοιχτή σελίδα.</p>':'')+'</section>':'')+
+ '<section class="panel"><h3>Τελευταία ατομική εξάσκηση στη συσκευή</h3>'+(report?'<p>'+report.answered+'/'+report.rows.length+' απαντημένες · '+report.right+' σωστές</p>'+
+ [...new Set(report.rows.map(r=>r.q.room))].map(i=>{const group=report.rows.filter(r=>r.q.room===i),answered=group.filter(r=>r.answer!==null),right=answered.filter(r=>r.answer===r.q.correct).length;return '<p>'+esc(ROOM_NAMES[i])+': '+right+' σωστές / '+answered.length+' απαντημένες / '+group.length+' σύνολο</p>';}).join('')+
+ button('v3-teacher-csv','Εξαγωγή αποτελεσμάτων CSV'):'<p>Δεν έχει καταγραφεί ατομική εξάσκηση.</p>')+
+ '</section><div class="row">'+button('v3-teacher-menu','Επιστροφή στο αρχικό μενού')+button('v3-teacher-full','Πλήρης οθόνη')+'</div><p id="v3-teacher-full-status" role="status"></p>');
+ if($('v3-teacher-create'))$('v3-teacher-create').onclick=()=>{
+  const title=$('v3-teacher-title').value.trim()||'Λογοτεχνική εξάσκηση';
+  if(v3Teacher&&!confirm('Να αντικατασταθεί η αποθηκευμένη διδακτική συνεδρία;'))return;
+  v3Teacher={version:1,title,ids:[...candidate]};
+  v3TeacherStored=putStore(V3_TEACHER_STORE,JSON.stringify(v3Teacher));
+  v3TeacherDashboard();
+ };
+ if(prepared){
+  $('v3-teacher-launch').onclick=()=>v3StartPractice(v3Teacher.ids);
+  $('v3-teacher-sheet').onclick=()=>v3TeacherWorksheet(false);
+  $('v3-teacher-key').onclick=()=>v3TeacherWorksheet(true);
+ }
+ if(report)$('v3-teacher-csv').onclick=v3TeacherCSV;
+ $('v3-teacher-menu').onclick=menu;
+ $('v3-teacher-full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();}catch{$('v3-teacher-full-status').textContent='Η πλήρης οθόνη δεν υποστηρίζεται από τον φυλλομετρητή.';}};
+}
+const v3TeacherBaseMenu=menu;
+menu=function(){
+ v3TeacherBaseMenu();
+ const entry=$('v3-practice-entry');if(!entry)return;
+ const b=document.createElement('button');b.type='button';b.id='v3-teacher-entry';b.textContent='Πίνακας εκπαιδευτικού';
+ entry.after(b);
+ b.onclick=()=>{
+  const candidate=selectV3Rooms(available(),$('level').value,new Set(),null).flatMap(r=>r.questions.map(q=>q.id));
+  v3TeacherDashboard(candidate);
+ };
+};
+const v3PrintStyle=document.createElement('style');
+v3PrintStyle.textContent='@media print{body:has(#v3-print-sheet){background:white!important;color:black!important}body:has(#v3-print-sheet)>:not(#overlay){display:none!important}body:has(#v3-print-sheet) #overlay{position:static;display:block;padding:0;background:white;overflow:visible}body:has(#v3-print-sheet) .dialog{width:auto;max-height:none;overflow:visible;border:0;box-shadow:none;background:white;color:black;padding:0}body:has(#v3-print-sheet) #dialogBody>:not(#v3-print-sheet){display:none!important}#v3-print-sheet .quote,#v3-print-sheet .note,#v3-print-sheet .source,#v3-print-sheet a{background:white!important;color:black!important}#v3-print-sheet .v3-print-question{break-before:auto}#v3-print-sheet h3{break-after:avoid}#v3-print-sheet{font-size:11pt}#v3-print-sheet .quote{font-size:11pt}}';
+document.head.append(v3PrintStyle);
