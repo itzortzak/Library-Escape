@@ -105,6 +105,12 @@ if([0,5,9].includes(l.r)){for(let z of [9.5,19.5]){m.cyl(25.5,3.0,z,.07,.45,'#b7
 # Increase the raycasting distance to suit the expanded floor.
 replace_once("if(dep>25)continue;", "if(dep>38)continue;")
 
+# Render less frequently on low-quality devices, without changing simulation ticks.
+# Suspend animation while a modal is open or the document is hidden.
+replace_once("if((!modal&&(stamp!==frame.stamp||opening||t-(frame.paint||0)>100))||!frame.drawn)", "if(!document.hidden&&!modal&&(!frame.drawn||((t-(frame.paint||0)>=v3FrameInterval())&&(stamp!==frame.stamp||opening||(!preferences.motion&&t-(frame.paint||0)>=v3IdleInterval())))))")
+replace_once("if(t-(frame.markers||0)>80){updateAdventureMarkers(t);frame.markers=t}", "if(!document.hidden&&!modal&&t-(frame.markers||0)>=v3MarkerInterval()){updateAdventureMarkers(t);frame.markers=t}")
+replace_once("function hide(){modal=false;$('overlay').hidden=true;view.focus()}", "function hide(){modal=false;$('overlay').hidden=true;frame.drawn=false;frame.markers=0;view.focus()}")
+
 # Keep preview save data isolated from the production game.
 replace_once("STORE='literary-room-v105-progress'", "STORE='literary-room-v3-preview-progress'")
 replace_once("BANKSTORE='literary-room-v10-bank'", "BANKSTORE='literary-room-v3-preview-legacy-disabled'")
