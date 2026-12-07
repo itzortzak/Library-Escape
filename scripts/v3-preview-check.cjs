@@ -1,7 +1,11 @@
-const {chromium}=require('playwright');
+const playwright=require('playwright');
+const engine=process.env.BROWSER_ENGINE||'chromium';
+if(!['chromium','firefox','webkit'].includes(engine))throw Error('Unsupported browser engine: '+engine);
+const mobileOptions={viewport:{width:390,height:844},hasTouch:true,deviceScaleFactor:2,...(engine==='firefox'?{}:{isMobile:true})};
 const assert=require('node:assert/strict');
 (async()=>{
- const browser=await chromium.launch({headless:true,args:['--enable-unsafe-swiftshader']});
+ const browser=await playwright[engine].launch({headless:true,...(engine==='chromium'?{args:['--enable-unsafe-swiftshader']}:{})});
+ console.log('Testing browser engine:',engine);
  try{
   const context=await browser.newContext({viewport:{width:1280,height:800}});
   const page=await context.newPage(),errors=[];
@@ -105,7 +109,7 @@ const assert=require('node:assert/strict');
   console.log('PASS: economic graphics, map cache, idle/modal rendering suspension, movement, resume and persisted profile');
 
   // Independent practice uses actual menu, leaves 3D state intact, and resumes after reload.
-  const practiceContext=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:2});
+  const practiceContext=await browser.newContext(mobileOptions);
   const practicePage=await practiceContext.newPage(),practiceErrors=[];
   practicePage.on('pageerror',e=>practiceErrors.push(e.message));
   await practicePage.goto('http://127.0.0.1:8766');
@@ -349,7 +353,7 @@ const assert=require('node:assert/strict');
   await page.click('#finishGate');assert.equal(await page.evaluate(()=>s.done),true);
   assert.deepEqual(errors,[]);
   // Mobile viewport: choose and answer via the visible puzzle controls.
-  const phone=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:2});
+  const phone=await browser.newContext(mobileOptions);
   const p=await phone.newPage();p.on('pageerror',e=>errors.push(e.message));await p.goto('http://127.0.0.1:8766');
   await p.locator('[data-v3-preset="1"]').click();
   assert.equal(await p.locator('#count').inputValue(),'1');
