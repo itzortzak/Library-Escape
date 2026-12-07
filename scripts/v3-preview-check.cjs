@@ -215,6 +215,34 @@ const assert=require('node:assert/strict');
   await page.evaluate(()=>{v3Seen.clear();delStore(V3_SEEN)});
   await page.click('#go');
   assert.equal(await page.evaluate(()=>s.total),30);
+  // Guidance is optional, respects position, and directs the player to the correct floor.
+  assert(await page.locator('#v3-nav-panel').isVisible());
+  assert.equal(await page.locator('#v3-nav-toggle').getAttribute('aria-pressed'),'false');
+  await page.click('#v3-nav-toggle');
+  assert.equal(await page.locator('#v3-nav-toggle').getAttribute('aria-pressed'),'true');
+  assert((await page.locator('#v3-nav-status').textContent()).includes('ισόγειο'));
+  assert((await page.locator('#v3-nav-status').textContent()).includes('επόμενος γρίφος'));
+  assert(await page.evaluate(()=>v3NavRoute(v3NavGoal()).length>0));
+  const position=await page.evaluate(()=>[cam.x,cam.z,s.k,s.right]);
+  await page.click('#v3-nav-turn');
+  assert.deepEqual(await page.evaluate(()=>[cam.x,cam.z,s.k,s.right]),position);
+  await page.click('#v3-map-expand');
+  assert(await page.locator('#v3-map-large').isVisible());
+  await page.click('#v3-map-expand');
+  assert(!(await page.locator('#v3-map-large').isVisible()));
+  // Third puzzle in room zero is upstairs. Simulate only its target selection.
+  const floorGuide=await page.evaluate(()=>{
+   const old={k:s.k,floor:s.targetFloor,target:[...target]};
+   s.k=2;chooseTarget();drawMap();
+   const goal=v3NavGoal(),res={kind:goal.kind,point:goal.point,route:v3NavRoute(goal).length,status:$('v3-nav-status').textContent};
+   s.k=old.k;s.targetFloor=old.floor;target=old.target;renderer.puzzleKind=puzzleKind();drawMap();
+   return res;
+  });
+  assert.equal(floorGuide.kind,'stairs');assert.deepEqual(floorGuide.point,[25.5,16.5]);assert(floorGuide.route>0);assert(floorGuide.status.includes('άνω όροφο'));
+  await page.click('#v3-nav-toggle');
+  assert.equal(await page.locator('#v3-nav-toggle').getAttribute('aria-pressed'),'false');
+  console.log('PASS: optional guidance, enlarged map, floor-aware route and non-teleporting orientation');
+
   const positions=[0,0,0];
   for(let i=0;i<30;i++){
    await page.evaluate(()=>ask());
@@ -249,7 +277,12 @@ const assert=require('node:assert/strict');
   const p=await phone.newPage();p.on('pageerror',e=>errors.push(e.message));await p.goto('http://127.0.0.1:8766');
   await p.locator('[data-v3-preset="1"]').click();
   assert.equal(await p.locator('#count').inputValue(),'1');
-  await p.click('#go');await p.evaluate(()=>ask());
+  await p.click('#go');
+  await p.click('#v3-map-expand');
+  assert(await p.locator('#v3-map-large').isVisible());
+  assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'mobile map horizontal overflow');
+  await p.click('#v3-map-expand');
+  await p.evaluate(()=>ask());
   const mobile=await p.evaluate(()=>{
    const q=room().questions[s.k],buttons=[...document.querySelectorAll('[data-answer]')],idx=buttons.findIndex(b=>b.textContent===q.correct);
    return {idx,kind:puzzleKind(),scroll:document.documentElement.scrollWidth,width:innerWidth};
