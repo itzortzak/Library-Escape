@@ -127,3 +127,48 @@ show=function(title,html){
   $('overlay').scrollTop=0;
  }
 };
+
+
+// Quick session controls: preserve existing filters, room order and save format.
+const v3BaseUpdateMenu=updateMenu;
+updateMenu=function(){
+ v3BaseUpdateMenu();
+ const count=$('count'), estimate=$('estimate');
+ if(!count||!estimate)return;
+ const rows=available(), total=rows.reduce((n,r)=>n+r.count,0);
+ estimate.setAttribute('role','status');
+ estimate.setAttribute('aria-live','polite');
+ estimate.setAttribute('aria-atomic','true');
+ estimate.textContent=total?rows.length+' αίθουσες · '+total+' γρίφοι στην παρτίδα':'Δεν υπάρχουν γρίφοι με αυτά τα φίλτρα. Άλλαξε τα φίλτρα ή επίλεξε αίθουσες.';
+ for(const b of document.querySelectorAll('[data-v3-preset]'))b.setAttribute('aria-pressed',String(b.dataset.v3Preset===count.value));
+};
+const v3BaseSessionMenu=menu;
+menu=function(){
+ v3BaseSessionMenu();
+ const count=$('count'), label=document.querySelector('label[for="count"]');
+ if(!count||!label)return;
+ const panel=document.createElement('div');
+ panel.id='v3-session-controls';
+ panel.className='panel';
+ panel.style.margin='0 0 12px';
+ panel.innerHTML='<p style="margin:0 0 8px"><strong>Γρήγορη επιλογή παρτίδας</strong></p><div class="row" role="group" aria-label="Αριθμός γρίφων ανά αίθουσα"><button type="button" class="small" data-v3-preset="1" aria-pressed="false">Σύντομη · 1</button><button type="button" class="small" data-v3-preset="3" aria-pressed="false">Κανονική · 3</button><button type="button" class="small" data-v3-preset="5" aria-pressed="false">Εκτεταμένη · 5</button></div><p class="muted" style="margin:8px 0">Μέγιστος αριθμός γρίφων ανά επιλεγμένη αίθουσα. Ο συνολικός αριθμός υπολογίζεται με βάση τα φίλτρα.</p><button type="button" id="v3-reset-filters" class="small">Επαναφορά φίλτρων και αιθουσών</button>';
+ label.before(panel);
+ panel.querySelectorAll('[data-v3-preset]').forEach(b=>b.onclick=()=>{
+  count.value=b.dataset.v3Preset;
+  updateMenu();
+ });
+ $('v3-reset-filters').onclick=()=>{
+  $('period').value='all';
+  $('author').value='all';
+  $('work').value='all';
+  $('level').value='all';
+  count.value='3';
+  document.querySelectorAll('[data-room]').forEach(b=>b.checked=true);
+  filterValues();
+ };
+ const style=document.createElement('style');
+ style.id='v3-session-controls-style';
+ style.textContent='#v3-session-controls [aria-pressed="true"]{background:var(--gold);color:#241d13;border-color:var(--gold);font-weight:700}#v3-session-controls button{min-height:44px;white-space:normal}';
+ if(!document.getElementById(style.id))document.head.append(style);
+ updateMenu();
+};
