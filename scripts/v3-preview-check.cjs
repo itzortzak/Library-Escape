@@ -15,6 +15,36 @@ const assert=require('node:assert/strict');
   assert.equal(await page.evaluate(()=>V3_DATA.length),1414);
   assert.equal(await page.evaluate(()=>V3_REVIEWED.flat().length),1414);
   assert.equal(await page.evaluate(()=>available().reduce((n,r)=>n+r.count,0)),30);
+  // Quick session choices use the actual menu and never override the selected syllabus.
+  assert.equal(await page.locator('#estimate').getAttribute('aria-live'),'polite');
+  assert.equal(await page.locator('[data-v3-preset="3"]').getAttribute('aria-pressed'),'true');
+  await page.locator('[data-v3-preset="1"]').click();
+  assert.equal(await page.locator('#count').inputValue(),'1');
+  assert.equal(await page.evaluate(()=>available().reduce((n,r)=>n+r.count,0)),10);
+  assert.equal(await page.locator('[data-v3-preset="1"]').getAttribute('aria-pressed'),'true');
+  await page.selectOption('#period','Ξένη λογοτεχνία');
+  await page.locator('[data-v3-preset="5"]').click();
+  assert.equal(await page.locator('#period').inputValue(),'Ξένη λογοτεχνία');
+  assert.equal(await page.locator('#count').inputValue(),'5');
+  assert(await page.evaluate(()=>available().every(r=>r.count<=5&&r.questions.every(q=>q.periods.includes('Ξένη λογοτεχνία')))));
+  await page.click('#toggleRooms');
+  assert(await page.locator('#go').isDisabled());
+  assert((await page.locator('#estimate').textContent()).includes('Δεν υπάρχουν γρίφοι'));
+  await page.click('#v3-reset-filters');
+  assert.equal(await page.locator('#period').inputValue(),'all');
+  assert.equal(await page.locator('#author').inputValue(),'all');
+  assert.equal(await page.locator('#work').inputValue(),'all');
+  assert.equal(await page.locator('#level').inputValue(),'all');
+  assert.equal(await page.locator('#count').inputValue(),'3');
+  assert.equal(await page.locator('[data-room]:checked').count(),10);
+  assert.equal(await page.locator('[data-v3-preset="3"]').getAttribute('aria-pressed'),'true');
+  assert(await page.locator('#go').isEnabled());
+  assert.equal(await page.evaluate(()=>available().reduce((n,r)=>n+r.count,0)),30);
+  await page.selectOption('#count','8');
+  assert.equal(await page.locator('[data-v3-preset][aria-pressed="true"]').count(),0);
+  await page.click('#v3-reset-filters');
+  console.log('PASS: session presets, filtered counts, empty-state feedback and reset');
+
   // Validate rendering of every school reference, not just a random session.
   const missingSources=await page.evaluate(()=>V3_DATA.filter(q=>{const div=document.createElement('div');div.innerHTML=passage(q);const links=[...div.querySelectorAll('a[href]')];const refs=q.sourceRefs?.length?q.sourceRefs:[{url:q.sourceUrl}];return links.length!==refs.length||links.some(a=>!v3SafeSource(a.href))}).map(q=>q.id));
   assert.deepEqual(missingSources,[]);
@@ -171,7 +201,9 @@ const assert=require('node:assert/strict');
   // Mobile viewport: choose and answer via the visible puzzle controls.
   const phone=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:2});
   const p=await phone.newPage();p.on('pageerror',e=>errors.push(e.message));await p.goto('http://127.0.0.1:8766');
-  await p.selectOption('#count','1');await p.click('#go');await p.evaluate(()=>ask());
+  await p.locator('[data-v3-preset="1"]').click();
+  assert.equal(await p.locator('#count').inputValue(),'1');
+  await p.click('#go');await p.evaluate(()=>ask());
   const mobile=await p.evaluate(()=>{
    const q=room().questions[s.k],buttons=[...document.querySelectorAll('[data-answer]')],idx=buttons.findIndex(b=>b.textContent===q.correct);
    return {idx,kind:puzzleKind(),scroll:document.documentElement.scrollWidth,width:innerWidth};
