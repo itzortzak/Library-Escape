@@ -69,6 +69,42 @@ const assert=require('node:assert/strict');
    assert.deepEqual(opening,{scroll:0,focused:true,visible:true});
   }
   await readingPage.close();
+  // Force the supported non-WebGL renderer in a separate context.
+  const fallbackContext=await browser.newContext({viewport:{width:1024,height:768}});
+  await fallbackContext.addInitScript(()=>{
+   const original=HTMLCanvasElement.prototype.getContext;
+   HTMLCanvasElement.prototype.getContext=function(type,...args){
+    if(['webgl','webgl2','experimental-webgl'].includes(type))return null;
+    return original.call(this,type,...args);
+   };
+  });
+  const fallbackPage=await fallbackContext.newPage(),fallbackErrors=[];
+  fallbackPage.on('pageerror',e=>fallbackErrors.push(e.message));
+  await fallbackPage.goto('http://127.0.0.1:8766');
+  await fallbackPage.locator('#go').waitFor();
+  assert.equal(await fallbackPage.evaluate(()=>renderer.mode),'2D');
+  await fallbackPage.locator('[data-v3-preset="1"]').click();
+  await fallbackPage.click('#go');
+  await fallbackPage.waitForFunction(()=>frame.drawn);
+  assert(await fallbackPage.evaluate(()=>!!renderer.ctx&&renderer.ctx.canvas===view));
+  await fallbackPage.click('#v3-nav-toggle');
+  assert(await fallbackPage.evaluate(()=>v3NavRoute(v3NavGoal()).length>0));
+  await fallbackPage.click('#accessBtn');
+  assert(await fallbackPage.locator('[data-answer]').count()>0);
+  await fallbackPage.evaluate(()=>{
+   const q=room().questions[s.k];
+   [...document.querySelectorAll('[data-answer]')].find(b=>b.textContent===q.correct).click();
+  });
+  await fallbackPage.click('#next');
+  assert.equal(await fallbackPage.evaluate(()=>s.right),1);
+  await fallbackPage.click('#menuBtn');
+  await fallbackPage.reload();
+  await fallbackPage.click('#resumeGame');
+  assert.equal(await fallbackPage.evaluate(()=>s.right),1);
+  assert.deepEqual(fallbackErrors,[]);
+  await fallbackContext.close();
+  console.log('PASS: forced non-WebGL renderer, route, puzzle and persisted progress');
+
   // Low-cost rendering profile: check real settings, frame suspension, and map reuse.
   const perfContext=await browser.newContext({viewport:{width:1280,height:800}});
   const perfPage=await perfContext.newPage(),perfErrors=[];
