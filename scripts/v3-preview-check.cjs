@@ -65,6 +65,45 @@ const assert=require('node:assert/strict');
    assert.deepEqual(opening,{scroll:0,focused:true,visible:true});
   }
   await readingPage.close();
+  // Low-cost rendering profile: check real settings, frame suspension, and map reuse.
+  const perfContext=await browser.newContext({viewport:{width:1280,height:800}});
+  const perfPage=await perfContext.newPage(),perfErrors=[];
+  perfPage.on('pageerror',e=>perfErrors.push(e.message));
+  await perfPage.goto('http://127.0.0.1:8766');
+  await perfPage.click('#menuSettings');
+  await perfPage.selectOption('#quality2','low');
+  await perfPage.locator('#motion2').check();
+  await perfPage.click('#settingsApply');
+  assert.deepEqual(await perfPage.evaluate(()=>[view.width,view.height,preferences.motion,v3FrameInterval(),v3IdleInterval()]),[640,360,true,1000/30,250]);
+  await perfPage.locator('[data-v3-preset="1"]').click();
+  await perfPage.click('#go');
+  await perfPage.waitForFunction(()=>frame.drawn);
+  const cache=await perfPage.evaluate(()=>{
+   drawMap();const first=v3MapBackground;drawMap();return !!first&&first===v3MapBackground;
+  });assert(cache,'static floor plan must be reused');
+  await perfPage.evaluate(()=>{
+   window.testDrawCount=0;const old=renderer.draw.bind(renderer);
+   renderer.draw=(...args)=>{window.testDrawCount++;return old(...args);};
+  });
+  await perfPage.waitForTimeout(500);
+  assert.equal(await perfPage.evaluate(()=>window.testDrawCount),0,'stationary reduced-motion scene should not redraw');
+  await perfPage.keyboard.down('ArrowLeft');
+  await perfPage.waitForTimeout(250);
+  await perfPage.keyboard.up('ArrowLeft');
+  await perfPage.waitForTimeout(120);
+  assert(await perfPage.evaluate(()=>window.testDrawCount>0),'movement must still render');
+  await perfPage.click('#menuBtn');
+  const pausedCount=await perfPage.evaluate(()=>window.testDrawCount);
+  await perfPage.waitForTimeout(400);
+  assert.equal(await perfPage.evaluate(()=>window.testDrawCount),pausedCount,'modal must suspend scene redraw');
+  await perfPage.click('#resumeGame');
+  await perfPage.waitForFunction(n=>window.testDrawCount>n,pausedCount);
+  await perfPage.reload();
+  assert.deepEqual(await perfPage.evaluate(()=>[view.width,view.height,preferences.motion]),[640,360,true]);
+  assert.deepEqual(perfErrors,[]);
+  await perfContext.close();
+  console.log('PASS: economic graphics, map cache, idle/modal rendering suspension, movement, resume and persisted profile');
+
   // Independent practice uses actual menu, leaves 3D state intact, and resumes after reload.
   const practiceContext=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:2});
   const practicePage=await practiceContext.newPage(),practiceErrors=[];
