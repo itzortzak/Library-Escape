@@ -11,6 +11,8 @@ import shutil
 
 root = Path(__file__).resolve().parents[1]
 bankdir = root / "question-bank-v3"
+version = (root / "VERSION").read_text(encoding="utf-8").strip()
+assert re.fullmatch(r"3\.0\.0-rc\.\d+", version)
 subprocess.run([sys.executable, str(root / "scripts/build.py")], check=True)
 subprocess.run(["node", str(bankdir / "validate-drafts.mjs")], check=True)
 catalogue = json.loads((bankdir / "anthology-coverage.json").read_text(encoding="utf-8"))["entries"]
@@ -105,6 +107,12 @@ if([0,5,9].includes(l.r)){for(let z of [9.5,19.5]){m.cyl(25.5,3.0,z,.07,.45,'#b7
 # Increase the raycasting distance to suit the expanded floor.
 replace_once("if(dep>25)continue;", "if(dep>38)continue;")
 
+# Render less frequently on low-quality devices, without changing simulation ticks.
+# Suspend animation while a modal is open or the document is hidden.
+replace_once("if((!modal&&(stamp!==frame.stamp||opening||t-(frame.paint||0)>100))||!frame.drawn)", "if(!document.hidden&&!modal&&(!frame.drawn||((t-(frame.paint||0)>=v3FrameInterval())&&(stamp!==frame.stamp||opening||(!preferences.motion&&t-(frame.paint||0)>=v3IdleInterval())))))")
+replace_once("if(t-(frame.markers||0)>80){updateAdventureMarkers(t);frame.markers=t}", "if(!document.hidden&&!modal&&t-(frame.markers||0)>=v3MarkerInterval()){updateAdventureMarkers(t);frame.markers=t}")
+replace_once("function hide(){modal=false;$('overlay').hidden=true;view.focus()}", "function hide(){modal=false;$('overlay').hidden=true;frame.drawn=false;frame.markers=0;view.focus()}")
+
 # Keep preview save data isolated from the production game.
 replace_once("STORE='literary-room-v105-progress'", "STORE='literary-room-v3-preview-progress'")
 replace_once("BANKSTORE='literary-room-v10-bank'", "BANKSTORE='literary-room-v3-preview-legacy-disabled'")
@@ -125,7 +133,9 @@ for i, accent in enumerate(room_accents):
 replace_once("</style>", room_css + "\\n</style>")
 
 replace_once("</style>", '.app-citation{box-sizing:border-box;width:min(100% - 2rem,70ch);margin:1rem auto;padding:.75rem 1rem;border:1px solid currentColor;border-radius:.65rem;text-align:start;overflow-wrap:anywhere;line-height:1.55}.app-citation summary{cursor:pointer;font-weight:650}.app-citation :focus-visible{outline:2px solid currentColor;outline-offset:3px}.app-citation a{color:inherit;text-decoration:underline}.app-citation p{margin:.5rem 0}\n</style>')
-replace_once("</body>", '<details class="app-citation"><summary>Σχετικά με την εφαρμογή · Παραπομπή</summary>\n  <p>Ιωάννης Κ. Τζωρτζακάκης · Έκδοση 3.0.0-rc.6</p>\n  <p>Ερμηνεία λογοτεχνικών κειμένων της Α΄ Λυκείου με γρίφους που οδηγούν στο αντίστοιχο σχολικό απόσπασμα.</p>\n  <p>Τζωρτζακάκης, Ι. Κ. (2026). <cite>Απόδραση από τη Βιβλιοθήκη 3D</cite> (έκδοση 3.0.0-rc.6) [Λογισμικό].</p>\n  <p><a href="https://github.com/itzortzak/Library-Escape/releases">Αρχείο εκδόσεων</a> · <a href="https://doi.org/10.5281/zenodo.24794304">DOI έκδοσης</a> · <a href="https://github.com/itzortzak/Library-Escape/blob/main/README.md">Τεκμηρίωση και σύνδεσμοι προς το σχολικό ανθολόγιο.</a></p>\n</details>\n</body>')
+replace_once("</body>", '<details class="app-citation"><summary>Σχετικά με την εφαρμογή · Παραπομπή</summary>\n  <p>Ιωάννης Κ. Τζωρτζακάκης · Έκδοση __APP_VERSION__</p>\n  <p>Ερμηνεία λογοτεχνικών κειμένων της Α΄ Λυκείου με γρίφους που οδηγούν στο αντίστοιχο σχολικό απόσπασμα.</p>\n  <p>Τζωρτζακάκης, Ι. Κ. (2026). <cite>Απόδραση από τη Βιβλιοθήκη 3D</cite> (έκδοση __APP_VERSION__) [Λογισμικό].</p>\n  <p><a href="https://github.com/itzortzak/Library-Escape/releases">Αρχείο εκδόσεων</a> · <a href="https://doi.org/10.5281/zenodo.24794304">DOI προηγούμενης έκδοσης RC.6</a> · <a href="https://github.com/itzortzak/Library-Escape/blob/main/README.md">Τεκμηρίωση και σύνδεσμοι προς το σχολικό ανθολόγιο.</a></p>\n</details>\n</body>')
+replace_once("Το μυστήριο του χαμένου χειρογράφου · v2.0.0-rc.3", "Το μυστήριο του χαμένου χειρογράφου · v" + version)
+html = html.replace("__APP_VERSION__", version)
 scripts = re.findall(r"<script[^>]*>(.*?)</script>", html, re.S)
 assert len(scripts) == 3
 with tempfile.TemporaryDirectory() as td:
@@ -138,7 +148,7 @@ out.mkdir(exist_ok=True)
 data = html.encode("utf-8")
 (out / "index.html").write_bytes(data)
 (out / ".nojekyll").touch()
-for name in ["README.txt", "CHANGELOG.md", "VERSION", "VALIDATION.txt"]:
+for name in ["README.txt", "CHANGELOG.md", "VERSION", "VALIDATION.txt", "CITATION.cff"]:
     shutil.copyfile(root / name, out / name)
 (out / "SHA256SUMS").write_text(hashlib.sha256(data).hexdigest()+"  index.html\n", encoding="utf-8")
 (out / "PREVIEW.txt").write_text("Υποψήφια έκδοση. 1414 ερωτήσεις πρώτης επιμέλειας. Απαιτείται ανεξάρτητη αξιολόγηση και δοκιμή με μαθητές. Εμφανίζονται επιλεγμένα αυτούσια χωρία όπου έχουν ενσωματωθεί, με παραπομπή στο σχολικό ανθολόγιο. Οι υπόλοιπες ερωτήσεις παρέχουν συγκεκριμένο εντοπισμό και σύνδεσμο.\n", encoding="utf-8")

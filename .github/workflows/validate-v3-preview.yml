@@ -22,7 +22,7 @@ concurrency:
 jobs:
   preview:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -35,13 +35,24 @@ jobs:
       - name: Browser tests
         run: |
           npm install --no-save --package-lock=false playwright@1.58.2
-          npx playwright install --with-deps chromium
+          npx playwright install --with-deps chromium firefox webkit
           python3 -m http.server 8766 --directory dist-v3 > /tmp/library-v3-server.log 2>&1 &
           for attempt in $(seq 1 30); do
             if curl -fsS http://127.0.0.1:8766/VERSION >/dev/null; then break; fi
             sleep 1
           done
-          node scripts/v3-preview-check.cjs
+          status=0
+          for engine in chromium firefox webkit; do
+            echo "::group::Browser regression: $engine"
+            if BROWSER_ENGINE="$engine" node scripts/v3-preview-check.cjs; then
+              echo "PASS: $engine"
+            else
+              echo "::error::Browser regression failed: $engine"
+              status=1
+            fi
+            echo "::endgroup::"
+          done
+          exit "$status"
       - uses: actions/upload-artifact@v4
         with:
           name: library-escape-v3-preview

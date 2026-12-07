@@ -1,7 +1,11 @@
-const {chromium}=require('playwright');
+const playwright=require('playwright');
+const engine=process.env.BROWSER_ENGINE||'chromium';
+if(!['chromium','firefox','webkit'].includes(engine))throw Error('Unsupported browser engine: '+engine);
+const mobileOptions={viewport:{width:390,height:844},hasTouch:true,deviceScaleFactor:2,...(engine==='firefox'?{}:{isMobile:true})};
 const assert=require('node:assert/strict');
 (async()=>{
- const browser=await chromium.launch({headless:true,args:['--enable-unsafe-swiftshader']});
+ const browser=await playwright[engine].launch({headless:true,...(engine==='chromium'?{args:['--enable-unsafe-swiftshader']}:{})});
+ console.log('Testing browser engine:',engine);
  try{
   const context=await browser.newContext({viewport:{width:1280,height:800}});
   const page=await context.newPage(),errors=[];
@@ -15,6 +19,36 @@ const assert=require('node:assert/strict');
   assert.equal(await page.evaluate(()=>V3_DATA.length),1414);
   assert.equal(await page.evaluate(()=>V3_REVIEWED.flat().length),1414);
   assert.equal(await page.evaluate(()=>available().reduce((n,r)=>n+r.count,0)),30);
+  // Quick session choices use the actual menu and never override the selected syllabus.
+  assert.equal(await page.locator('#estimate').getAttribute('aria-live'),'polite');
+  assert.equal(await page.locator('[data-v3-preset="3"]').getAttribute('aria-pressed'),'true');
+  await page.locator('[data-v3-preset="1"]').click();
+  assert.equal(await page.locator('#count').inputValue(),'1');
+  assert.equal(await page.evaluate(()=>available().reduce((n,r)=>n+r.count,0)),10);
+  assert.equal(await page.locator('[data-v3-preset="1"]').getAttribute('aria-pressed'),'true');
+  await page.selectOption('#period','Ξένη λογοτεχνία');
+  await page.locator('[data-v3-preset="5"]').click();
+  assert.equal(await page.locator('#period').inputValue(),'Ξένη λογοτεχνία');
+  assert.equal(await page.locator('#count').inputValue(),'5');
+  assert(await page.evaluate(()=>available().every(r=>r.count<=5&&r.questions.every(q=>q.periods.includes('Ξένη λογοτεχνία')))));
+  await page.click('#toggleRooms');
+  assert(await page.locator('#go').isDisabled());
+  assert((await page.locator('#estimate').textContent()).includes('Δεν υπάρχουν γρίφοι'));
+  await page.click('#v3-reset-filters');
+  assert.equal(await page.locator('#period').inputValue(),'all');
+  assert.equal(await page.locator('#author').inputValue(),'all');
+  assert.equal(await page.locator('#work').inputValue(),'all');
+  assert.equal(await page.locator('#level').inputValue(),'all');
+  assert.equal(await page.locator('#count').inputValue(),'3');
+  assert.equal(await page.locator('[data-room]:checked').count(),10);
+  assert.equal(await page.locator('[data-v3-preset="3"]').getAttribute('aria-pressed'),'true');
+  assert(await page.locator('#go').isEnabled());
+  assert.equal(await page.evaluate(()=>available().reduce((n,r)=>n+r.count,0)),30);
+  await page.selectOption('#count','8');
+  assert.equal(await page.locator('[data-v3-preset][aria-pressed="true"]').count(),0);
+  await page.click('#v3-reset-filters');
+  console.log('PASS: session presets, filtered counts, empty-state feedback and reset');
+
   // Validate rendering of every school reference, not just a random session.
   const missingSources=await page.evaluate(()=>V3_DATA.filter(q=>{const div=document.createElement('div');div.innerHTML=passage(q);const links=[...div.querySelectorAll('a[href]')];const refs=q.sourceRefs?.length?q.sourceRefs:[{url:q.sourceUrl}];return links.length!==refs.length||links.some(a=>!v3SafeSource(a.href))}).map(q=>q.id));
   assert.deepEqual(missingSources,[]);
@@ -35,6 +69,164 @@ const assert=require('node:assert/strict');
    assert.deepEqual(opening,{scroll:0,focused:true,visible:true});
   }
   await readingPage.close();
+  // Force the supported non-WebGL renderer in a separate context.
+  const fallbackContext=await browser.newContext({viewport:{width:1024,height:768}});
+  await fallbackContext.addInitScript(()=>{
+   const original=HTMLCanvasElement.prototype.getContext;
+   HTMLCanvasElement.prototype.getContext=function(type,...args){
+    if(['webgl','webgl2','experimental-webgl'].includes(type))return null;
+    return original.call(this,type,...args);
+   };
+  });
+  const fallbackPage=await fallbackContext.newPage(),fallbackErrors=[];
+  fallbackPage.on('pageerror',e=>fallbackErrors.push(e.message));
+  await fallbackPage.goto('http://127.0.0.1:8766');
+  await fallbackPage.locator('#go').waitFor();
+  assert.equal(await fallbackPage.evaluate(()=>renderer.mode),'2D');
+  await fallbackPage.locator('[data-v3-preset="1"]').click();
+  await fallbackPage.click('#go');
+  await fallbackPage.waitForFunction(()=>frame.drawn);
+  assert(await fallbackPage.evaluate(()=>!!renderer.ctx&&renderer.ctx.canvas===view));
+  await fallbackPage.click('#v3-nav-toggle');
+  assert(await fallbackPage.evaluate(()=>v3NavRoute(v3NavGoal()).length>0));
+  await fallbackPage.click('#accessBtn');
+  assert(await fallbackPage.locator('[data-answer]').count()>0);
+  await fallbackPage.evaluate(()=>{
+   const q=room().questions[s.k];
+   [...document.querySelectorAll('[data-answer]')].find(b=>b.textContent===q.correct).click();
+  });
+  await fallbackPage.click('#next');
+  assert.equal(await fallbackPage.evaluate(()=>s.right),1);
+  await fallbackPage.click('#menuBtn');
+  await fallbackPage.reload();
+  await fallbackPage.click('#resumeGame');
+  assert.equal(await fallbackPage.evaluate(()=>s.right),1);
+  assert.deepEqual(fallbackErrors,[]);
+  await fallbackContext.close();
+  console.log('PASS: forced non-WebGL renderer, route, puzzle and persisted progress');
+
+  // Low-cost rendering profile: check real settings, frame suspension, and map reuse.
+  const perfContext=await browser.newContext({viewport:{width:1280,height:800}});
+  const perfPage=await perfContext.newPage(),perfErrors=[];
+  perfPage.on('pageerror',e=>perfErrors.push(e.message));
+  await perfPage.goto('http://127.0.0.1:8766');
+  await perfPage.click('#menuSettings');
+  await perfPage.selectOption('#quality2','low');
+  await perfPage.locator('#motion2').check();
+  await perfPage.click('#settingsApply');
+  assert.deepEqual(await perfPage.evaluate(()=>[view.width,view.height,preferences.motion,v3FrameInterval(),v3IdleInterval()]),[640,360,true,1000/30,250]);
+  await perfPage.locator('[data-v3-preset="1"]').click();
+  await perfPage.click('#go');
+  await perfPage.waitForFunction(()=>frame.drawn);
+  const cache=await perfPage.evaluate(()=>{
+   drawMap();const first=v3MapBackground;drawMap();return !!first&&first===v3MapBackground;
+  });assert(cache,'static floor plan must be reused');
+  await perfPage.evaluate(()=>{
+   window.testDrawCount=0;const old=renderer.draw.bind(renderer);
+   renderer.draw=(...args)=>{window.testDrawCount++;return old(...args);};
+  });
+  await perfPage.waitForTimeout(500);
+  assert.equal(await perfPage.evaluate(()=>window.testDrawCount),0,'stationary reduced-motion scene should not redraw');
+  await perfPage.keyboard.down('ArrowLeft');
+  await perfPage.waitForTimeout(250);
+  await perfPage.keyboard.up('ArrowLeft');
+  await perfPage.waitForTimeout(120);
+  assert(await perfPage.evaluate(()=>window.testDrawCount>0),'movement must still render');
+  await perfPage.click('#menuBtn');
+  const pausedCount=await perfPage.evaluate(()=>window.testDrawCount);
+  await perfPage.waitForTimeout(400);
+  assert.equal(await perfPage.evaluate(()=>window.testDrawCount),pausedCount,'modal must suspend scene redraw');
+  await perfPage.click('#resumeGame');
+  await perfPage.waitForFunction(n=>window.testDrawCount>n,pausedCount);
+  await perfPage.reload();
+  assert.deepEqual(await perfPage.evaluate(()=>[view.width,view.height,preferences.motion]),[640,360,true]);
+  assert.deepEqual(perfErrors,[]);
+  await perfContext.close();
+  console.log('PASS: economic graphics, map cache, idle/modal rendering suspension, movement, resume and persisted profile');
+
+  // Independent practice uses actual menu, leaves 3D state intact, and resumes after reload.
+  const practiceContext=await browser.newContext(mobileOptions);
+  const practicePage=await practiceContext.newPage(),practiceErrors=[];
+  practicePage.on('pageerror',e=>practiceErrors.push(e.message));
+  await practicePage.goto('http://127.0.0.1:8766');
+  await practicePage.locator('[data-v3-preset="1"]').click();
+  await practicePage.click('#go');
+  await practicePage.click('#menuBtn');
+  const original3D=await practicePage.evaluate(()=>({save:getStore(STORE),seen:getStore(V3_SEEN)}));
+  assert(original3D.save);
+  await practicePage.click('#toggleRooms');
+  assert(await practicePage.locator('#v3-practice-start').isDisabled());
+  await practicePage.locator('[data-room][value="0"]').check();
+  await practicePage.locator('[data-room][value="1"]').check();
+  await practicePage.locator('[data-v3-preset="1"]').click();
+  await practicePage.click('#v3-practice-start');
+  const practiceIds=await practicePage.evaluate(()=>v3Practice.ids);
+  assert.equal(practiceIds.length,2);
+  assert.equal(new Set(practiceIds).size,2);
+  assert.deepEqual(await practicePage.evaluate(()=>v3Practice.ids.map(id=>V3_BY_ID.get(id).room)),[0,1]);
+  assert(await practicePage.locator('#v3-practice-next').isDisabled());
+  assert.equal(await practicePage.evaluate(()=>document.activeElement.id),'dialogTitle');
+  const firstAnswer=await practicePage.evaluate(()=>V3_BY_ID.get(v3Practice.ids[0]).options.find(a=>a!==V3_BY_ID.get(v3Practice.ids[0]).correct));
+  await practicePage.getByRole('button',{name:firstAnswer,exact:true}).click();
+  assert.equal(await practicePage.locator('[data-practice-answer]:disabled').count(),3);
+  assert((await practicePage.locator('#v3-practice-feedback').textContent()).includes('Λανθασμένη'));
+  await practicePage.click('#v3-practice-pause');
+  await practicePage.reload();
+  await practicePage.click('#v3-practice-resume');
+  assert((await practicePage.locator('#dialogTitle').textContent()).includes('2/2'));
+  const correct=await practicePage.evaluate(()=>V3_BY_ID.get(v3Practice.ids[1]).correct);
+  await practicePage.getByRole('button',{name:correct,exact:true}).click();
+  await practicePage.click('#v3-practice-next');
+  assert.equal(await practicePage.locator('#v3-practice-score').textContent(),'1/2');
+  await practicePage.click('#v3-practice-review');
+  assert.equal(await practicePage.locator('#v3-practice-review-list details').count(),2);
+  await practicePage.click('#v3-practice-retry');
+  assert.deepEqual(await practicePage.evaluate(()=>v3Practice.ids),[practiceIds[0]]);
+  assert.equal(await practicePage.evaluate(()=>v3Practice.answers.length),0);
+  assert.deepEqual(await practicePage.evaluate(()=>({save:getStore(STORE),seen:getStore(V3_SEEN)})),original3D);
+  await practicePage.click('#v3-practice-pause');
+  assert(await practicePage.locator('#resumeGame').isVisible());
+  // Teacher workspace uses the chosen syllabus and stores a reusable session.
+  await practicePage.click('#toggleRooms');
+  await practicePage.locator('[data-room][value="0"]').check();
+  await practicePage.locator('[data-v3-preset="1"]').click();
+  await practicePage.click('#v3-teacher-entry');
+  await practicePage.fill('#v3-teacher-title','Δοκιμή αφηγητή');
+  await practicePage.click('#v3-teacher-create');
+  const prepared=await practicePage.evaluate(()=>v3Teacher);
+  assert.equal(prepared.title,'Δοκιμή αφηγητή');assert.equal(prepared.ids.length,1);
+  assert.equal(await practicePage.evaluate(()=>V3_BY_ID.get(v3Teacher.ids[0]).room),0);
+  await practicePage.click('#v3-teacher-sheet');
+  assert.equal(await practicePage.locator('#v3-print-sheet .v3-print-question').count(),1);
+  assert.equal(await practicePage.locator('#v3-print-sheet .v3-key').count(),0);
+  await practicePage.emulateMedia({media:'print'});
+  assert(!(await practicePage.locator('main').isVisible()));
+  assert(await practicePage.locator('#v3-print-sheet').isVisible());
+  await practicePage.emulateMedia({media:'screen'});
+  await practicePage.click('#v3-teacher-back');
+  await practicePage.click('#v3-teacher-key');
+  assert.equal(await practicePage.locator('#v3-print-sheet .v3-key').count(),1);
+  await practicePage.reload();
+  await practicePage.click('#v3-teacher-entry');
+  assert.deepEqual(await practicePage.evaluate(()=>v3Teacher),prepared);
+  practicePage.once('dialog',d=>d.accept());
+  await practicePage.click('#v3-teacher-launch');
+  assert.deepEqual(await practicePage.evaluate(()=>v3Practice.ids),prepared.ids);
+  const teacherAnswer=await practicePage.evaluate(()=>V3_BY_ID.get(v3Practice.ids[0]).correct);
+  await practicePage.getByRole('button',{name:teacherAnswer,exact:true}).click();
+  await practicePage.click('#v3-practice-next');
+  await practicePage.click('#v3-practice-menu');
+  await practicePage.click('#v3-teacher-entry');
+  const [csv]=await Promise.all([practicePage.waitForEvent('download'),practicePage.click('#v3-teacher-csv')]);
+  assert.equal(csv.suggestedFilename(),'library-escape-practice-results.csv');
+  const csvText=require('node:fs').readFileSync(await csv.path(),'utf8');
+  assert(csvText.includes(prepared.ids[0])&&csvText.includes('Σωστή'));
+  assert.deepEqual(await practicePage.evaluate(()=>({save:getStore(STORE),seen:getStore(V3_SEEN)})),original3D);
+  console.log('PASS: teacher session, reload, separate worksheet and answer key, print media and local CSV results');
+  assert.deepEqual(practiceErrors,[]);
+  await practiceContext.close();
+  console.log('PASS: independent practice, mobile controls, scoring, review, retry, reload and separate 3D persistence');
+
 
   const reading=await page.evaluate(()=>{
    let count=0,paired=0,fallback=0,failures=[];
@@ -139,6 +331,34 @@ const assert=require('node:assert/strict');
   await page.evaluate(()=>{v3Seen.clear();delStore(V3_SEEN)});
   await page.click('#go');
   assert.equal(await page.evaluate(()=>s.total),30);
+  // Guidance is optional, respects position, and directs the player to the correct floor.
+  assert(await page.locator('#v3-nav-panel').isVisible());
+  assert.equal(await page.locator('#v3-nav-toggle').getAttribute('aria-pressed'),'false');
+  await page.click('#v3-nav-toggle');
+  assert.equal(await page.locator('#v3-nav-toggle').getAttribute('aria-pressed'),'true');
+  assert((await page.locator('#v3-nav-status').textContent()).includes('ισόγειο'));
+  assert((await page.locator('#v3-nav-status').textContent()).includes('επόμενος γρίφος'));
+  assert(await page.evaluate(()=>v3NavRoute(v3NavGoal()).length>0));
+  const position=await page.evaluate(()=>[cam.x,cam.z,s.k,s.right]);
+  await page.click('#v3-nav-turn');
+  assert.deepEqual(await page.evaluate(()=>[cam.x,cam.z,s.k,s.right]),position);
+  await page.click('#v3-map-expand');
+  assert(await page.locator('#v3-map-large').isVisible());
+  await page.click('#v3-map-expand');
+  assert(!(await page.locator('#v3-map-large').isVisible()));
+  // Third puzzle in room zero is upstairs. Simulate only its target selection.
+  const floorGuide=await page.evaluate(()=>{
+   const old={k:s.k,floor:s.targetFloor,target:[...target]};
+   s.k=2;chooseTarget();drawMap();
+   const goal=v3NavGoal(),res={kind:goal.kind,point:goal.point,route:v3NavRoute(goal).length,status:$('v3-nav-status').textContent};
+   s.k=old.k;s.targetFloor=old.floor;target=old.target;renderer.puzzleKind=puzzleKind();drawMap();
+   return res;
+  });
+  assert.equal(floorGuide.kind,'stairs');assert.deepEqual(floorGuide.point,[25.5,16.5]);assert(floorGuide.route>0);assert(floorGuide.status.includes('άνω όροφο'));
+  await page.click('#v3-nav-toggle');
+  assert.equal(await page.locator('#v3-nav-toggle').getAttribute('aria-pressed'),'false');
+  console.log('PASS: optional guidance, enlarged map, floor-aware route and non-teleporting orientation');
+
   const positions=[0,0,0];
   for(let i=0;i<30;i++){
    await page.evaluate(()=>ask());
@@ -169,9 +389,16 @@ const assert=require('node:assert/strict');
   await page.click('#finishGate');assert.equal(await page.evaluate(()=>s.done),true);
   assert.deepEqual(errors,[]);
   // Mobile viewport: choose and answer via the visible puzzle controls.
-  const phone=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:2});
+  const phone=await browser.newContext(mobileOptions);
   const p=await phone.newPage();p.on('pageerror',e=>errors.push(e.message));await p.goto('http://127.0.0.1:8766');
-  await p.selectOption('#count','1');await p.click('#go');await p.evaluate(()=>ask());
+  await p.locator('[data-v3-preset="1"]').click();
+  assert.equal(await p.locator('#count').inputValue(),'1');
+  await p.click('#go');
+  await p.click('#v3-map-expand');
+  assert(await p.locator('#v3-map-large').isVisible());
+  assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'mobile map horizontal overflow');
+  await p.click('#v3-map-expand');
+  await p.evaluate(()=>ask());
   const mobile=await p.evaluate(()=>{
    const q=room().questions[s.k],buttons=[...document.querySelectorAll('[data-answer]')],idx=buttons.findIndex(b=>b.textContent===q.correct);
    return {idx,kind:puzzleKind(),scroll:document.documentElement.scrollWidth,width:innerWidth};

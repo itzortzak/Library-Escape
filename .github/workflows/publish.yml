@@ -27,14 +27,25 @@ jobs:
       - name: Check complete game and persistence
         run: |
           npm install --no-save --package-lock=false playwright@1.58.2
-          npx playwright install --with-deps chromium
+          npx playwright install --with-deps chromium firefox webkit
           python3 -m http.server 8766 --directory dist-v3 > /tmp/library-server.log 2>&1 &
           for attempt in $(seq 1 30); do
             if curl -fsS http://127.0.0.1:8766/VERSION >/dev/null; then break; fi
             sleep 1
           done
           curl -fsS http://127.0.0.1:8766/VERSION | grep -Fx "$(cat VERSION)"
-          node scripts/v3-preview-check.cjs
+          status=0
+          for engine in chromium firefox webkit; do
+            echo "::group::Browser regression: $engine"
+            if BROWSER_ENGINE="$engine" node scripts/v3-preview-check.cjs; then
+              echo "PASS: $engine"
+            else
+              echo "::error::Browser regression failed: $engine"
+              status=1
+            fi
+            echo "::endgroup::"
+          done
+          exit "$status"
       - uses: actions/upload-artifact@v4
         with:
           name: library-escape
@@ -62,7 +73,7 @@ jobs:
             echo "Release $tag already exists; leaving it unchanged."
           else
             cp dist/index.html "Literary_Escape_Room_$tag.html"
-            (cd dist && zip -q "../Library-Escape_$tag.zip" index.html catalogue.csv README.txt CHANGELOG.md VERSION SHA256SUMS VALIDATION.txt)
+            (cd dist && zip -q "../Library-Escape_$tag.zip" index.html catalogue.csv README.txt CHANGELOG.md VERSION SHA256SUMS VALIDATION.txt CITATION.cff)
             gh release create "$tag" "Literary_Escape_Room_$tag.html" "Library-Escape_$tag.zip" --target "$GITHUB_SHA" --title "Library Escape 3D $tag" --notes-file CHANGELOG.md --prerelease
           fi
   deploy:
