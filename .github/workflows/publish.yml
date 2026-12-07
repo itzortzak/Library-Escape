@@ -34,11 +34,18 @@ jobs:
             sleep 1
           done
           curl -fsS http://127.0.0.1:8766/VERSION | grep -Fx "$(cat VERSION)"
+          status=0
           for engine in chromium firefox webkit; do
             echo "::group::Browser regression: $engine"
-            BROWSER_ENGINE="$engine" node scripts/v3-preview-check.cjs
+            if BROWSER_ENGINE="$engine" node scripts/v3-preview-check.cjs; then
+              echo "PASS: $engine"
+            else
+              echo "::error::Browser regression failed: $engine"
+              status=1
+            fi
             echo "::endgroup::"
           done
+          exit "$status"
       - uses: actions/upload-artifact@v4
         with:
           name: library-escape
