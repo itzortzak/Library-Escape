@@ -313,7 +313,31 @@ function v3NavDirection(goal,path){
  const d=Math.atan2(Math.sin(a),Math.cos(a));
  return Math.abs(d)<Math.PI/8?'Κινήσου εμπρός.':Math.abs(d)>Math.PI*7/8?'Στρέψου προς τα πίσω.':d>0?'Στρέψου δεξιά.':'Στρέψου αριστερά.';
 }
-const v3MapBase=drawMap;
+// Cache the floor plan, not the moving player, stairs or target.
+let v3MapBackground=null;
+function v3MapBase(){
+ const map=$('map');if(map.hidden)return;
+ const c=map.getContext('2d'),w=map.width,h=map.height,sz=Math.min(w/W,h/H),ox=(w-W*sz)/2,oy=(h-H*sz)/2;
+ const fingerprint=layout.map.map(row=>row.join('')).join('');
+ if(!v3MapBackground||v3MapBackground.fingerprint!==fingerprint||v3MapBackground.w!==w||v3MapBackground.h!==h){
+  const image=document.createElement('canvas');image.width=w;image.height=h;
+  const bg=image.getContext('2d');bg.fillStyle='#131611';bg.fillRect(0,0,w,h);
+  for(let z=0;z<H;z++)for(let x=0;x<W;x++){bg.fillStyle=layout.map[z][x]===2?'#92714b':layout.map[z][x]?'#4e4e45':'#333d33';bg.fillRect(ox+x*sz,oy+z*sz,sz-.4,sz-.4);}
+  v3MapBackground={image,fingerprint,w,h};
+ }
+ c.drawImage(v3MapBackground.image,0,0);
+ const px=ox+cam.x*sz,pz=oy+cam.z*sz;
+ c.fillStyle='#f8e5b2';c.beginPath();c.arc(px,pz,3,0,Math.PI*2);c.fill();
+ c.strokeStyle='#f8e5b2';c.beginPath();c.moveTo(px,pz);c.lineTo(px+Math.cos(cam.a)*7,pz+Math.sin(cam.a)*7);c.stroke();
+ if(room()&&upperRooms.includes(room().r)){
+  const [x,z]=stairEntry();c.fillStyle='#ba9ad9';c.fillRect(ox+x*sz-4,oy+z*sz-4,8,8);
+  c.fillStyle='#fff';c.font='bold 9px sans-serif';c.fillText(s?.floor?'↓':'↑',ox+x*sz+5,oy+z*sz+3);
+ }
+ if(target&&s?.floor===s?.targetFloor&&!s?.done){
+  const tx=ox+target[0]*sz,tz=oy+target[1]*sz;c.beginPath();c.arc(tx,tz,4.5,0,Math.PI*2);c.fillStyle='#ffd34f';c.fill();
+  c.lineWidth=1.3;c.strokeStyle='#fff3b0';c.stroke();c.lineWidth=1;
+ }
+}
 drawMap=function(){
  v3MapBase();
  const goal=v3NavGoal(),active=!!goal,map=$('map'),bar=$('v3-nav-panel');
@@ -434,3 +458,23 @@ menu=function(){
 const v3PrintStyle=document.createElement('style');
 v3PrintStyle.textContent='@media print{body:has(#v3-print-sheet){background:white!important;color:black!important}body:has(#v3-print-sheet)>:not(#overlay){display:none!important}body:has(#v3-print-sheet) #overlay{position:static;display:block;padding:0;background:white;overflow:visible}body:has(#v3-print-sheet) .dialog{width:auto;max-height:none;overflow:visible;border:0;box-shadow:none;background:white;color:black;padding:0}body:has(#v3-print-sheet) #dialogBody>:not(#v3-print-sheet){display:none!important}#v3-print-sheet .quote,#v3-print-sheet .note,#v3-print-sheet .source,#v3-print-sheet a{background:white!important;color:black!important}#v3-print-sheet .v3-print-question{break-before:auto}#v3-print-sheet h3{break-after:avoid}#v3-print-sheet{font-size:11pt}#v3-print-sheet .quote{font-size:11pt}}';
 document.head.append(v3PrintStyle);
+
+
+// Performance profiles: movement simulation is unchanged; only visual refresh is capped.
+function v3FrameInterval(){return preferences.quality==='low'?1000/30:1000/60;}
+function v3IdleInterval(){return preferences.quality==='low'?250:100;}
+function v3MarkerInterval(){return preferences.quality==='low'?160:80;}
+document.addEventListener('visibilitychange',()=>{
+ if(!document.hidden){frame.drawn=false;frame.markers=0;last=0;frame.prev=performance.now();}
+});
+const v3PerfSettings=settingsDialog;
+settingsDialog=function(back=hide){
+ v3PerfSettings(back);
+ const select=$('quality2');if(!select)return;
+ const low=select.querySelector('option[value="low"]');if(low)low.textContent='Οικονομική — 640 × 360 · έως 30 fps';
+ const medium=select.querySelector('option[value="medium"]');if(medium)medium.textContent='Κανονική — 960 × 540 · έως 60 fps';
+ const high=select.querySelector('option[value="high"]');if(high)high.textContent='Υψηλή — 1280 × 720 · έως 60 fps';
+ const hint=document.createElement('p');hint.className='muted';hint.textContent='Για παλαιότερους υπολογιστές ή κινητά, επίλεξε οικονομική ανάλυση και περιορισμό κίνησης. Η ταχύτητα του παίκτη και οι γρίφοι δεν αλλάζουν.';
+ select.after(hint);
+};
+$('settingsBtn').onclick=()=>settingsDialog(hide);
