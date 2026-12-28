@@ -231,7 +231,7 @@ function v3PracticeResults(){
  const rows=v3Practice.ids.map((id,i)=>({q:V3_BY_ID.get(id),answer:v3Practice.answers[i]}));
  const wrong=rows.filter(r=>r.answer!==r.q.correct),right=rows.length-wrong.length;
  v3PracticeShow('Αποτελέσματα λογοτεχνικής εξάσκησης',
- '<div class="grid"><div class="stat"><strong id="v3-practice-score">'+right+'/'+rows.length+'</strong>Σωστές απαντήσεις</div><div class="stat"><strong>'+Math.round(100*right/rows.length)+'%</strong>Ακρίβεια</div><div class="stat"><strong>'+wrong.length+'</strong>Λάθη</div></div><h3>Ανά θεματική</h3>'+
+ '<div class="grid"><div class="stat"><strong id="v3-practice-score">'+right+'/'+rows.length+'</strong>Σωστές απαντήσεις</div><div class="stat"><strong>'+Math.round(100*right/rows.length)+'%</strong>Ποσοστό επιτυχίας</div><div class="stat"><strong>'+wrong.length+'</strong>Λάθη</div></div><h3>Ανά θεματική ενότητα</h3>'+
  [...new Set(rows.map(r=>r.q.room))].map(roomId=>{const group=rows.filter(r=>r.q.room===roomId);return '<p>'+esc(ROOM_NAMES[roomId])+': '+group.filter(r=>r.answer===r.q.correct).length+'/'+group.length+'</p>';}).join('')+
  '<div class="row">'+button('v3-practice-review','Ανασκόπηση απαντήσεων')+button('v3-practice-retry','Επανάληψη λαθών')+button('v3-practice-menu','Επιστροφή στο αρχικό μενού','primary')+'</div><div id="v3-practice-review-list" hidden></div>'+v3PracticeStorageNotice());
  $('v3-practice-menu').onclick=menu;
@@ -307,7 +307,7 @@ function v3NavWaypoint(goal,path){
 }
 function v3NavDirection(goal,path){
  const point=v3NavWaypoint(goal,path);if(!point)return 'Δεν βρέθηκε βατή διαδρομή. Χρησιμοποίησε τον χάρτη ή τη λειτουργία χωρίς πλοήγηση.';
- if(goal.kind==='stairs'&&Math.hypot(cam.x-goal.point[0],cam.z-goal.point[1])<.82)return 'Βρίσκεσαι στην κλίμακα. Άλλαξε όροφο.';
+ if(goal.kind==='stairs'&&Math.hypot(cam.x-goal.point[0],cam.z-goal.point[1])<.82)return 'Βρίσκεσαι στη σκάλα. Άλλαξε όροφο.';
  if(goal.kind!=='stairs'&&near())return 'Ο στόχος είναι κοντά. Πάτησε E ή Αλληλεπίδραση.';
  const a=Math.atan2(point[1]-cam.z,point[0]-cam.x)-cam.a;
  const d=Math.atan2(Math.sin(a),Math.cos(a));
