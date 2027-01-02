@@ -231,7 +231,7 @@ function v3PracticeResults(){
  const rows=v3Practice.ids.map((id,i)=>({q:V3_BY_ID.get(id),answer:v3Practice.answers[i]}));
  const wrong=rows.filter(r=>r.answer!==r.q.correct),right=rows.length-wrong.length;
  v3PracticeShow('Αποτελέσματα λογοτεχνικής εξάσκησης',
- '<div class="grid"><div class="stat"><strong id="v3-practice-score">'+right+'/'+rows.length+'</strong>Σωστές απαντήσεις</div><div class="stat"><strong>'+Math.round(100*right/rows.length)+'%</strong>Ακρίβεια</div><div class="stat"><strong>'+wrong.length+'</strong>Λάθη</div></div><h3>Ανά θεματική</h3>'+
+ '<div class="grid"><div class="stat"><strong id="v3-practice-score">'+right+'/'+rows.length+'</strong>Σωστές απαντήσεις</div><div class="stat"><strong>'+Math.round(100*right/rows.length)+'%</strong>Ποσοστό επιτυχίας</div><div class="stat"><strong>'+wrong.length+'</strong>Λάθη</div></div><h3>Ανά θεματική ενότητα</h3>'+
  [...new Set(rows.map(r=>r.q.room))].map(roomId=>{const group=rows.filter(r=>r.q.room===roomId);return '<p>'+esc(ROOM_NAMES[roomId])+': '+group.filter(r=>r.answer===r.q.correct).length+'/'+group.length+'</p>';}).join('')+
  '<div class="row">'+button('v3-practice-review','Ανασκόπηση απαντήσεων')+button('v3-practice-retry','Επανάληψη λαθών')+button('v3-practice-menu','Επιστροφή στο αρχικό μενού','primary')+'</div><div id="v3-practice-review-list" hidden></div>'+v3PracticeStorageNotice());
  $('v3-practice-menu').onclick=menu;
@@ -307,7 +307,7 @@ function v3NavWaypoint(goal,path){
 }
 function v3NavDirection(goal,path){
  const point=v3NavWaypoint(goal,path);if(!point)return 'Δεν βρέθηκε βατή διαδρομή. Χρησιμοποίησε τον χάρτη ή τη λειτουργία χωρίς πλοήγηση.';
- if(goal.kind==='stairs'&&Math.hypot(cam.x-goal.point[0],cam.z-goal.point[1])<.82)return 'Βρίσκεσαι στην κλίμακα. Άλλαξε όροφο.';
+ if(goal.kind==='stairs'&&Math.hypot(cam.x-goal.point[0],cam.z-goal.point[1])<.82)return 'Βρίσκεσαι στη σκάλα. Άλλαξε όροφο.';
  if(goal.kind!=='stairs'&&near())return 'Ο στόχος είναι κοντά. Πάτησε E ή Αλληλεπίδραση.';
  const a=Math.atan2(point[1]-cam.z,point[0]-cam.x)-cam.a;
  const d=Math.atan2(Math.sin(a),Math.cos(a));
@@ -396,6 +396,17 @@ function v3TeacherReport(){
  const rows=v3Practice.ids.map((id,i)=>({q:V3_BY_ID.get(id),answer:i<v3Practice.answers.length?v3Practice.answers[i]:null}));
  return {rows,answered:rows.filter(r=>r.answer!==null).length,right:rows.filter(r=>r.answer===r.q.correct).length};
 }
+function v3SheetOptions(q){
+ let seed=17;
+ for(const ch of q.id)seed=(seed*31+ch.codePointAt(0))>>>0;
+ const opts=q.options.slice();
+ for(let j=opts.length-1;j>0;j--){
+  seed=(Math.imul(seed,1664525)+1013904223)>>>0;
+  const k=Math.floor((seed/4294967296)*(j+1));
+  [opts[j],opts[k]]=[opts[k],opts[j]];
+ }
+ return opts;
+}
 function v3TeacherWorksheet(withKey=false){
  if(!v3ValidTeacher(v3Teacher))return;
  const qs=v3Teacher.ids.map(id=>V3_BY_ID.get(id));
@@ -403,8 +414,7 @@ function v3TeacherWorksheet(withKey=false){
  '<div id="v3-print-sheet"><h3>'+esc(v3Teacher.title)+'</h3><p>Λογοτεχνία Α΄ Λυκείου · '+qs.length+' ερωτήσεις</p>'+
  (withKey?'':'<p>Ονοματεπώνυμο: ........................................... &nbsp; Ημερομηνία: ...................</p>')+
  qs.map((q,i)=>{
-  // Keep the worksheet order stable; avoid positioning all correct answers first.
-  const offset=i%q.options.length,opts=q.options.slice(offset).concat(q.options.slice(0,offset));
+  const opts=v3SheetOptions(q);
   return '<section class="v3-print-question"><h3>'+(i+1)+'. '+esc(q.work)+'</h3>'+passage(q)+'<p><strong>'+esc(q.prompt)+'</strong></p><ol type="A">'+opts.map(a=>'<li>'+esc(a)+'</li>').join('')+'</ol>'+
    (withKey?'<p class="v3-key"><strong>Ορθή απάντηση: '+esc(q.correct)+'</strong></p><p>'+esc(q.why)+'</p>':'<p>Απάντηση: ..........</p>')+'</section>';
  }).join('')+'</div><div class="row">'+button('v3-teacher-print','Εκτύπωση / αποθήκευση PDF','primary')+button('v3-teacher-back','Πίνακας εκπαιδευτικού')+'</div>');
